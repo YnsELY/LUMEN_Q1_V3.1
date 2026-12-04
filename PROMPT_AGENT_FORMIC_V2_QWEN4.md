@@ -57,6 +57,39 @@ faut modifier un peu, et ce qui peut encore être amélioré **pour ce modèle p
 
 ---
 
+## 0 bis. Budget du pod : à surveiller en permanence
+
+- **Le pod coûte 2,72 $ par heure** (RTX PRO 6000, Secure Cloud), facturé à la seconde tant qu'il tourne, que le GPU travaille ou non.
+  Le volume réseau est facturé en plus, par mois (~17 $ pour 250 Go : négligeable à l'heure, mais il vient du même crédit).
+- **Crédit disponible au départ : 40 $**, soit environ **14,7 heures de pod**. L'opérateur peut en ajouter si nécessaire, mais **ne compte pas
+  dessus** : c'est lui qui décide, et il doit le décider **avant** que le crédit tombe à zéro.
+- **Pourquoi c'est critique** : si le crédit tombe à 0, le pod s'arrête, et tout ce qui n'a pas été **enregistré et exporté** hors du pod est
+  perdu. Cela n'arrivera pas si tu suis les règles ci-dessous.
+
+### Ce que tu fais
+1. **Au tout début**, note l'heure (`date -u`) dans `results/budget_pod.json` avec le tarif (2,72 $/h), le crédit initial (40 $) et les
+   éventuels ajouts déclarés par l'opérateur.
+2. **Avant chaque étape et à la fin de chaque job**, recalcule : heures écoulées depuis le départ (`date -u`), dépense estimée (= heures × 2,72 $),
+   **crédit restant estimé** (= crédit déclaré − dépense). Écris la ligne dans `results/budget_pod.json` et **dis-la à l'opérateur** en une
+   phrase (« 3 h 10 écoulées, ~8,6 $ dépensés, ~31,4 $ restants »). Le temps du téléchargement et de l'installation compte.
+3. **Planifie en heures.** Le plan (§ 5) porte un **budget d'heures de pod par étape** dont la somme tient dans le crédit disponible, avec
+   une marge. Mets les étapes qui servent le plus l'objectif numéro un (la **KL agentique**, § 2 bis) **en premier**. Ne lance jamais un job
+   dont la durée estimée dépasse le crédit restant moins 5 $.
+4. **Ne laisse pas le GPU inactif.** Prépare le code, les jeux de données et les plans **pendant** que les jobs longs tournent, pas entre eux.
+   Si tu n'as plus de travail GPU à lancer et que tu attends l'opérateur, **dis-lui qu'il peut arrêter le pod** (le volume garde tout).
+5. **Sauvegarde au fil de l'eau.** Tout résultat, rapport, JSON, verrou, manifeste, code dérivé et recette partielle s'écrit **sur le volume**
+   (`/workspace`, pas sur le disque temporaire du conteneur) dès qu'il existe. Les jobs longs écrivent des **points de reprise** pour
+   qu'un arrêt du pod ne coûte pas toute la passe. À chaque étape terminée, dis à l'opérateur **quels fichiers il peut télécharger**.
+   Tu ne pousses rien sur Git sans son instruction (§ 0).
+6. **Seuil d'alerte à ~5 $ de crédit restant** : arrête de lancer de nouveaux jobs longs, **préviens l'opérateur** et propose-lui le choix :
+   (a) **on s'arrête bientôt** : tu finis ce qui est en cours, tu écris les livrables avec ce qui est mesuré (en disant ce qui ne l'est pas),
+   (b) **il ajoute du crédit** : tu dis combien d'heures de plus et ce qu'elles permettent de mesurer. Attends sa réponse.
+7. **Dans les deux cas, prépare l'export** : une archive de tout ce qui compte (rapports, grille, recette, `results/`, code de `formic_v2/`,
+   manifestes), **sans** le modèle BF16 ni les paquets lourds sauf si l'opérateur les demande, avec son SHA-256, et dis-lui comment la récupérer
+   (téléchargement depuis le pod) **avant** que le crédit soit épuisé.
+
+---
+
 ## 1. Ce qu'il faut savoir avant de commencer
 
 ### 1.1 Le modèle (publié, à vérifier toi-même dès l'étape C0)
@@ -292,7 +325,7 @@ Toutes restent dans la recette : E8, pas par ligne, LDLQ, codec FE8, sans appren
 
 Écris le plan avant toute variante coûteuse. Il contient : la recette de départ (§ 6.1) ; les variantes retenues, chacune avec son
 hypothèse, son coût en heures de pod, le budget d'octets auquel elle est mesurée et le critère de décision (enregistré **avant** la
-mesure) ; l'ordre d'exécution ; le protocole d'évaluation (§ 6.2) ; ce qui est écarté et pourquoi ; le plan mémoire du pod (§ 3.1).
+mesure) ; l'ordre d'exécution ; le protocole d'évaluation (§ 6.2) ; ce qui est écarté et pourquoi ; le plan mémoire du pod (§ 3.1) ; le **budget d'heures et de dollars par étape** (§ 0 bis), qui tient dans le crédit.
 **Envoie à l'opérateur un résumé du plan en dix lignes**, puis continue : il peut t'interrompre.
 
 ---
@@ -378,6 +411,7 @@ d'un mandat suivant.
 - Un téléchargement non autorisé par § 3.4 est nécessaire.
 - Une piste demande un apprentissage, une rotation dans le runtime, ou un changement de critère déjà enregistré.
 - Une étape dépasse nettement son estimation de temps dans le plan.
+- Le crédit restant estimé approche **5 $** (§ 0 bis), ou une étape à venir ne tient pas dans le crédit restant.
 
 ## 10. Rapport attendu
 

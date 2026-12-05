@@ -1,0 +1,128 @@
+{
+ "f1x4": "only:mlp.experts",
+ "fv_attachees": 20893,
+ "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+ "placement_s": 49.2,
+ "gpu_info": {
+  "mode": 1.0,
+  "resident_bytes": 19931523196.0,
+  "matrices": 20893.0,
+  "resident_fraction": 1.0,
+  "f1x4_matrices": 20480.0,
+  "f1x4_bytes": 18401860512.0,
+  "total": 101975851008.0,
+  "free": 78263156736.0,
+  "sms": 188.0
+ },
+ "C1": {
+  "experts gate_up (8 par couche)": true,
+  "experts down (8 par couche)": true,
+  "expert partagé gate / up": true,
+  "expert partagé down": true,
+  "DeltaNet in_proj_qkv": true,
+  "DeltaNet in_proj_z": true,
+  "DeltaNet out_proj": true,
+  "QSA q_proj": true,
+  "QSA k_proj / v_proj": true,
+  "QSA o_proj": true,
+  "connexion hyper down": true,
+  "connexion hyper up": true,
+  "tête lm_head": true
+ },
+ "C1_pass": true,
+ "C2": {
+  "experts gate_up (8 par couche)": {
+   "ms": 0.0716,
+   "poids": 2097152,
+   "octets": 1190016,
+   "par_jeton": 320,
+   "ms_par_jeton": 22.916
+  },
+  "experts down (8 par couche)": {
+   "ms": 0.0189,
+   "poids": 1048576,
+   "octets": 608192,
+   "par_jeton": 320,
+   "ms_par_jeton": 6.059
+  },
+  "expert partagé gate / up": {
+   "ms": 0.5094,
+   "poids": 1048576,
+   "octets": 640936,
+   "par_jeton": 80,
+   "ms_par_jeton": 40.752
+  },
+  "expert partagé down": {
+   "ms": 0.1376,
+   "poids": 1048576,
+   "octets": 652024,
+   "par_jeton": 40,
+   "ms_par_jeton": 5.504
+  },
+  "DeltaNet in_proj_qkv": {
+   "ms": 0.5254,
+   "poids": 16777216,
+   "octets": 10305508,
+   "par_jeton": 30,
+   "ms_par_jeton": 15.762
+  },
+  "DeltaNet in_proj_z": {
+   "ms": 0.5358,
+   "poids": 8388608,
+   "octets": 5163364,
+   "par_jeton": 30,
+   "ms_par_jeton": 16.073
+  },
+  "DeltaNet out_proj": {
+   "ms": 1.0405,
+   "poids": 8388608,
+   "octets": 5110964,
+   "par_jeton": 30,
+   "ms_par_jeton": 31.216
+  },
+  "QSA q_proj": {
+   "ms": 0.5272,
+   "poids": 16777216,
+   "octets": 10345952,
+   "par_jeton": 10,
+   "ms_par_jeton": 5.272
+  },
+  "QSA k_proj / v_proj": {
+   "ms": 0.5011,
+   "poids": 1048576,
+   "octets": 632876,
+   "par_jeton": 20,
+   "ms_par_jeton": 10.023
+  },
+  "QSA o_proj": {
+   "ms": 1.0563,
+   "poids": 8388608,
+   "octets": 5140188,
+   "par_jeton": 10,
+   "ms_par_jeton": 10.563
+  },
+  "connexion hyper down": {
+   "ms": 2.2615,
+   "poids": 2097152,
+   "octets": 1804840,
+   "par_jeton": 81,
+   "ms_par_jeton": 183.183
+  },
+  "connexion hyper up": {
+   "ms": 0.0803,
+   "poids": 2097152,
+   "octets": 1857100,
+   "par_jeton": 81,
+   "ms_par_jeton": 6.507
+  },
+  "tête lm_head": {
+   "ms": 1.6545,
+   "poids": 508559360,
+   "octets": 344285008,
+   "par_jeton": 1,
+   "ms_par_jeton": 1.655
+  }
+ },
+ "C2_ms_noyaux_par_jeton": 355.48,
+ "C2_jetons_s_borne_noyaux": 2.8
+}

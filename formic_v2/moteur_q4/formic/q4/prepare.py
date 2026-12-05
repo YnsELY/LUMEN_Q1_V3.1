@@ -68,6 +68,33 @@ def prepare(pkg, cache, config, threads=0, rebuild=False, log=print, limit=None)
     return summary
 
 
+def prepare_fk(pkg, cache, config, threads=0, rebuild=False, min_cols=256, log=print, dense_only=False):
+    """FV2-K resume index (exact decoder states at K-segment boundaries; FV2 payload unchanged): the GPU then splits each row in
+    K segments computed in parallel and reduced in a fixed order. -> <cache>/fk1/<name>.fk1. Same policy as formic/ink/prepare.py.
+    dense_only: skip the routed experts (20 480 small matrices, meant for F1X4 in VRAM)."""
+    from ..prepare import seg_cols_for
+    t0 = time.time(); m = q4n.Q4Model(pkg, cache, config, threads=threads); m.fv_attach(os.path.join(cache, "fv1"))
+    fkdir = os.path.join(cache, "fk1"); os.makedirs(fkdir, exist_ok=True); rep_path = os.path.join(fkdir, "fk1_report.json")
+    report = json.load(open(rep_path)) if (os.path.exists(rep_path) and not rebuild) else {}
+    report.pop("_summary", None); tot = 0; hist = {}
+    for name in m.matrix_names():
+        ex = ".mlp.experts." in name
+        if name == "embed_tokens" or (dense_only and ex): continue
+        i = m.matrix_id(name); inf = m.matrix_info(i)
+        sc = seg_cols_for(inf["m"], inf["n"], target_units=2048 if ex else 4096, min_cols=min_cols if ex else min_cols // 2)
+        path = os.path.join(fkdir, name + ".fk1"); r = report.get(name)
+        if r and r.get("seg_cols") == sc and (sc >= inf["n"] or os.path.exists(path)) and not rebuild:
+            tot += r.get("bytes", 0); continue
+        if sc >= inf["n"]:
+            report[name] = dict(seg_cols=sc, nseg=1, bytes=0); continue
+        nseg = m.fk_build(i, sc, path); b = os.path.getsize(path); tot += b
+        report[name] = dict(seg_cols=sc, nseg=nseg, bytes=b); hist[nseg] = hist.get(nseg, 0) + 1
+    report["_summary"] = dict(index_bytes=tot, min_cols=min_cols, seconds=round(time.time() - t0, 1), nseg_hist=hist, dense_only=dense_only)
+    json.dump(report, open(rep_path, "w"), indent=0); m.close()
+    log(f"FV2-K : index de reprise {tot / 1e6:.1f} Mo, segments {hist} ({time.time() - t0:.0f}s)")
+    return report["_summary"]
+
+
 if __name__ == "__main__":
     ap = argparse.ArgumentParser(); ap.add_argument("pkg"); ap.add_argument("cache"); ap.add_argument("--config", required=True)
     ap.add_argument("--threads", type=int, default=0); ap.add_argument("--rebuild", action="store_true"); ap.add_argument("--ple", default=None)

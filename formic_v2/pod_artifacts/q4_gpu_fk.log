@@ -1,0 +1,16 @@
+placement : NVIDIA RTX PRO 6000 Blackwell Server Edition {'mode': 1.0, 'resident_bytes': 20035142652.0, 'matrices': 20893.0, 'resident_fraction': 1.0, 'f1x4_matrices': 20480.0, 'f1x4_bytes': 18401860512.0, 'total': 101975851008.0, 'free': 78166687744.0, 'sms': 188.0} 54.7 s
+  experts gate_up (8 par couche) : GPU = CPU True ; noyau 0.0716 ms ; x320 par jeton = 22.92 ms
+  experts down (8 par couche) : GPU = CPU True ; noyau 0.0189 ms ; x320 par jeton = 6.05 ms
+  expert partagé gate / up : GPU = CPU True ; noyau 0.0439 ms ; x80 par jeton = 3.52 ms
+  expert partagé down : GPU = CPU True ; noyau 0.0416 ms ; x40 par jeton = 1.66 ms
+  DeltaNet in_proj_qkv : GPU = CPU True ; noyau 0.0556 ms ; x30 par jeton = 1.67 ms
+  DeltaNet in_proj_z : GPU = CPU True ; noyau 0.0485 ms ; x30 par jeton = 1.45 ms
+  DeltaNet out_proj : GPU = CPU True ; noyau 0.0502 ms ; x30 par jeton = 1.51 ms
+  QSA q_proj : GPU = CPU True ; noyau 0.0655 ms ; x10 par jeton = 0.66 ms
+  QSA k_proj / v_proj : GPU = CPU True ; noyau 0.0444 ms ; x20 par jeton = 0.89 ms
+  QSA o_proj : GPU = CPU True ; noyau 0.0516 ms ; x10 par jeton = 0.52 ms
+  connexion hyper down : GPU = CPU True ; noyau 0.0514 ms ; x81 par jeton = 4.17 ms
+  connexion hyper up : GPU = CPU True ; noyau 0.0454 ms ; x81 par jeton = 3.68 ms
+  tête lm_head : GPU = CPU True ; noyau 1.6696 ms ; x1 par jeton = 1.67 ms
+Q-C1 PASS ; Q-C2 somme des noyaux GEMV d'un jeton : 50.35 ms (soit 20 jetons/s si rien d'autre ne coûtait)
+Q-C3 génération, linéaires sur GPU : {'invite': 96, 'generes': 24, 'identiques_pytorch': 24, 'prefill_s': 8.1, 'prefill_jetons_s': 11.8, 'decodage_s': 40.1, 'jetons_s': 0.6, 'erreur_gpu': 0}

@@ -1,0 +1,4 @@
+Q-G1 bloc == jeton par jeton : {'n': 6, 'identiques': 1.0, 'max_abs': 0.0, 'argmax_egal': 1.0}
+Q-G2 glouton contre PyTorch : {'invite': 96, 'generes': 48, 'reference': 48, 'identiques': 48, 'premier_ecart': 48, 'prefill_s': 38.7, 'decodage_s': 221.0}
+moteur  : ' v, w in graph.get(u, []):\n            nd = d + w\n            if nd < dist.get(v, float("inf")):\n                dist[v] = nd\n                heapq.heappush(heap, (nd'
+PyTorch : ' v, w in graph.get(u, []):\n            nd = d + w\n            if nd < dist.get(v, float("inf")):\n                dist[v] = nd\n                heapq.heappush(heap, (nd'

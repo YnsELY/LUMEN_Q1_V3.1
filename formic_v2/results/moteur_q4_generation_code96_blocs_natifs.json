@@ -7,13 +7,13 @@
  },
  "G2": {
   "invite": 96,
-  "generes": 24,
+  "generes": 48,
   "reference": 48,
-  "identiques": 24,
-  "premier_ecart": 24,
-  "prefill_s": 38.3,
-  "decodage_s": 163.0,
-  "jetons_par_s_banc_python": 0.15,
+  "identiques": 48,
+  "premier_ecart": 48,
+  "prefill_s": 38.7,
+  "decodage_s": 221.0,
+  "jetons_par_s_banc_python": 0.22,
   "jetons": [
    343,
    11,
@@ -38,7 +38,31 @@
    15124,
    361,
    1527,
-   652
+   652,
+   3620,
+   11,
+   2153,
+   437,
+   13180,
+   2673,
+   25,
+   198,
+   388,
+   1527,
+   16042,
+   60,
+   283,
+   15124,
+   198,
+   388,
+   85475,
+   46433,
+   658,
+   1080,
+   70542,
+   11,
+   318,
+   302
   ],
   "jetons_pytorch": [
    343,
@@ -90,7 +114,7 @@
    318,
    302
   ],
-  "texte": " v, w in graph.get(u, []):\n            nd = d + w\n            if nd < dist.get",
+  "texte": " v, w in graph.get(u, []):\n            nd = d + w\n            if nd < dist.get(v, float(\"inf\")):\n                dist[v] = nd\n                heapq.heappush(heap, (nd",
   "texte_pytorch": " v, w in graph.get(u, []):\n            nd = d + w\n            if nd < dist.get(v, float(\"inf\")):\n                dist[v] = nd\n                heapq.heappush(heap, (nd"
  }
 }

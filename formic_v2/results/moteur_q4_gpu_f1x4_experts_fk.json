@@ -1,0 +1,165 @@
+{
+ "f1x4": "only:mlp.experts",
+ "fv_attachees": 20893,
+ "fk_attachees": 412,
+ "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+ "placement_s": 54.7,
+ "gpu_info": {
+  "mode": 1.0,
+  "resident_bytes": 20035142652.0,
+  "matrices": 20893.0,
+  "resident_fraction": 1.0,
+  "f1x4_matrices": 20480.0,
+  "f1x4_bytes": 18401860512.0,
+  "total": 101975851008.0,
+  "free": 78166687744.0,
+  "sms": 188.0
+ },
+ "C1": {
+  "experts gate_up (8 par couche)": true,
+  "experts down (8 par couche)": true,
+  "expert partagé gate / up": true,
+  "expert partagé down": true,
+  "DeltaNet in_proj_qkv": true,
+  "DeltaNet in_proj_z": true,
+  "DeltaNet out_proj": true,
+  "QSA q_proj": true,
+  "QSA k_proj / v_proj": true,
+  "QSA o_proj": true,
+  "connexion hyper down": true,
+  "connexion hyper up": true,
+  "tête lm_head": true
+ },
+ "C1_pass": true,
+ "C2": {
+  "experts gate_up (8 par couche)": {
+   "ms": 0.0716,
+   "poids": 2097152,
+   "octets": 1190016,
+   "par_jeton": 320,
+   "ms_par_jeton": 22.916
+  },
+  "experts down (8 par couche)": {
+   "ms": 0.0189,
+   "poids": 1048576,
+   "octets": 608192,
+   "par_jeton": 320,
+   "ms_par_jeton": 6.055
+  },
+  "expert partagé gate / up": {
+   "ms": 0.0439,
+   "poids": 1048576,
+   "octets": 640936,
+   "par_jeton": 80,
+   "ms_par_jeton": 3.515
+  },
+  "expert partagé down": {
+   "ms": 0.0416,
+   "poids": 1048576,
+   "octets": 652024,
+   "par_jeton": 40,
+   "ms_par_jeton": 1.664
+  },
+  "DeltaNet in_proj_qkv": {
+   "ms": 0.0556,
+   "poids": 16777216,
+   "octets": 10305508,
+   "par_jeton": 30,
+   "ms_par_jeton": 1.668
+  },
+  "DeltaNet in_proj_z": {
+   "ms": 0.0485,
+   "poids": 8388608,
+   "octets": 5163364,
+   "par_jeton": 30,
+   "ms_par_jeton": 1.454
+  },
+  "DeltaNet out_proj": {
+   "ms": 0.0502,
+   "poids": 8388608,
+   "octets": 5110964,
+   "par_jeton": 30,
+   "ms_par_jeton": 1.507
+  },
+  "QSA q_proj": {
+   "ms": 0.0655,
+   "poids": 16777216,
+   "octets": 10345952,
+   "par_jeton": 10,
+   "ms_par_jeton": 0.655
+  },
+  "QSA k_proj / v_proj": {
+   "ms": 0.0444,
+   "poids": 1048576,
+   "octets": 632876,
+   "par_jeton": 20,
+   "ms_par_jeton": 0.887
+  },
+  "QSA o_proj": {
+   "ms": 0.0516,
+   "poids": 8388608,
+   "octets": 5140188,
+   "par_jeton": 10,
+   "ms_par_jeton": 0.516
+  },
+  "connexion hyper down": {
+   "ms": 0.0514,
+   "poids": 2097152,
+   "octets": 1804840,
+   "par_jeton": 81,
+   "ms_par_jeton": 4.167
+  },
+  "connexion hyper up": {
+   "ms": 0.0454,
+   "poids": 2097152,
+   "octets": 1857100,
+   "par_jeton": 81,
+   "ms_par_jeton": 3.678
+  },
+  "tête lm_head": {
+   "ms": 1.6696,
+   "poids": 508559360,
+   "octets": 344285008,
+   "par_jeton": 1,
+   "ms_par_jeton": 1.67
+  }
+ },
+ "C2_ms_noyaux_par_jeton": 50.35,
+ "C2_jetons_s_borne_noyaux": 19.9,
+ "C3": {
+  "invite": 96,
+  "generes": 24,
+  "identiques_pytorch": 24,
+  "prefill_s": 8.1,
+  "prefill_jetons_s": 11.8,
+  "decodage_s": 40.1,
+  "jetons_s": 0.6,
+  "jetons": [
+   343,
+   11,
+   288,
+   303,
+   4618,
+   652,
+   7897,
+   11,
+   2958,
+   1590,
+   198,
+   309,
+   15124,
+   283,
+   293,
+   478,
+   288,
+   198,
+   309,
+   413,
+   15124,
+   361,
+   1527,
+   652
+  ],
+  "erreur_gpu": 0
+ }
+}

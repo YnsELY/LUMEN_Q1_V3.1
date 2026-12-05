@@ -52,6 +52,54 @@ Metal du **même** moteur, comme pour F1 et Inkling.
 | Q-G2, génération gloutonne avec états (invite de code, 96 jetons) | 48 jetons sur 48 identiques à PyTorch |
 | Q-G2, invite d'agent avec outils (595 jetons) | tour d'appels d'outil bien formé de 54 jetons ; les 31 premiers jetons identiques à PyTorch (premier appel `read_file tests/test_parser.py`), puis un second appel différent (`search_code` au lieu de `list_directory`) : à ce pas PyTorch séparait les deux de 0,4 logit, et PyTorch lui-même donne un autre tour encore avec son décodage MTP |
 
+## 2 bis. Noyaux CUDA du moteur sur Formic V2 (mesuré sur le pod, RTX PRO 6000 Blackwell ; pas une RTX 3090)
+
+Le graphe GPU de Qwen4 n'existe pas. Ce qui a tourné : le placement générique du cœur met les 20 893 matrices en VRAM, et les blocs
+natifs envoient alors chaque produit E8 au GPU par `run_linears` (le chemin « linéaires sur GPU » de R0 v2 : un lancement, une
+synchronisation et un rapatriement par produit). Outil : `tools/q4_test_gpu.py`.
+
+| Contrôle | Résultat |
+|---|---|
+| Q-C1, produit GPU = produit CPU au bit près (13 familles de matrices, T = 1 et T = 8) | **identique** en FV2, en FV2-K et en F1X4 |
+| Placement FV2 seul | 14,67 Go résidents, 15 s ; somme des noyaux d'un jeton : **499,01 ms** |
+| Experts en F1X4 (`--f1x4 only:mlp.experts`), reste en FV2 | 19,93 Go résidents (experts : 18,40 Go en F1X4 contre 12,0 Go en FV2), 49 s ; somme : 355,48 ms |
+| Experts en F1X4 **et index FV2-K pour les 412 matrices denses** (104 Mo, construit en 8 s) | 20,04 Go résidents ; somme : **50,35 ms** |
+| Q-C3, génération gloutonne avec ces produits sur GPU (invite de code, 96 jetons) | 24 jetons sur 24 identiques à PyTorch ; préremplissage 11,8 jetons/s, décodage **0,6 jeton/s** (CPU seul : 0,15) |
+
+Temps de noyau par produit, un produit par lancement (`fm_gpu_bench_matrix`, T = 1) :
+
+| Famille | Produits par jeton | FV2 seul (ms) | F1X4 experts + FV2-K (ms) | ms par jeton |
+|---|---:|---:|---:|---:|
+| experts gate_up (8 par couche) | 320 | 0,425 | 0,072 | 22,9 |
+| experts down (8 par couche) | 320 | 0,113 | 0,019 | 6,1 |
+| expert partagé gate / up | 80 | 0,507 | 0,044 | 3,5 |
+| expert partagé down | 40 | 0,138 | 0,042 | 1,7 |
+| DeltaNet in_proj_qkv | 30 | 0,533 | 0,056 | 1,7 |
+| DeltaNet in_proj_z | 30 | 0,524 | 0,049 | 1,5 |
+| DeltaNet out_proj | 30 | 1,049 | 0,050 | 1,5 |
+| QSA q_proj | 10 | 0,526 | 0,066 | 0,7 |
+| QSA k_proj / v_proj | 20 | 0,503 | 0,044 | 0,9 |
+| QSA o_proj | 10 | 1,053 | 0,052 | 0,5 |
+| connexion hyper down | 81 | 2,268 | 0,051 | 4,2 |
+| connexion hyper up | 81 | 0,080 | 0,045 | 3,7 |
+| tête lm_head | 1 | 1,625 | 1,670 | 1,7 |
+
+Lecture :
+* **Le décodage à 0,6 jeton/s ne mesure pas les noyaux** : ils ne comptent que pour 50 ms sur les 1 670 ms d'un jeton. Le reste est
+  le Python du banc (attention QSA et couche PLE en NumPy, un aller-retour hôte par produit). Ce n'est pas la vitesse d'un graphe GPU.
+* **50 ms de noyaux par jeton, un produit par lancement.** Dans un graphe GPU, les 8 experts d'une couche partent en un seul
+  lancement (tables de tâches d'Inkling), comme `qkv` et `z` de DeltaNet : la part des experts (29 ms pour 640 lancements) tombe à
+  l'ordre de 4 ms. **Projection**, non mesurée : 15 à 25 ms de noyaux par jeton sur cette carte avant fusion des petits noyaux.
+* **F1X4 ne prend que les experts.** Les matrices denses de Formic V2 (4,8 à 6,8 bits par poids) font échouer sa construction
+  (`F1X4 build failed … (code 3)` pour `lm_head`, `in_proj_qkv`, les connexions hyper) : le format a été réglé pour ~2,8 bits. Le
+  format FX8 du moteur leur conviendrait, mais `fx8_eligible` ne l'accorde qu'aux matrices `mtp.*` : à ouvrir aux familles denses
+  de Qwen4 (travail du graphe GPU). En attendant, FV2-K les rend rapides (connexion hyper `down` : 2,27 ms → 0,05 ms).
+* **F1X4 gonfle les experts de 12,0 à 18,4 Go** (4,57 bits par poids en largeur fixe contre 2,91 dans le paquet). Tout en F1X4
+  demande donc ~20 Go : une carte de 24 Go, pas 16 ni 12 Go, ni les ~16 Go utilisables d'un MacBook Air M3 24 Go. Sur ces machines
+  il faudra un placement mixte (experts les plus utilisés en F1X4, les autres en FV2) ou un format fixe plus étroit (F1XV, −21 % mesuré
+  sur Inkling, sans noyau à ce jour). **C'est le point à traiter en premier pour la vitesse sur Mac**, où le décodage FV2 est limité
+  par le calcul.
+
 ## 3. Ce que le graphe Qwen4 réutilise du moteur, et ce qui est nouveau
 
 | Pièce de Qwen4 | Dans le moteur aujourd'hui | Travail |
@@ -129,8 +177,8 @@ python -B tools/q4_generate.py      --pkg $P --ple <paquet>/table_ple_4bits --co
 
 * Le chemin actuel recalcule en Python tout ce qui n'est pas un linéaire E8 ; sa vitesse (0,15 jeton/s en décodage sur 128 cœurs)
   ne dit rien de celle de Formic V2.
-* Seul le CPU a tourné pour Qwen4. Le backend CUDA du moteur a été vérifié sur ce pod avec le paquet synthétique d'Inkling (G1–G3
-  identiques bit à bit), pas avec Qwen4. Aucun essai sur Mac.
+* Sur GPU, seuls les produits matriciels ont tourné pour Qwen4 (§ 2 bis) : il n'y a ni graphe GPU, ni états en VRAM, ni graphe CUDA.
+  Aucune vitesse de Formic V2 dans un moteur complet n'est donc mesurée. Aucun essai sur Mac.
 * La table PLE en largeur fixe occupe 20,5 Go sur disque (int8) ; une variante à 4 bits avec échappements ramènerait ~10 Go.
 * L'oracle ne couvre ni le bloc MTP ni la Vision ; il ne traite qu'une séquence à la fois, sans remplissage.
 * Références PyTorch : 4 séquences (96, 96, 595 et 2 600 jetons). Aucune au-delà de 2 600 jetons.

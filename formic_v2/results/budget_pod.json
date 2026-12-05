@@ -278,6 +278,20 @@
    "heures_ecoulees": 18.424,
    "depense_estimee_usd": 50.11,
    "credit_restant_estime_usd": -0.11
+  },
+  {
+   "utc": "2026-12-05T14:36:20+00:00",
+   "etape": "archive du moteur en cours d'envoi, lecture",
+   "heures_ecoulees": 18.736,
+   "depense_estimee_usd": 50.96,
+   "credit_restant_estime_usd": -0.96
+  },
+  {
+   "utc": "2026-12-05T14:44:01+00:00",
+   "etape": "sorties de référence pour le moteur (job 150)",
+   "heures_ecoulees": 18.864,
+   "depense_estimee_usd": 51.31,
+   "credit_restant_estime_usd": -1.31
   }
  ]
 }

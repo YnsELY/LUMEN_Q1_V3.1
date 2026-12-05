@@ -1,0 +1,108 @@
+{
+ "tag": "F14",
+ "cree_utc": "2026-12-05T14:43:15Z",
+ "graphe": "transformers 5.26.0, Qwen4MoeForConditionalGeneration, BF16, GPU, sans noyaux du Hub",
+ "poids": "paquet F14 relu depuis coeur.tar (lab/q4_load_pkg.py) ; table PLE E8 4 bits, pas global 0.0638427734375",
+ "chargement": {
+  "e8_matrices": 20894,
+  "groups_changed": 494,
+  "raw_tensors": 477,
+  "raw_changed": 0,
+  "seconds": 87.71984362602234
+ },
+ "sequences": [
+  {
+   "name": "prose96",
+   "tokens": 96,
+   "positions_saved": [
+    0,
+    95
+   ],
+   "detail_layers": [
+    0,
+    1,
+    3,
+    38,
+    39
+   ],
+   "taps": 451,
+   "prefill_seconds": 0.23448443412780762,
+   "decode_tokens": 48,
+   "decode_text": " carry away its arches. The river was shallow here, and children waded across it in summer, holding their trousers above their knees.\n\nThe road from the north entered the village through a gap in the wall, between two houses whose",
+   "bloc_argmax_egal_cache": 43,
+   "bloc_vs_cache_max_abs": 4.96875,
+   "bytes_complet": 268879970,
+   "bytes_extrait": 9125906
+  },
+  {
+   "name": "code96",
+   "tokens": 96,
+   "positions_saved": [
+    0,
+    95
+   ],
+   "detail_layers": [
+    0,
+    1,
+    3,
+    38,
+    39
+   ],
+   "taps": 451,
+   "prefill_seconds": 0.18721628189086914,
+   "decode_tokens": 48,
+   "decode_text": " v, w in graph.get(u, []):\n            nd = d + w\n            if nd < dist.get(v, float(\"inf\")):\n                dist[v] = nd\n                heapq.heappush(heap, (nd",
+   "bloc_argmax_egal_cache": 48,
+   "bloc_vs_cache_max_abs": 5.4140625,
+   "bytes_complet": 268879970,
+   "bytes_extrait": 597084
+  },
+  {
+   "name": "agent_outils",
+   "tokens": 595,
+   "positions_saved": [
+    563,
+    594
+   ],
+   "detail_layers": [
+    0,
+    1,
+    3,
+    38,
+    39
+   ],
+   "taps": 451,
+   "prefill_seconds": 0.2600119113922119,
+   "decode_tokens": 52,
+   "decode_text": "<tool_call>\n<function=read_file>\n<parameter=path>\ntests/test_parser.py\n</parameter>\n</function>\n</tool_call><tool_call>\n<function=list_directory>\n<parameter=path>\n.\n</parameter>\n</function>\n</tool_call><|im_end|>",
+   "bloc_argmax_egal_cache": 52,
+   "bloc_vs_cache_max_abs": 11.5,
+   "bytes_complet": 120208522,
+   "bytes_extrait": 9087058
+  },
+  {
+   "name": "long2600",
+   "tokens": 2600,
+   "positions_saved": [
+    2584,
+    2599
+   ],
+   "detail_layers": [],
+   "taps": 172,
+   "prefill_seconds": 0.45035481452941895,
+   "decode_tokens": 16,
+   "decode_text": "://qianwen-res.oss-cn-beijing.aliyuncs.com/Q",
+   "bloc_argmax_egal_cache": 16,
+   "bloc_vs_cache_max_abs": 4.29296875,
+   "bytes_complet": 24658518,
+   "bytes_extrait": 15217817
+  }
+ ],
+ "format": "npz ; clé = « nom|type » ; bf16 = bits BF16 en uint16 (numpy : a.view) ; « |in » entrée, « |out » sortie du module ; « #n » = n-ième appel du module",
+ "fichiers": {
+  "agent_outils.npz": "df2b90c9084be99771258e405baa3f69b73a13a61d9595c2d1f5a0e3ecb21068",
+  "code96.npz": "22d26e7c653cdd1128f07fa946ecd4078a22fcec487012b28412f9ca5e0e0c1f",
+  "long2600.npz": "82a1bd98ab0075969fd64553a60aca10f729990b29a3dcc4735ff3215253b29f",
+  "prose96.npz": "0db4d0cb0f576ef95b7b568248bbd2c2d7e5c24b389ac820127f790f1282938e"
+ }
+}

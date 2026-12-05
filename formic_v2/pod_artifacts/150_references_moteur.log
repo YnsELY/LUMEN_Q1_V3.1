@@ -1,0 +1,10 @@
+[q4_model] restauré 971 tenseurs, 70.08 Go en 5.2s
+[chargement coeur] 20894 matrices E8 écrites dans le modèle (494 groupes différents du modèle d'avant) ; 477 petits tenseurs (0 différents) ; 88s
+[références] prose96 : 96 jetons, 451 prises, complet 268.9 Mo, extrait 9.1 Mo ; décodage 48 jetons, bloc = cache sur 43 ; écart max 4.969 ; 4s
+[références] code96 : 96 jetons, 451 prises, complet 268.9 Mo, extrait 0.6 Mo ; décodage 48 jetons, bloc = cache sur 48 ; écart max 5.414 ; 3s
+[références] agent_outils : 595 jetons, 451 prises, complet 120.2 Mo, extrait 9.1 Mo ; décodage 52 jetons, bloc = cache sur 52 ; écart max 11.500 ; 4s
+[références] long2600 : 2600 jetons, 172 prises, complet 24.7 Mo, extrait 15.2 Mo ; décodage 16 jetons, bloc = cache sur 16 ; écart max 4.293 ; 3s
+[q4_model] restauré 971 tenseurs, 70.08 Go en 6.5s
+[références] terminé en 108s
+
+[job 150_references_moteur OK in 113.6s]

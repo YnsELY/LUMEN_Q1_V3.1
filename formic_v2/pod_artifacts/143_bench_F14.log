@@ -1,0 +1,28 @@
+[q4_model] restauré 971 tenseurs, 70.08 Go en 5.6s
+[chargement coeur] 20894 matrices E8 écrites dans le modèle (494 groupes différents du modèle d'avant) ; 477 petits tenseurs (0 différents) ; 66s
+[F14] contrôle du chargement : 246/246 sorties identiques à celles enregistrées pour F14 ; valide=0.5976 ; 464s
+    lot 1 : 2 invites (T=6581, max 512) : 84 pas en 10s ; 2/3641 faits en 10s
+    lot 6 : 13 invites (T=2433, max 512) : 152 pas en 14s ; 52/3641 faits en 93s
+    lot 11 : 22 invites (T=1803, max 512) : 145 pas en 19s ; 146/3641 faits en 185s
+    lot 16 : 25 invites (T=1646, max 512) : 128 pas en 19s ; 264/3641 faits en 285s
+    lot 21 : 33 invites (T=1369, max 512) : 160 pas en 28s ; 420/3641 faits en 432s
+    lot 26 : 42 invites (T=1165, max 512) : 160 pas en 34s ; 609/3641 faits en 635s
+    lot 31 : 54 invites (T=974, max 512) : 294 pas en 69s ; 855/3641 faits en 960s
+    lot 36 : 64 invites (T=854, max 512) : 267 pas en 73s ; 1153/3641 faits en 1362s
+    lot 41 : 64 invites (T=652, max 512) : 264 pas en 71s ; 1473/3641 faits en 1747s
+    lot 46 : 64 invites (T=530, max 512) : 307 pas en 80s ; 1793/3641 faits en 2116s
+    lot 51 : 64 invites (T=430, max 512) : 483 pas en 122s ; 2113/3641 faits en 2513s
+    lot 56 : 64 invites (T=354, max 512) : 254 pas en 66s ; 2433/3641 faits en 2851s
+    lot 61 : 64 invites (T=313, max 512) : 266 pas en 69s ; 2753/3641 faits en 3180s
+    lot 66 : 64 invites (T=289, max 512) : 179 pas en 47s ; 3073/3641 faits en 3532s
+    lot 71 : 64 invites (T=269, max 512) : 340 pas en 85s ; 3393/3641 faits en 3844s
+    lot 75 : 56 invites (T=236, max 512) : 177 pas en 41s ; 3641/3641 faits en 4117s
+[bfcl F14] 3641 invites, 75 lots, 4117s
+    lot 1 : 64 invites (T=475, max 512) : 512 pas en 135s ; 64/542 faits en 135s
+    lot 6 : 64 invites (T=119, max 512) : 512 pas en 129s ; 384/542 faits en 764s
+    lot 9 : 30 invites (T=99, max 512) : 454 pas en 57s ; 542/542 faits en 1079s
+[evalplus F14] 542 invites, 9 lots, 1079s ; {'n': 542, 'closed': 505, 'truncated': 37}
+[q4_model] restauré 971 tenseurs, 70.08 Go en 6.0s
+[F14] terminé en 5670s
+
+[job 143_bench_F14 OK in 5675.5s]

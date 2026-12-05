@@ -36,7 +36,10 @@
   longue réflexion n'est pas mesuré ici.
 * **Plafond d'EvalPlus dans cet environnement.** Les solutions de référence d'EvalPlus, passées par la même chaîne, obtiennent
   97,6 % sur HumanEval+ et 98,4 % sur MBPP+ au lieu de 100 % : quelques tests dépassent le temps limite sur ce pod. Ce plafond est
-  le même pour les deux modèles.
+  le même pour les deux modèles. Pour la même raison, la notation n'est pas exactement répétable : rejouée deux fois sur les mêmes
+  réponses du BF16, elle a donné 86,0 % puis 86,6 % sur HumanEval+ (un problème d'écart).
+* **Réponses de code coupées.** 39 réponses du BF16 et 37 de Formic V2, sur 542, n'avaient pas fermé leur bloc de code à 512 jetons ;
+  elles sont notées telles quelles. Avec le plafond de 768 jetons d'EvalPlus, les deux scores seraient sans doute un peu plus hauts.
 * **Même graphe PyTorch, pas un moteur.** Comme pour la KL : Formic V2 tourne avec ses poids décodés en BF16. Aucun runtime ne lit
   encore le paquet LUMEN.
 * **Un seul tirage par question** (génération gloutonne) : pas de variance d'échantillonnage mesurée.

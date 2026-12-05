@@ -1,0 +1,24 @@
+[q4_model] restauré 971 tenseurs, 70.08 Go en 5.5s
+    lot 1 : 32 invites (T=356, max 512) : 160 pas en 22s ; 32/32 faits en 22s
+[pilote] simple_python_5 True [('solve_quadratic', {'a': '3', 'b': '-11', 'c': '-4', 'root_type': 'all'})] ''
+[pilote] simple_python_15 True [('integrate', {'function': 'x^3', 'start_x': '-2', 'end_x': '3', 'method': 'simpson'})] "I'll calculate the area under the curve for the function y = x^3 from x = -2 to x = 3 using Simpson's method."
+[pilote] simple_python_29 True [('calculate_final_speed', {'initial_speed': '0', 'time': '5', 'gravity': '-9.81'})] 'To calculate the final speed of an object dropped from rest after falling for 5 seconds, we can use the `calculate_final'
+    lot 1 : 2 invites (T=6581, max 512) : 70 pas en 6s ; 2/3641 faits en 6s
+    lot 6 : 13 invites (T=2433, max 512) : 131 pas en 13s ; 52/3641 faits en 84s
+    lot 11 : 22 invites (T=1803, max 512) : 143 pas en 19s ; 146/3641 faits en 179s
+    lot 16 : 25 invites (T=1646, max 512) : 160 pas en 22s ; 264/3641 faits en 284s
+    lot 21 : 33 invites (T=1369, max 512) : 160 pas en 28s ; 420/3641 faits en 423s
+    lot 26 : 42 invites (T=1165, max 512) : 160 pas en 34s ; 609/3641 faits en 630s
+    lot 31 : 54 invites (T=974, max 512) : 273 pas en 64s ; 855/3641 faits en 903s
+    lot 36 : 64 invites (T=854, max 512) : 220 pas en 62s ; 1153/3641 faits en 1312s
+    lot 41 : 64 invites (T=652, max 512) : 264 pas en 71s ; 1473/3641 faits en 1709s
+    lot 46 : 64 invites (T=530, max 512) : 251 pas en 67s ; 1793/3641 faits en 2091s
+    lot 51 : 64 invites (T=430, max 512) : 448 pas en 113s ; 2113/3641 faits en 2485s
+    lot 56 : 64 invites (T=354, max 512) : 441 pas en 110s ; 2433/3641 faits en 2874s
+    lot 61 : 64 invites (T=313, max 512) : 233 pas en 60s ; 2753/3641 faits en 3195s
+    lot 66 : 64 invites (T=289, max 512) : 277 pas en 71s ; 3073/3641 faits en 3561s
+    lot 71 : 64 invites (T=269, max 512) : 160 pas en 42s ; 3393/3641 faits en 3819s
+    lot 75 : 56 invites (T=236, max 512) : 160 pas en 37s ; 3641/3641 faits en 4041s
+[bfcl BF16] 3641 invites, 75 lots, 4041s
+
+[job 140_bench_bfcl_BF16 OK in 4071.2s]

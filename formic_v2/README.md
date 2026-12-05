@@ -26,6 +26,17 @@ Code : `jobs/100_F14_paquet_final.py` (paquet), `jobs/101_assemble_paquet.py` (a
 `lab/gguf_load.py` (GGUF dans le graphe du professeur), `jobs/110_gguf_template.py` et `jobs/111_make_gguf_jobs.py` (un job par GGUF),
 `jobs/120_classement_gguf.py` (tableaux). Les poids (paquet final, GGUF) ne sont pas dans le dépôt.
 
+## Suite du 5 décembre (après-midi) : deux benchmarks publics face au BF16
+
+| Document | Contenu |
+|---|---|
+| **`BENCHMARKS_PUBLICS_FORMIC_V2.md`** | BFCL v4 (3 641 questions à un tour) et EvalPlus (HumanEval+ et MBPP+, 542 problèmes), passés à l'identique par le BF16 et par le paquet final F14 relu depuis `coeur.tar` ; écarts appariés, méthode, limites |
+| `results/bench_publics.json`, `results/bench_bfcl_detail_<modèle>.json` | scores par catégorie, écarts appariés (bootstrap, McNemar), résultat par question |
+| `results/bench_chargement_F14.json`, `results/vitesse_pod.json` | contrôle du rechargement du paquet (246 sorties sur 246 identiques) ; vitesse de génération sur le pod |
+
+Code : `lab/bench_gen.py` (génération par lots), `lab/bench_bfcl.py`, `lab/bench_evalplus.py` (adaptateurs), `lab/q4_load_pkg.py`
+(paquet -> modèle), `jobs/140` à `jobs/144` (génération, notation, rapport), `jobs/130_vitesse_pod.py`.
+
 ## Dossiers
 
 * `lab/` : chargement du professeur, passe E8-LDLQ couche par couche (`q4_quant.py`), table PLE (`q4_ple.py`), évaluation P-Q

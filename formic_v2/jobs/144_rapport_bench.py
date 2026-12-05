@@ -28,7 +28,7 @@ L += ["", "Agrégats calculés comme le classement BFCL (moyenne des catégories
       f"| Agrégat | {NOM[a]} | {NOM[b]} |", "|---|---:|---:|"]
 for k, lab in (("non_live_ast", "Non-Live AST"), ("live_ast", "Live AST"), ("irrelevance", "Irrelevance"), ("live_irrelevance", "Live irrelevance"), ("live_relevance", "Live relevance (16 questions)")):
     L.append(f"| {lab} | {pc(ga[k])} % | {pc(gb[k])} % |")
-L += ["", f"Réponses sans fin de tour (coupées à 512 jetons) : {B[a]['sans_fin_de_tour']} pour {a}, {B[b]['sans_fin_de_tour']} pour {b}.", ""]
+L += ["", f"Réponses arrêtées avant la fin de leur tour (règle des 160 jetons sans appel, ou plafond de 512 jetons) : {B[a]['sans_fin_de_tour']} pour {a}, {B[b]['sans_fin_de_tour']} pour {b}.", ""]
 E = d["evalplus"]; ce = E[f"{b}_moins_{a}"]
 L += ["## 3. EvalPlus : HumanEval+ et MBPP+ (mesuré)", "", f"| Jeu de tests | Problèmes | {NOM[a]} | {NOM[b]} | Écart en points (IC 95 %) | Gagnés / perdus | McNemar p |", "|---|---:|---:|---:|---:|---:|---:|"]
 for ds, lab in (("humaneval", "HumanEval"), ("mbpp", "MBPP")):

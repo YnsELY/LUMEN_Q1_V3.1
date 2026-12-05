@@ -1,0 +1,7 @@
+[q4_model] restauré 971 tenseurs, 70.08 Go en 5.7s
+    lot 1 : 64 invites (T=475, max 512) : 512 pas en 135s ; 64/542 faits en 135s
+    lot 6 : 64 invites (T=119, max 512) : 512 pas en 128s ; 384/542 faits en 780s
+    lot 9 : 30 invites (T=99, max 512) : 434 pas en 54s ; 542/542 faits en 1092s
+[evalplus BF16] 542 invites, 9 lots, 1092s ; {'n': 542, 'closed': 503, 'truncated': 39}
+
+[job 141_bench_evalplus_BF16 OK in 1097.6s]

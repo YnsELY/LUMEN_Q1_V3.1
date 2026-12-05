@@ -250,6 +250,27 @@
    "heures_ecoulees": 15.165,
    "depense_estimee_usd": 41.25,
    "credit_restant_estime_usd": 8.75
+  },
+  {
+   "utc": "2026-12-05T12:32:30+00:00",
+   "etape": "BF16 terminé (BFCL + EvalPlus), F14 en génération",
+   "heures_ecoulees": 16.672,
+   "depense_estimee_usd": 45.35,
+   "credit_restant_estime_usd": 4.65
+  },
+  {
+   "utc": "2026-12-05T14:00:57+00:00",
+   "etape": "F14 terminé (BFCL + EvalPlus), notation",
+   "heures_ecoulees": 18.146,
+   "depense_estimee_usd": 49.36,
+   "credit_restant_estime_usd": 0.64
+  },
+  {
+   "utc": "2026-12-05T14:01:59+00:00",
+   "etape": "rapport des benchmarks publics, commit",
+   "heures_ecoulees": 18.163,
+   "depense_estimee_usd": 49.4,
+   "credit_restant_estime_usd": 0.6
   }
  ]
 }

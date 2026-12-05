@@ -1,0 +1,16 @@
+{
+ "load": {
+  "e8_matrices": 20894,
+  "groups_changed": 494,
+  "raw_tensors": 477,
+  "raw_changed": 0,
+  "seconds": 66.29756760597229
+ },
+ "ple": [
+  "global",
+  0.0638427734375
+ ],
+ "toolcalls_same": 246,
+ "toolcalls_n": 246,
+ "toolcalls_valide": 0.5975609756097561
+}

@@ -194,6 +194,62 @@
    "heures_ecoulees": 14.503,
    "depense_estimee_usd": 39.45,
    "credit_restant_estime_usd": 10.55
+  },
+  {
+   "utc": "2026-12-05T10:29:01+00:00",
+   "etape": "question benchmark",
+   "heures_ecoulees": 14.614,
+   "depense_estimee_usd": 39.75,
+   "credit_restant_estime_usd": 10.25
+  },
+  {
+   "utc": "2026-12-05T10:31:00+00:00",
+   "etape": "mesure vitesse pod (job 130)",
+   "heures_ecoulees": 14.647,
+   "depense_estimee_usd": 39.84,
+   "credit_restant_estime_usd": 10.16
+  },
+  {
+   "utc": "2026-12-05T10:33:02+00:00",
+   "etape": "question moteur Formic / Terminal Bench",
+   "heures_ecoulees": 14.681,
+   "depense_estimee_usd": 39.93,
+   "credit_restant_estime_usd": 10.07
+  },
+  {
+   "utc": "2026-12-05T10:36:23+00:00",
+   "etape": "question LiveCodeBench réflexion",
+   "heures_ecoulees": 14.737,
+   "depense_estimee_usd": 40.08,
+   "credit_restant_estime_usd": 9.92
+  },
+  {
+   "utc": "2026-12-05T10:38:32+00:00",
+   "etape": "lecture des benchmarks publiés (score.png)",
+   "heures_ecoulees": 14.772,
+   "depense_estimee_usd": 40.18,
+   "credit_restant_estime_usd": 9.82
+  },
+  {
+   "utc": "2026-12-05T10:41:03+00:00",
+   "etape": "question benchmarks agentiques/code",
+   "heures_ecoulees": 14.814,
+   "depense_estimee_usd": 40.29,
+   "credit_restant_estime_usd": 9.71
+  },
+  {
+   "utc": "2026-12-05T10:45:52+00:00",
+   "etape": "début option A (BFCL + EvalPlus, BF16 et F14)",
+   "heures_ecoulees": 14.895,
+   "depense_estimee_usd": 40.51,
+   "credit_restant_estime_usd": 9.49
+  },
+  {
+   "utc": "2026-12-05T11:02:06+00:00",
+   "etape": "option A : génération BF16 en cours, F14 en file",
+   "heures_ecoulees": 15.165,
+   "depense_estimee_usd": 41.25,
+   "credit_restant_estime_usd": 8.75
   }
  ]
 }

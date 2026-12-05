@@ -1,0 +1,38 @@
+# Formic V2 — phase 1 : recette LUMEN pour Qwen4-35B-A3B
+
+Campagne du 4–5 décembre 2026 (pod RunPod, 1 × RTX PRO 6000 Blackwell 96 Go), mandat `../PROMPT_AGENT_FORMIC_V2_QWEN4.md`.
+Modèle : `Qwen/Qwen4-35B-A3B`, BF16, révision `849378c8db0d4537b7c6731738147378729d8920`. Aucun poids dans ce dossier.
+
+## Par où commencer
+
+| Document | Contenu |
+|---|---|
+| **`GRILLE_TAILLE_KL_VITESSE.md`** | la décision à prendre : taille du cœur → KL mesurée → ce qui tient et vitesse estimée par machine ; recommandation |
+| `RAPPORT_FORMIC_V2_PHASE1.md` | ce qui a tourné, avec quels résultats ; limites ; budget ; ce qui reste à faire |
+| `RECETTE_LUMEN_FORMIC_V2.md` | la recette retenue, ce qu'elle change par rapport à F1 et V1.5, comment la reproduire |
+| `ANALYSE_ARCHITECTURE_QWEN4.md` | l'architecture de Qwen4 au regard de LUMEN ; où la KL se perd ; pistes classées, puis leur bilan mesuré |
+| `PLAN_ADAPTATION_LUMEN_V2.md` | le plan écrit avant toute variante |
+| `results/decisions_log.md` | journal des décisions, des écarts et des erreurs corrigées, heure par heure |
+
+## Dossiers
+
+* `lab/` : chargement du professeur, passe E8-LDLQ couche par couche (`q4_quant.py`), table PLE (`q4_ple.py`), évaluation P-Q
+  (`q4_eval.py`), campagne (`q4_campaign.py`), appels d'outil, MTP, Vision, serveur de jobs. Dérivé de `formic_inkling/lab/`.
+* `jobs/` : un script par étape, dans l'ordre de la campagne ; `050_vitesse.py` (mémoire et vitesse par machine), `061_grille.py`
+  et `063_assemble_docs.py` (tableaux et assemblage de la grille et du rapport depuis `results/` et `docs_gabarits/`).
+* `data/` : construction des calibrations, du protocole P-Q et des tâches d'appel d'outil.
+* `codec/` : codec FE8 de V7 (inchangé) et export par lots.
+* `results/` : tous les résultats bruts (JSON), l'environnement, les critères enregistrés, le verrou de sélection, les manifestes
+  des paquets (taille et SHA-256 de chaque fichier).
+* `pod_artifacts/` : journaux des jobs, résultats de confirmation scellés, KL par fenêtre.
+* `docs_gabarits/` : texte de la grille et du rapport, avec des renvois aux résultats ; les nombres y sont insérés par
+  `jobs/063_assemble_docs.py`.
+
+## Régénérer la grille et le rapport
+
+```bash
+python -B jobs/063_assemble_docs.py R6p3b R10 R11 R14 R15 R18 R21 R23
+```
+
+Les paquets quantifiés ne sont pas conservés (un seul à la fois sur le disque du pod, supprimé après relecture). Les refaire :
+`RECETTE_LUMEN_FORMIC_V2.md` § 5, environ 25 min de GPU par taille.

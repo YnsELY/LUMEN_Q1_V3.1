@@ -83,8 +83,8 @@ et celles de la recette R ne sont pas concernées.
 | | **R** | idem | **1,018** [0,955 ; 1,078] | **0,0565** | 1,158 | **0,304** [0,287 ; 0,323] | 77,7 % |
 
 R contre T0 en confirmation : KL agentique **−11,8 %** [−12,7 ; −10,9], jetons écrits **−28,0 %** [−32,7 ; −23,7], KL globale
-**−13,1 %** [−13,9 ; −12,3] ; chaque domaine entre −12 % et −20 %. Plancher de la KL agentique tout jeton (professeur contre lui-même,
-bruit numérique) : 0,55 ; plancher des jetons écrits : 0,015.
+**−13,1 %** [−13,9 ; −12,3] ; chaque domaine entre −12 % et −20 %. Fond de la KL agentique tout jeton (professeur contre lui-même,
+bruit numérique) : 0,55 ; bruit numérique sur les jetons écrits : 0,015.
 
 Agentique par segment, sélection (KL ; T0 → R) : texte du modèle 0,092 → 0,069 ; raisonnement 0,136 → 0,097 ; appels d'outil
 0,026 → 0,019 ; utilisateur 0,954 → 0,803 ; déclarations d'outils 1,374 → 1,174 ; réponses d'outil 1,295 → 1,170 ; système
@@ -95,6 +95,30 @@ valides 57,7 % (56,9 % ; 56,5 %), identiques à ceux du BF16 59,3 % (T0 61,0 %).
 
 Paquet relu depuis ses fichiers : 20 894 matrices E8 et 477 petits tenseurs décodés, **0 différence** avec les poids évalués.
 Passe : 807 s ; pic 76,1 Gio ; 464 experts sur 10 240 sous le seuil pour `gate_up`, 91 pour `down`.
+
+## 4 bis. La recette aux autres tailles (phase D, mesuré)
+
+Mêmes rapports de multiplicateurs à toutes les tailles ; seul `m` change, calé sur le budget de cœur. Débits **réels** des fichiers FE8
+(bits par poids). KL sur la sélection P-Q dev : agentique / jetons écrits / globale. Chaque ligne est un paquet relu depuis ses
+fichiers sans une différence (`results/manifests/manifest_R*.json`). Machines et vitesses : `GRILLE_TAILLE_KL_VITESSE.md`.
+
+| Cœur en VRAM | m (experts) | Experts routés | DeltaNet | QSA | Expert partagé | Tête | `embed` | Connexions hyper | Moyenne E8 | KL agentique / écrits / globale |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---|
+| 6,30 Go | 2,185363 | 1,17 | 2,88 | 2,87 | 2,90 | 2,88 | 1,99 | 4,87 | 1,313 | 1,890 / 0,2650 / 1,028 |
+| 10,00 Go | 1,089199 | 2,00 | 3,88 | 3,86 | 3,89 | 4,00 | 2,95 | 5,87 | 2,160 | 1,071 / 0,0663 / 0,361 |
+| 11,03 Go | 0,915445 | 2,24 | 4,12 | 4,11 | 4,14 | 4,40 | 3,19 | 6,12 | 2,395 | 0,955 / 0,0536 / 0,296 |
+| 14,00 Go | 0,562016 | 2,91 | 4,83 | 4,81 | 4,84 | 5,35 | 3,89 | 6,83 | 3,075 | 0,774 / 0,0319 / 0,196 |
+| 15,00 Go | 0,478195 | 3,14 | 5,06 | 5,05 | 5,08 | 5,59 | 4,12 | 7,06 | 3,304 | 0,738 / 0,0260 / 0,177 |
+| 18,00 Go | 0,296054 | 3,82 | 5,75 | 5,74 | 5,77 | 6,37 | 4,81 | 7,76 | 3,990 | 0,660 / 0,0181 / 0,140 |
+| 21,00 Go | 0,183635 | 4,51 | 6,44 | 6,43 | 6,47 | 7,01 | 5,50 | 8,46 | 4,676 | 0,619 / 0,0144 / 0,122 |
+| 22,99 Go | 0,133561 | 4,97 | 6,90 | 6,89 | 6,93 | 7,25 | 5,96 | 8,92 | 5,132 | 0,604 / 0,0127 / 0,116 |
+
+Le coût « idéal » affiché par la passe (`ideal_bykind` dans `variant_R*.json`) est faux au-delà de ~8 bpw (connexions hyper des cœurs de
+18 Go et plus) ; seuls les octets réels font foi.
+
+La tête absorbe le reliquat du budget : son débit réel s'écarte donc un peu du nominal (celui de DeltaNet et de QSA), de 0 à +0,6 bit
+selon la taille. À 6,3 Go, une première passe (R6p3, hors grille) avait poussé la tête à 1,32 bpw : à ce débit les experts coûtent plus
+que l'estimation étalonnée à 11 Go. La ligne 6,30 Go ci-dessus est la passe refaite avec un plan recalé (R6p3b).
 
 ## 5. Reproduire
 
@@ -108,6 +132,10 @@ lab/submit_v2.sh jobs/002_teacher_gen.py 3000 && python -B data/assemble_protoco
 lab/submit_v2.sh jobs/009_teacher_gen_cal.py 3000 && python -B data/build_cal_agentic_v2.py final && python -B data/build_cal_B_v2.py
 for j in 003_teacher_cache 005_fixed_blocks 007_T0; do lab/submit_v2.sh jobs/$j.py 3000; done  # caches, MTP et Vision, témoin (budget de référence)
 python -B jobs/031_make_grid_jobs.py && lab/submit_v2.sh jobs/032_R11.py 6000                  # recette R à la taille de référence
+for j in 033_R10 034_R14 038b_R15 036_R18 035_R21 038d_R23; do lab/submit_v2.sh jobs/$j.py 3000; done   # autres tailles (~25 min chacune)
+lab/submit_v2.sh jobs/037_R6p3.py 3000 && lab/submit_v2.sh jobs/038e_R6p3b.py 3000              # 6,3 Go : seconde passe au plan recalé sur la première
+python -B jobs/062_gel.py gel && python -B jobs/062_gel.py lire T0 R11                         # gel, puis lecture unique de la confirmation
+python -B jobs/063_assemble_docs.py R6p3b R10 R11 R14 R15 R18 R21 R23                          # grille et rapport depuis results/
 ```
 
 Les paquets ne sont pas dans le dépôt : un seul à la fois sur le disque du pod, supprimé après relecture ; leurs manifestes (taille

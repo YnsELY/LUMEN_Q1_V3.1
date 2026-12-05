@@ -1,4 +1,18 @@
 {
+ "pcie_assumptions": {
+  "pess": {
+   "rate_bytes_per_s": 3000000000.0,
+   "per_transfer_s": 6e-05
+  },
+  "central": {
+   "rate_bytes_per_s": 8000000000.0,
+   "per_transfer_s": 3e-05
+  },
+  "opt": {
+   "rate_bytes_per_s": 16000000000.0,
+   "per_transfer_s": 1.5e-05
+  }
+ },
  "calibration": {
   "assumptions": {
    "v1": {
@@ -46,206 +60,1290 @@
   "base": 1276,
   "experts_batched": 716
  },
+ "machines": {
+  "RTX 3060 Ti 8 Go": {
+   "mem_gib": 8,
+   "gpu_fraction": null,
+   "cap_bytes": 8089934592.0,
+   "max_core_4k": 7140512512.0,
+   "max_core_32k": 6534959872.0,
+   "bandwidth": 448000000000.0
+  },
+  "RTX 3060 12 Go": {
+   "mem_gib": 12,
+   "gpu_fraction": null,
+   "cap_bytes": 12384901888.0,
+   "max_core_4k": 11435479808.0,
+   "max_core_32k": 10829927168.0,
+   "bandwidth": 360000000000.0
+  },
+  "RTX 4070 12 Go": {
+   "mem_gib": 12,
+   "gpu_fraction": null,
+   "cap_bytes": 12384901888.0,
+   "max_core_4k": 11435479808.0,
+   "max_core_32k": 10829927168.0,
+   "bandwidth": 504000000000.0
+  },
+  "RTX 5070 12 Go": {
+   "mem_gib": 12,
+   "gpu_fraction": null,
+   "cap_bytes": 12384901888.0,
+   "max_core_4k": 11435479808.0,
+   "max_core_32k": 10829927168.0,
+   "bandwidth": 672000000000.0
+  },
+  "RTX 4060 Ti 16 Go": {
+   "mem_gib": 16,
+   "gpu_fraction": null,
+   "cap_bytes": 16679869184.0,
+   "max_core_4k": 15730447104.0,
+   "max_core_32k": 15124894464.0,
+   "bandwidth": 288000000000.0
+  },
+  "RTX 5060 Ti 16 Go": {
+   "mem_gib": 16,
+   "gpu_fraction": null,
+   "cap_bytes": 16679869184.0,
+   "max_core_4k": 15730447104.0,
+   "max_core_32k": 15124894464.0,
+   "bandwidth": 448000000000.0
+  },
+  "RTX 3090 24 Go": {
+   "mem_gib": 24,
+   "gpu_fraction": null,
+   "cap_bytes": 25269803776.0,
+   "max_core_4k": 24320381696.0,
+   "max_core_32k": 23714829056.0,
+   "bandwidth": 936000000000.0
+  },
+  "MacBook Air M3 24 Go": {
+   "mem_gib": 24,
+   "gpu_fraction": 0.6666666666666666,
+   "cap_bytes": 17179869184.0,
+   "max_core_4k": 16230447104.0,
+   "max_core_32k": 15624894464.0,
+   "bandwidth": 100000000000.0
+  },
+  "MacBook M4 16 Go": {
+   "mem_gib": 16,
+   "gpu_fraction": 0.6666666666666666,
+   "cap_bytes": 11453246122.666666,
+   "max_core_4k": 10503824042.666666,
+   "max_core_32k": 9898271402.666666,
+   "bandwidth": 120000000000.0
+  }
+ },
  "points": {
-  "T0": {
-   "core_bytes": 11018563229,
+  "R6p3b": {
+   "core_bytes": 6298282288,
    "bpw": {
-    "experts": 2.195939871653992,
-    "partage": 3.1252172769449738,
-    "deltanet": 3.107886940448597,
-    "qsa": 3.10557975137745,
-    "tete": 3.1495298325744527,
-    "embed": 3.14955598998383,
-    "hc": 16.0,
+    "experts": 1.1722242419918378,
+    "partage": 2.898223940531413,
+    "deltanet": 2.884668739636739,
+    "qsa": 2.874050873976487,
+    "tete": 2.875523927039707,
+    "embed": 1.9854052986066366,
+    "hc": 4.865264303890275,
     "indexeur": 16.0,
     "ple_proj": 16.0,
     "routeur": 16.0,
     "petits": 16.0
    },
-   "bytes_per_token": 1828866240.4356885,
-   "acceptance_used": null,
+   "bytes_per_token": 1170223845.0762565,
+   "acceptance_used": 0.6870379497289305,
+   "acceptance_source": "mesurée",
    "machines": {
     "RTX 3060 Ti 8 Go": {
-     "fits_4k": false,
-     "fits_32k": false,
-     "headroom_4k_gb": -4.467985309,
-     "pess": 42.11134623984737,
-     "central": 52.031504108919584,
-     "central_mtp": 52.031504108919584,
-     "opt": 79.39087862149117
+     "fits_4k": true,
+     "fits_32k": true,
+     "headroom_4k_gb": 0.842230224,
+     "headroom_32k_gb": 0.236677584,
+     "max_ctx_tokens": 43974,
+     "pess": 44.92352623016549,
+     "central": 56.39328585494704,
+     "central_mtp": 64.54665619636057,
+     "opt": 130.87673706894836
     },
     "RTX 3060 12 Go": {
-     "fits_4k": false,
-     "fits_32k": false,
-     "headroom_4k_gb": -0.467985309,
-     "pess": 40.39498325301341,
-     "central": 49.43616712872454,
-     "central_mtp": 49.43616712872454,
-     "opt": 73.50300743677167
+     "fits_4k": true,
+     "fits_32k": true,
+     "headroom_4k_gb": 5.13719752,
+     "headroom_32k_gb": 4.53164488,
+     "max_ctx_tokens": 247334,
+     "pess": 43.6573311998699,
+     "central": 54.41224413854013,
+     "central_mtp": 62.7497254865477,
+     "opt": 123.69451775367949
     },
     "RTX 4070 12 Go": {
-     "fits_4k": false,
-     "fits_32k": false,
-     "headroom_4k_gb": -0.467985309,
-     "pess": 42.940677273815446,
-     "central": 53.303488899416784,
-     "central_mtp": 53.303488899416784,
-     "opt": 82.39079539040443
+     "fits_4k": true,
+     "fits_32k": true,
+     "headroom_4k_gb": 5.13719752,
+     "headroom_32k_gb": 4.53164488,
+     "max_ctx_tokens": 247334,
+     "pess": 45.5236737876685,
+     "central": 57.3422482853057,
+     "central_mtp": 65.39791322446658,
+     "opt": 134.42457860346485
     },
     "RTX 5070 12 Go": {
-     "fits_4k": false,
-     "fits_32k": false,
-     "headroom_4k_gb": -0.467985309,
-     "pess": 44.701353333354206,
-     "central": 56.04362246263702,
-     "central_mtp": 56.04362246263702,
-     "opt": 89.12637269180439
+     "fits_4k": true,
+     "fits_32k": true,
+     "headroom_4k_gb": 5.13719752,
+     "headroom_32k_gb": 4.53164488,
+     "max_ctx_tokens": 247334,
+     "pess": 46.77339485975826,
+     "central": 59.339322469319846,
+     "central_mtp": 67.1696116313489,
+     "opt": 142.13039605804195
     },
     "RTX 4060 Ti 16 Go": {
      "fits_4k": true,
      "fits_32k": true,
-     "headroom_4k_gb": 3.532014691,
-     "pess": 38.40289170372871,
-     "central": 46.48511657511232,
-     "central_mtp": 46.48511657511232,
-     "opt": 67.16348871161344
+     "headroom_4k_gb": 9.432164816,
+     "headroom_32k_gb": 8.826612176,
+     "max_ctx_tokens": 450694,
+     "pess": 42.145466314932605,
+     "central": 52.08360286914693,
+     "central_mtp": 60.60247221193144,
+     "opt": 115.61916708337873
     },
     "RTX 5060 Ti 16 Go": {
      "fits_4k": true,
      "fits_32k": true,
-     "headroom_4k_gb": 3.532014691,
-     "pess": 42.11134623984737,
-     "central": 52.031504108919584,
-     "central_mtp": 52.031504108919584,
-     "opt": 79.39087862149117
+     "headroom_4k_gb": 9.432164816,
+     "headroom_32k_gb": 8.826612176,
+     "max_ctx_tokens": 450694,
+     "pess": 44.92352623016549,
+     "central": 56.39328585494704,
+     "central_mtp": 64.54665619636057,
+     "opt": 130.87673706894836
     },
     "RTX 3090 24 Go": {
      "fits_4k": true,
      "fits_32k": true,
-     "headroom_4k_gb": 11.532014691,
-     "pess": 46.3079829428206,
-     "central": 58.592245297342025,
-     "central_mtp": 58.592245297342025,
-     "opt": 95.74980922849065
+     "headroom_4k_gb": 18.022099408,
+     "headroom_32k_gb": 17.416546768,
+     "max_ctx_tokens": 857415,
+     "pess": 47.88571840484892,
+     "central": 61.14110382534445,
+     "central_mtp": 68.74547794701647,
+     "opt": 149.37592285872293
     },
     "MacBook Air M3 24 Go": {
      "fits_4k": true,
      "fits_32k": true,
-     "headroom_4k_gb": 4.032014691,
-     "pess": 11.952259852618177,
-     "central": 14.639784829023526,
-     "central_mtp": 14.639784829023526,
-     "opt": 21.81595698967018
+     "headroom_4k_gb": 9.932164816,
+     "headroom_32k_gb": 9.326612176,
+     "max_ctx_tokens": 474368,
+     "pess": 12.902506135469874,
+     "central": 16.091359971865526,
+     "central_mtp": 18.54448594828933,
+     "opt": 36.64727714082049
     },
     "MacBook M4 16 Go": {
-     "fits_4k": false,
-     "fits_32k": false,
-     "headroom_4k_gb": -1.467985309,
-     "pess": 12.374008326815956,
-     "central": 15.277581721265234,
-     "central_mtp": 15.277581721265234,
-     "opt": 23.263183483709483
+     "fits_4k": true,
+     "fits_32k": true,
+     "headroom_4k_gb": 4.205541754666666,
+     "headroom_32k_gb": 3.599989114666666,
+     "max_ctx_tokens": 203222,
+     "pess": 13.213588170173756,
+     "central": 16.578112161202775,
+     "central_mtp": 18.985958373646348,
+     "opt": 38.41237646190679
     }
    }
   },
-  "V1_hc": {
-   "core_bytes": 11026361408,
+  "R10": {
+   "core_bytes": 9999927264,
    "bpw": {
-    "experts": 2.3182860967033294,
-    "partage": 3.2539459971982203,
-    "deltanet": 3.23639011779948,
-    "qsa": 3.2340014574145415,
-    "tete": 3.577053790536479,
-    "embed": 3.278407673073836,
-    "hc": 3.2432276069853883,
+    "experts": 2.0047531669338543,
+    "partage": 3.890660349527995,
+    "deltanet": 3.8751487811406453,
+    "qsa": 3.863130129300631,
+    "tete": 4.004154134534069,
+    "embed": 2.9457690209457557,
+    "hc": 5.870651621877411,
     "indexeur": 16.0,
     "ple_proj": 16.0,
     "routeur": 16.0,
     "petits": 16.0
    },
-   "bytes_per_token": 1352263234.4089823,
-   "acceptance_used": null,
+   "bytes_per_token": 1563370979.9293694,
+   "acceptance_used": 0.8084210136030654,
+   "acceptance_source": "interpolée entre R6p3b et R11",
    "machines": {
     "RTX 3060 Ti 8 Go": {
      "fits_4k": false,
      "fits_32k": false,
-     "headroom_4k_gb": -4.475783488,
-     "pess": 44.109401694599505,
-     "central": 55.11627928864369,
-     "central_mtp": 55.11627928864369,
-     "opt": 86.80374769194896
+     "headroom_4k_gb": -2.859414752,
+     "headroom_32k_gb": -3.464967392,
+     "max_ctx_tokens": 0,
+     "pess": 43.20146764428166,
+     "central": 53.70592972907301,
+     "central_mtp": 66.33860809616209,
+     "opt": 129.04369424053905,
+     "hybrid": {
+      "expert_fraction_vram": 0.6689686036861292,
+      "cold_activation_fraction": 0.12726902618985458,
+      "cold_reads_per_token": 40.72608838075347,
+      "cold_bytes_per_token": 32104417.06365658,
+      "pess": 27.553978687902234,
+      "central": 41.9203676108082,
+      "opt": 47.08688676130583
+     }
     },
     "RTX 3060 12 Go": {
-     "fits_4k": false,
-     "fits_32k": false,
-     "headroom_4k_gb": -0.475783488,
-     "pess": 42.70412177117674,
-     "central": 52.939465285850055,
-     "central_mtp": 52.939465285850055,
-     "opt": 81.52431206757088
+     "fits_4k": true,
+     "fits_32k": true,
+     "headroom_4k_gb": 1.435552544,
+     "headroom_32k_gb": 0.829999904,
+     "max_ctx_tokens": 72067,
+     "pess": 41.649540253497804,
+     "central": 51.328312646549726,
+     "central_mtp": 63.93881940579744,
+     "opt": 120.26333915062439
     },
     "RTX 4070 12 Go": {
-     "fits_4k": false,
-     "fits_32k": false,
-     "headroom_4k_gb": -0.475783488,
-     "pess": 44.779204152367754,
-     "central": 56.16604635866089,
-     "central_mtp": 56.16604635866089,
-     "opt": 89.43639049804848
+     "fits_4k": true,
+     "fits_32k": true,
+     "headroom_4k_gb": 1.435552544,
+     "headroom_32k_gb": 0.829999904,
+     "max_ctx_tokens": 72067,
+     "pess": 43.94578079227601,
+     "central": 54.8610477017621,
+     "central_mtp": 67.49000530068288,
+     "opt": 133.4731466513293
     },
     "RTX 5070 12 Go": {
-     "fits_4k": false,
-     "fits_32k": false,
-     "headroom_4k_gb": -0.475783488,
-     "pess": 46.18174628522376,
-     "central": 58.39029704606578,
-     "central_mtp": 58.39029704606578,
-     "opt": 95.21167897032568
+     "fits_4k": true,
+     "fits_32k": true,
+     "headroom_4k_gb": 1.435552544,
+     "headroom_32k_gb": 0.829999904,
+     "max_ctx_tokens": 72067,
+     "pess": 45.51409507561395,
+     "central": 57.32705127270573,
+     "central_mtp": 69.91701602989703,
+     "opt": 143.31154557133826
     },
     "RTX 4060 Ti 16 Go": {
      "fits_4k": true,
      "fits_32k": true,
-     "headroom_4k_gb": 3.524216512,
-     "pess": 41.040039493964024,
-     "central": 50.40575527481588,
-     "central_mtp": 50.40575527481588,
-     "opt": 75.66709356185892
+     "headroom_4k_gb": 5.73051984,
+     "headroom_32k_gb": 5.1249672,
+     "max_ctx_tokens": 275427,
+     "pess": 39.82856955790112,
+     "central": 48.590484087540204,
+     "central_mtp": 61.12459953869129,
+     "opt": 110.67872182764881
     },
     "RTX 5060 Ti 16 Go": {
      "fits_4k": true,
      "fits_32k": true,
-     "headroom_4k_gb": 3.524216512,
-     "pess": 44.109401694599505,
-     "central": 55.11627928864369,
-     "central_mtp": 55.11627928864369,
-     "opt": 86.80374769194896
+     "headroom_4k_gb": 5.73051984,
+     "headroom_32k_gb": 5.1249672,
+     "max_ctx_tokens": 275427,
+     "pess": 43.20146764428166,
+     "central": 53.70592972907301,
+     "central_mtp": 66.33860809616209,
+     "opt": 129.04369424053905
     },
     "RTX 3090 24 Go": {
      "fits_4k": true,
      "fits_32k": true,
-     "headroom_4k_gb": 11.524216512,
-     "pess": 47.43900439154746,
-     "central": 60.41472350314438,
-     "central_mtp": 60.41472350314438,
-     "opt": 100.71470592679943
+     "headroom_4k_gb": 14.320454432,
+     "headroom_32k_gb": 13.714901792,
+     "max_ctx_tokens": 682147,
+     "pess": 46.93128377221731,
+     "central": 59.59367323251628,
+     "central_mtp": 72.11125863124427,
+     "opt": 152.84455057555863
     },
     "MacBook Air M3 24 Go": {
      "fits_4k": true,
      "fits_32k": true,
-     "headroom_4k_gb": 4.024216512,
-     "pess": 12.625087120913012,
-     "central": 15.662147986999747,
-     "central_mtp": 15.662147986999747,
-     "opt": 24.166733818627396
+     "headroom_4k_gb": 6.23051984,
+     "headroom_32k_gb": 5.6249672,
+     "max_ctx_tokens": 299101,
+     "pess": 12.317945117274554,
+     "central": 15.192211794286035,
+     "central_mtp": 18.91049062276867,
+     "opt": 35.67429129917193
+    },
+    "MacBook M4 16 Go": {
+     "fits_4k": true,
+     "fits_32k": false,
+     "headroom_4k_gb": 0.503896778666666,
+     "headroom_32k_gb": -0.10165586133333397,
+     "max_ctx_tokens": 27954,
+     "pess": 12.699265536189449,
+     "central": 15.776468902041412,
+     "central_mtp": 19.50013891214097,
+     "opt": 37.832391951026324
+    }
+   }
+  },
+  "R11": {
+   "core_bytes": 11026271789,
+   "bpw": {
+    "experts": 2.235973512629668,
+    "partage": 4.140513483683268,
+    "deltanet": 4.1244654337565105,
+    "qsa": 4.112290778526893,
+    "tete": 4.400617037114409,
+    "embed": 3.1920551418029155,
+    "hc": 6.122061741204909,
+    "indexeur": 16.0,
+    "ple_proj": 16.0,
+    "routeur": 16.0,
+    "petits": 16.0
+   },
+   "bytes_per_token": 1672137347.6036162,
+   "acceptance_used": 0.8243398392652124,
+   "acceptance_source": "mesurée",
+   "machines": {
+    "RTX 3060 Ti 8 Go": {
+     "fits_4k": false,
+     "fits_32k": false,
+     "headroom_4k_gb": -3.885759277,
+     "headroom_32k_gb": -4.491311917,
+     "max_ctx_tokens": 0,
+     "pess": 42.74812077398833,
+     "central": 53.00709999182218,
+     "central_mtp": 66.16734496261148,
+     "opt": 127.35210612290926,
+     "hybrid": {
+      "expert_fraction_vram": 0.5909417760082626,
+      "cold_activation_fraction": 0.18296193030262353,
+      "cold_reads_per_token": 58.54781769683953,
+      "cold_bytes_per_token": 51476445.10564662,
+      "pess": 22.693992360479303,
+      "central": 36.95984919957695,
+      "opt": 43.552314262356646
+     }
+    },
+    "RTX 3060 12 Go": {
+     "fits_4k": true,
+     "fits_32k": false,
+     "headroom_4k_gb": 0.409208019,
+     "headroom_32k_gb": -0.196344621,
+     "max_ctx_tokens": 23471,
+     "pess": 41.12627702687271,
+     "central": 50.53590682547193,
+     "central_mtp": 63.630550047210996,
+     "opt": 118.2764043298043
+    },
+    "RTX 4070 12 Go": {
+     "fits_4k": true,
+     "fits_32k": false,
+     "headroom_4k_gb": 0.409208019,
+     "headroom_32k_gb": -0.196344621,
+     "max_ctx_tokens": 23471,
+     "pess": 43.52838096049003,
+     "central": 54.212080508758376,
+     "central_mtp": 67.38853432050868,
+     "opt": 131.95449830470415
+    },
+    "RTX 5070 12 Go": {
+     "fits_4k": true,
+     "fits_32k": false,
+     "headroom_4k_gb": 0.409208019,
+     "headroom_32k_gb": -0.196344621,
+     "max_ctx_tokens": 23471,
+     "pess": 45.17758908699872,
+     "central": 56.794222587974375,
+     "central_mtp": 69.97132614617261,
+     "opt": 142.23499120639505
+    },
+    "RTX 4060 Ti 16 Go": {
+     "fits_4k": true,
+     "fits_32k": true,
+     "headroom_4k_gb": 4.704175315,
+     "headroom_32k_gb": 4.098622675,
+     "max_ctx_tokens": 226831,
+     "pess": 39.23189893183502,
+     "central": 47.7053302592348,
+     "central_mtp": 60.670139166456465,
+     "opt": 108.440777164073
+    },
+    "RTX 5060 Ti 16 Go": {
+     "fits_4k": true,
+     "fits_32k": true,
+     "headroom_4k_gb": 4.704175315,
+     "headroom_32k_gb": 4.098622675,
+     "max_ctx_tokens": 226831,
+     "pess": 42.74812077398833,
+     "central": 53.00709999182218,
+     "central_mtp": 66.16734496261148,
+     "opt": 127.35210612290926
+    },
+    "RTX 3090 24 Go": {
+     "fits_4k": true,
+     "fits_32k": true,
+     "headroom_4k_gb": 13.294109907,
+     "headroom_32k_gb": 12.688557267,
+     "max_ctx_tokens": 633551,
+     "pess": 46.67391613575695,
+     "central": 59.17930422174126,
+     "central_mtp": 72.31658416553766,
+     "opt": 152.27335639842434
+    },
+    "MacBook Air M3 24 Go": {
+     "fits_4k": true,
+     "fits_32k": true,
+     "headroom_4k_gb": 5.204175315,
+     "headroom_32k_gb": 4.598622675,
+     "max_ctx_tokens": 250505,
+     "pess": 12.165461260908833,
+     "central": 14.960932532357901,
+     "central_mtp": 18.82309082063991,
+     "opt": 35.095406091131004
     },
     "MacBook M4 16 Go": {
      "fits_4k": false,
      "fits_32k": false,
-     "headroom_4k_gb": -1.475783488,
-     "pess": 12.97035700638976,
-     "central": 16.19703140483483,
-     "central_mtp": 16.19703140483483,
-     "opt": 25.464276608483804
+     "headroom_4k_gb": -0.522447746333334,
+     "headroom_32k_gb": -1.1280003863333339,
+     "max_ctx_tokens": 0,
+     "pess": 12.563970677215556,
+     "central": 15.56820020993268,
+     "central_mtp": 19.446419438090288,
+     "opt": 37.32615127211961
+    }
+   }
+  },
+  "R14": {
+   "core_bytes": 13999918301,
+   "bpw": {
+    "experts": 2.910370840628942,
+    "partage": 4.844151369730631,
+    "deltanet": 4.826328134536743,
+    "qsa": 4.814003841693585,
+    "tete": 5.352693333576635,
+    "embed": 3.8893255017467383,
+    "hc": 6.828954508275162,
+    "indexeur": 16.0,
+    "ple_proj": 16.0,
+    "routeur": 16.0,
+    "petits": 16.0
+   },
+   "bytes_per_token": 1970835125.4173284,
+   "acceptance_used": 0.8385999818410584,
+   "acceptance_source": "interpolée entre R11 et R15",
+   "machines": {
+    "RTX 3060 Ti 8 Go": {
+     "fits_4k": false,
+     "fits_32k": false,
+     "headroom_4k_gb": -6.859405789,
+     "headroom_32k_gb": -7.464958429,
+     "max_ctx_tokens": 0,
+     "pess": 41.550697203127854,
+     "central": 51.17827499993096,
+     "central_mtp": 64.6545899603965,
+     "opt": 121.03354816200948,
+     "hybrid": {
+      "expert_fraction_vram": 0.43575983726774975,
+      "cold_activation_fraction": 0.31767107084449875,
+      "cold_reads_per_token": 101.6547426702396,
+      "cold_bytes_per_token": 116334132.80724576,
+      "pess": 14.504459420463045,
+      "central": 26.931710732146446,
+      "opt": 35.291736009173256
+     }
+    },
+    "RTX 3060 12 Go": {
+     "fits_4k": false,
+     "fits_32k": false,
+     "headroom_4k_gb": -2.564438493,
+     "headroom_32k_gb": -3.169991133,
+     "max_ctx_tokens": 0,
+     "pess": 39.75465222925876,
+     "central": 48.48051211370328,
+     "central_mtp": 61.80565035412675,
+     "opt": 111.4191662463409,
+     "hybrid": {
+      "expert_fraction_vram": 0.8022652501780014,
+      "cold_activation_fraction": 0.053303808763078275,
+      "cold_reads_per_token": 17.057218804185048,
+      "cold_bytes_per_token": 19520355.9181233,
+      "pess": 30.595535535705885,
+      "central": 42.411328536193906,
+      "opt": 45.243289434023005
+     }
+    },
+    "RTX 4070 12 Go": {
+     "fits_4k": false,
+     "fits_32k": false,
+     "headroom_4k_gb": -2.564438493,
+     "headroom_32k_gb": -3.169991133,
+     "max_ctx_tokens": 0,
+     "pess": 42.42185376146314,
+     "central": 52.506359800348775,
+     "central_mtp": 66.03824524499385,
+     "opt": 125.97462797572972,
+     "hybrid": {
+      "expert_fraction_vram": 0.8022652501780014,
+      "cold_activation_fraction": 0.053303808763078275,
+      "cold_reads_per_token": 17.057218804185048,
+      "cold_bytes_per_token": 19520355.9181233,
+      "pess": 32.15126604736939,
+      "central": 45.46059384100707,
+      "opt": 48.7301117005602
+     }
+    },
+    "RTX 5070 12 Go": {
+     "fits_4k": false,
+     "fits_32k": false,
+     "headroom_4k_gb": -2.564438493,
+     "headroom_32k_gb": -3.169991133,
+     "max_ctx_tokens": 0,
+     "pess": 44.27855189021795,
+     "central": 55.380633198114914,
+     "central_mtp": 68.9911676522361,
+     "opt": 137.17468043640062,
+     "hybrid": {
+      "expert_fraction_vram": 0.8022652501780014,
+      "cold_activation_fraction": 0.053303808763078275,
+      "cold_reads_per_token": 17.057218804185048,
+      "cold_bytes_per_token": 19520355.9181233,
+      "pess": 33.206576979385176,
+      "central": 47.59952069113741,
+      "opt": 51.19610908014154
+     }
+    },
+    "RTX 4060 Ti 16 Go": {
+     "fits_4k": true,
+     "fits_32k": true,
+     "headroom_4k_gb": 1.730528803,
+     "headroom_32k_gb": 1.124976163,
+     "max_ctx_tokens": 86033,
+     "pess": 37.68163016178767,
+     "central": 45.43247744599788,
+     "central_mtp": 58.52356404065072,
+     "opt": 101.18896645675483
+    },
+    "RTX 5060 Ti 16 Go": {
+     "fits_4k": true,
+     "fits_32k": true,
+     "headroom_4k_gb": 1.730528803,
+     "headroom_32k_gb": 1.124976163,
+     "max_ctx_tokens": 86033,
+     "pess": 41.550697203127854,
+     "central": 51.17827499993096,
+     "central_mtp": 64.6545899603965,
+     "opt": 121.03354816200948
+    },
+    "RTX 3090 24 Go": {
+     "fits_4k": true,
+     "fits_32k": true,
+     "headroom_4k_gb": 10.320463395,
+     "headroom_32k_gb": 9.714910755,
+     "max_ctx_tokens": 492754,
+     "pess": 45.98142959611968,
+     "central": 58.07043692955032,
+     "central_mtp": 71.70417056421297,
+     "opt": 148.3337026697542
+    },
+    "MacBook Air M3 24 Go": {
+     "fits_4k": true,
+     "fits_32k": true,
+     "headroom_4k_gb": 2.230528803,
+     "headroom_32k_gb": 1.624976163,
+     "max_ctx_tokens": 109708,
+     "pess": 11.76548625867601,
+     "central": 14.360555204288435,
+     "central_mtp": 18.292954910848877,
+     "opt": 33.08582622485052
+    },
+    "MacBook M4 16 Go": {
+     "fits_4k": false,
+     "fits_32k": false,
+     "headroom_4k_gb": -3.496094258333334,
+     "headroom_32k_gb": -4.101646898333334,
+     "max_ctx_tokens": 0,
+     "pess": 12.206827095670077,
+     "central": 15.023542203902446,
+     "central_mtp": 18.99302949990708,
+     "opt": 35.449096325134136
+    }
+   }
+  },
+  "R15": {
+   "core_bytes": 14999921736,
+   "bpw": {
+    "experts": 3.1386114984750746,
+    "partage": 5.077608108520508,
+    "deltanet": 5.059099745750427,
+    "qsa": 5.046780278132512,
+    "tete": 5.5948398393454015,
+    "embed": 4.121245095164506,
+    "hc": 7.0633626631748525,
+    "indexeur": 16.0,
+    "ple_proj": 16.0,
+    "routeur": 16.0,
+    "petits": 16.0
+   },
+   "bytes_per_token": 2065796554.9137444,
+   "acceptance_used": 0.8422876949740035,
+   "acceptance_source": "mesurée",
+   "machines": {
+    "RTX 3060 Ti 8 Go": {
+     "fits_4k": false,
+     "fits_32k": false,
+     "headroom_4k_gb": -7.859409224,
+     "headroom_32k_gb": -8.464961864,
+     "max_ctx_tokens": 0,
+     "pess": 41.18394396129815,
+     "central": 50.62300870980678,
+     "central_mtp": 64.15452778812707,
+     "opt": 119.08799614012149,
+     "hybrid": {
+      "expert_fraction_vram": 0.3988296524360516,
+      "cold_activation_fraction": 0.35516641046781405,
+      "cold_reads_per_token": 113.6532513497005,
+      "cold_bytes_per_token": 140265416.89415184,
+      "pess": 12.844284401880735,
+      "central": 24.572054286313797,
+      "opt": 33.08491990273573
+     }
+    },
+    "RTX 3060 12 Go": {
+     "fits_4k": false,
+     "fits_32k": false,
+     "headroom_4k_gb": -3.564441928,
+     "headroom_32k_gb": -4.169994568,
+     "max_ctx_tokens": 0,
+     "pess": 39.33755381992347,
+     "central": 47.86164410005302,
+     "central_mtp": 61.2147971317002,
+     "opt": 109.34091656209334,
+     "hybrid": {
+      "expert_fraction_vram": 0.7386826948355066,
+      "cold_activation_fraction": 0.08552199143629813,
+      "cold_reads_per_token": 27.3670372596154,
+      "cold_bytes_per_token": 33775090.8556639,
+      "pess": 26.09508889867529,
+      "central": 38.55577068976895,
+      "opt": 42.70765514671048
+     }
+    },
+    "RTX 4070 12 Go": {
+     "fits_4k": false,
+     "fits_32k": false,
+     "headroom_4k_gb": -3.564441928,
+     "headroom_32k_gb": -4.169994568,
+     "max_ctx_tokens": 0,
+     "pess": 42.081759952317604,
+     "central": 51.98634419433399,
+     "central_mtp": 65.58619096625279,
+     "opt": 124.11722233180086,
+     "hybrid": {
+      "expert_fraction_vram": 0.7386826948355066,
+      "cold_activation_fraction": 0.08552199143629813,
+      "cold_reads_per_token": 27.3670372596154,
+      "cold_bytes_per_token": 33775090.8556639,
+      "pess": 27.27497086071139,
+      "central": 41.188335786578264,
+      "opt": 45.96164969778301
+     }
+    },
+    "RTX 5070 12 Go": {
+     "fits_4k": false,
+     "fits_32k": false,
+     "headroom_4k_gb": -3.564441928,
+     "headroom_32k_gb": -4.169994568,
+     "max_ctx_tokens": 0,
+     "pess": 44.00018067749758,
+     "central": 54.94585346348118,
+     "central_mtp": 68.65016531840418,
+     "opt": 135.5675790678092,
+     "hybrid": {
+      "expert_fraction_vram": 0.7386826948355066,
+      "cold_activation_fraction": 0.08552199143629813,
+      "cold_reads_per_token": 27.3670372596154,
+      "cold_bytes_per_token": 33775090.8556639,
+      "pess": 28.068154329288657,
+      "central": 43.024385446116874,
+      "opt": 48.259790001330096
+     }
+    },
+    "RTX 4060 Ti 16 Go": {
+     "fits_4k": true,
+     "fits_32k": true,
+     "headroom_4k_gb": 0.730525368,
+     "headroom_32k_gb": 0.124972728,
+     "max_ctx_tokens": 38685,
+     "pess": 37.21412040483964,
+     "central": 44.754590539294604,
+     "central_mtp": 57.84149611653933,
+     "opt": 99.02545379129428
+    },
+    "RTX 5060 Ti 16 Go": {
+     "fits_4k": true,
+     "fits_32k": true,
+     "headroom_4k_gb": 0.730525368,
+     "headroom_32k_gb": 0.124972728,
+     "max_ctx_tokens": 38685,
+     "pess": 41.18394396129815,
+     "central": 50.62300870980678,
+     "central_mtp": 64.15452778812707,
+     "opt": 119.08799614012149
+    },
+    "RTX 3090 24 Go": {
+     "fits_4k": true,
+     "fits_32k": true,
+     "headroom_4k_gb": 9.32045996,
+     "headroom_32k_gb": 8.71490732,
+     "max_ctx_tokens": 445405,
+     "pess": 45.76556017391397,
+     "central": 57.72656188244139,
+     "central_mtp": 71.47556333642444,
+     "opt": 147.0462113013019
+    },
+    "MacBook Air M3 24 Go": {
+     "fits_4k": true,
+     "fits_32k": true,
+     "headroom_4k_gb": 1.230525368,
+     "headroom_32k_gb": 0.624972728,
+     "max_ctx_tokens": 62359,
+     "pess": 11.643779833486448,
+     "central": 14.179651924242346,
+     "central_mtp": 18.12103114274191,
+     "opt": 32.475977247509675
+    },
+    "MacBook M4 16 Go": {
+     "fits_4k": false,
+     "fits_32k": false,
+     "headroom_4k_gb": -4.496097693333334,
+     "headroom_32k_gb": -5.101650333333334,
+     "max_ctx_tokens": 0,
+     "pess": 12.097500247692949,
+     "central": 14.858281605543803,
+     "central_mtp": 18.84343023565484,
+     "opt": 34.8718961403959
+    }
+   }
+  },
+  "R18": {
+   "core_bytes": 17999939446,
+   "bpw": {
+    "experts": 3.822936190168063,
+    "partage": 5.772027778625488,
+    "deltanet": 5.750851631164551,
+    "qsa": 5.738677362295298,
+    "tete": 6.3741366828839805,
+    "embed": 4.811338931998026,
+    "hc": 7.760598123809437,
+    "indexeur": 16.0,
+    "ple_proj": 16.0,
+    "routeur": 16.0,
+    "petits": 16.0
+   },
+   "bytes_per_token": 2352598045.3277664,
+   "acceptance_used": 0.8585798816568047,
+   "acceptance_source": "mesurée",
+   "machines": {
+    "RTX 3060 Ti 8 Go": {
+     "fits_4k": false,
+     "fits_32k": false,
+     "headroom_4k_gb": -10.859426934,
+     "headroom_32k_gb": -11.464979574,
+     "max_ctx_tokens": 0,
+     "pess": 40.11456438207672,
+     "central": 49.0168257689673,
+     "central_mtp": 62.878986041405504,
+     "opt": 113.94218373608001,
+     "hybrid": {
+      "expert_fraction_vram": 0.31439933682263277,
+      "cold_activation_fraction": 0.44839043827706293,
+      "cold_reads_per_token": 143.48494024866014,
+      "cold_bytes_per_token": 215692255.2270343,
+      "pess": 9.484506039926854,
+      "central": 19.354624698272765,
+      "opt": 27.751415544812957
+     }
+    },
+    "RTX 3060 12 Go": {
+     "fits_4k": false,
+     "fits_32k": false,
+     "headroom_4k_gb": -6.564459638,
+     "headroom_32k_gb": -7.170012278,
+     "max_ctx_tokens": 0,
+     "pess": 38.12933939560244,
+     "central": 46.08490486246734,
+     "central_mtp": 59.67921918422203,
+     "opt": 103.85221171221669,
+     "hybrid": {
+      "expert_fraction_vram": 0.5934169854587651,
+      "cold_activation_fraction": 0.18096596909050378,
+      "cold_reads_per_token": 57.90911010896121,
+      "cold_bytes_per_token": 87051271.97283779,
+      "pess": 17.030506303293045,
+      "central": 29.13942974812198,
+      "opt": 35.70354871572939
+     }
+    },
+    "RTX 4070 12 Go": {
+     "fits_4k": false,
+     "fits_32k": false,
+     "headroom_4k_gb": -6.564459638,
+     "headroom_32k_gb": -7.170012278,
+     "max_ctx_tokens": 0,
+     "pess": 41.08693428570356,
+     "central": 50.47651442172243,
+     "central_mtp": 64.4496863559492,
+     "opt": 119.20662042183277,
+     "hybrid": {
+      "expert_fraction_vram": 0.5934169854587651,
+      "cold_activation_fraction": 0.18096596909050378,
+      "cold_reads_per_token": 57.90911010896121,
+      "cold_bytes_per_token": 87051271.97283779,
+      "pess": 17.596254882881162,
+      "central": 30.835763996099615,
+      "opt": 38.28405540565449
+     }
+    },
+    "RTX 5070 12 Go": {
+     "fits_4k": false,
+     "fits_32k": false,
+     "headroom_4k_gb": -6.564459638,
+     "headroom_32k_gb": -7.170012278,
+     "max_ctx_tokens": 0,
+     "pess": 43.180299857944846,
+     "central": 53.67322043422234,
+     "central_mtp": 67.83888067750804,
+     "opt": 131.34346631760596,
+     "hybrid": {
+      "expert_fraction_vram": 0.5934169854587651,
+      "cold_activation_fraction": 0.18096596909050378,
+      "cold_reads_per_token": 57.90911010896121,
+      "cold_bytes_per_token": 87051271.97283779,
+      "pess": 17.969340115396218,
+      "central": 32.00005383745054,
+      "opt": 40.09525626575373
+     }
+    },
+    "RTX 4060 Ti 16 Go": {
+     "fits_4k": false,
+     "fits_32k": false,
+     "headroom_4k_gb": -2.269492342,
+     "headroom_32k_gb": -2.875044982,
+     "max_ctx_tokens": 0,
+     "pess": 35.8700347261063,
+     "central": 42.824756814237794,
+     "central_mtp": 56.049132062431404,
+     "opt": 93.3331566485347,
+     "hybrid": {
+      "expert_fraction_vram": 0.8724346340948973,
+      "cold_activation_fraction": 0.025400803939992556,
+      "cold_reads_per_token": 8.128257260797618,
+      "cold_bytes_per_token": 12218718.818913303,
+      "pess": 30.827067396266447,
+      "central": 39.80548391252525,
+      "opt": 41.25995890690483
+     }
+    },
+    "RTX 5060 Ti 16 Go": {
+     "fits_4k": false,
+     "fits_32k": false,
+     "headroom_4k_gb": -2.269492342,
+     "headroom_32k_gb": -2.875044982,
+     "max_ctx_tokens": 0,
+     "pess": 40.11456438207672,
+     "central": 49.0168257689673,
+     "central_mtp": 62.878986041405504,
+     "opt": 113.94218373608001,
+     "hybrid": {
+      "expert_fraction_vram": 0.8724346340948973,
+      "cold_activation_fraction": 0.025400803939992556,
+      "cold_reads_per_token": 8.128257260797618,
+      "cold_bytes_per_token": 12218718.818913303,
+      "pess": 33.9107158754264,
+      "central": 45.101227717778045,
+      "opt": 46.977576333326546
+     }
+    },
+    "RTX 3090 24 Go": {
+     "fits_4k": true,
+     "fits_32k": true,
+     "headroom_4k_gb": 6.32044225,
+     "headroom_32k_gb": 5.71488961,
+     "max_ctx_tokens": 303359,
+     "pess": 45.12572659637025,
+     "central": 56.71228420114107,
+     "central_mtp": 70.99803867197237,
+     "opt": 143.7253952342532
+    },
+    "MacBook Air M3 24 Go": {
+     "fits_4k": false,
+     "fits_32k": false,
+     "headroom_4k_gb": -1.769492342,
+     "headroom_32k_gb": -2.375044982,
+     "max_ctx_tokens": 0,
+     "pess": 11.291026432372778,
+     "central": 13.659945209372617,
+     "central_mtp": 17.67476399234032,
+     "opt": 30.864999424344475
+    },
+    "MacBook M4 16 Go": {
+     "fits_4k": false,
+     "fits_32k": false,
+     "headroom_4k_gb": -7.496115403333334,
+     "headroom_32k_gb": -8.101668043333333,
+     "max_ctx_tokens": 0,
+     "pess": 11.778887985567192,
+     "central": 14.380525872168374,
+     "central_mtp": 18.461106081100482,
+     "opt": 33.345280062458706
+    }
+   }
+  },
+  "R21": {
+   "core_bytes": 20999335793,
+   "bpw": {
+    "experts": 4.509433321903149,
+    "partage": 6.465588251749675,
+    "deltanet": 6.44062618414561,
+    "qsa": 6.428753955547626,
+    "tete": 7.012687368491261,
+    "embed": 5.499940616568339,
+    "hc": 8.45777886002152,
+    "indexeur": 16.0,
+    "ple_proj": 16.0,
+    "routeur": 16.0,
+    "petits": 16.0
+   },
+   "bytes_per_token": 2630398985.578548,
+   "acceptance_used": 0.8585798816568047,
+   "acceptance_source": "celle de R18",
+   "machines": {
+    "RTX 3060 Ti 8 Go": {
+     "fits_4k": false,
+     "fits_32k": false,
+     "headroom_4k_gb": -13.858823281,
+     "headroom_32k_gb": -14.464375921,
+     "max_ctx_tokens": 0,
+     "pess": 39.13039358124831,
+     "central": 47.55532673371206,
+     "central_mtp": 61.17777862034986,
+     "opt": 108.47609573430466,
+     "hybrid": {
+      "expert_fraction_vram": 0.2559942657545275,
+      "cold_activation_fraction": 0.5202766889882419,
+      "cold_reads_per_token": 166.4885404762374,
+      "cold_bytes_per_token": 295214372.1484384,
+      "pess": 7.4654897132333335,
+      "central": 15.892038063256564,
+      "opt": 23.822929919348287
+     }
+    },
+    "RTX 3060 12 Go": {
+     "fits_4k": false,
+     "fits_32k": false,
+     "headroom_4k_gb": -9.563855985,
+     "headroom_32k_gb": -10.169408625,
+     "max_ctx_tokens": 0,
+     "pess": 37.0277584983503,
+     "central": 44.48532774624919,
+     "central_mtp": 57.78144269566065,
+     "opt": 98.23751054373278,
+     "hybrid": {
+      "expert_fraction_vram": 0.49253544299861046,
+      "cold_activation_fraction": 0.2644782702528964,
+      "cold_reads_per_token": 84.63304648092685,
+      "cold_bytes_per_token": 150069738.18382695,
+      "pess": 12.179082011126342,
+      "central": 22.843029510826902,
+      "opt": 30.18578488782536
+     }
+    },
+    "RTX 4070 12 Go": {
+     "fits_4k": false,
+     "fits_32k": false,
+     "headroom_4k_gb": -9.563855985,
+     "headroom_32k_gb": -10.169408625,
+     "max_ctx_tokens": 0,
+     "pess": 40.16716982046042,
+     "central": 49.09539332768947,
+     "central_mtp": 62.85717985839208,
+     "opt": 113.87059983246255,
+     "hybrid": {
+      "expert_fraction_vram": 0.49253544299861046,
+      "cold_activation_fraction": 0.2644782702528964,
+      "cold_reads_per_token": 84.63304648092685,
+      "cold_bytes_per_token": 150069738.18382695,
+      "pess": 12.500440242475273,
+      "central": 24.0002581670751,
+      "opt": 32.24000581657142
+     }
+    },
+    "RTX 5070 12 Go": {
+     "fits_4k": false,
+     "fits_32k": false,
+     "headroom_4k_gb": -9.563855985,
+     "headroom_32k_gb": -10.169408625,
+     "max_ctx_tokens": 0,
+     "pess": 42.41476384234144,
+     "central": 52.49549883164268,
+     "central_mtp": 66.50866014094275,
+     "opt": 126.44698905518418,
+     "hybrid": {
+      "expert_fraction_vram": 0.49253544299861046,
+      "cold_activation_fraction": 0.2644782702528964,
+      "cold_reads_per_token": 84.63304648092685,
+      "cold_bytes_per_token": 150069738.18382695,
+      "pess": 12.710045413805808,
+      "central": 24.78501420925399,
+      "opt": 33.67218030179484
+     }
+    },
+    "RTX 4060 Ti 16 Go": {
+     "fits_4k": false,
+     "fits_32k": false,
+     "headroom_4k_gb": -5.268888689,
+     "headroom_32k_gb": -5.874441329,
+     "max_ctx_tokens": 0,
+     "pess": 34.65756865363228,
+     "central": 41.10780199527092,
+     "central_mtp": 53.96823467260151,
+     "opt": 87.70210472757938,
+     "hybrid": {
+      "expert_fraction_vram": 0.7290766202426935,
+      "cold_activation_fraction": 0.09095153423756697,
+      "cold_reads_per_token": 29.10449095602143,
+      "cold_bytes_per_token": 51607540.07275414,
+      "pess": 20.91940399381918,
+      "central": 31.595217608365747,
+      "opt": 35.72918859555123
+     }
+    },
+    "RTX 5060 Ti 16 Go": {
+     "fits_4k": false,
+     "fits_32k": false,
+     "headroom_4k_gb": -5.268888689,
+     "headroom_32k_gb": -5.874441329,
+     "max_ctx_tokens": 0,
+     "pess": 39.13039358124831,
+     "central": 47.55532673371206,
+     "central_mtp": 61.17777862034986,
+     "opt": 108.47609573430466,
+     "hybrid": {
+      "expert_fraction_vram": 0.7290766202426935,
+      "cold_activation_fraction": 0.09095153423756697,
+      "cold_reads_per_token": 29.10449095602143,
+      "cold_bytes_per_token": 51607540.07275414,
+      "pess": 22.469705920765655,
+      "central": 35.27061189859046,
+      "opt": 40.50193696884382
+     }
+    },
+    "RTX 3090 24 Go": {
+     "fits_4k": true,
+     "fits_32k": true,
+     "headroom_4k_gb": 3.321045903,
+     "headroom_32k_gb": 2.715493263,
+     "max_ctx_tokens": 161342,
+     "pess": 44.52280194586718,
+     "central": 55.7632506488906,
+     "central_mtp": 69.94686421015196,
+     "opt": 139.48201523183837
+    },
+    "MacBook Air M3 24 Go": {
+     "fits_4k": false,
+     "fits_32k": false,
+     "headroom_4k_gb": -4.768888689,
+     "headroom_32k_gb": -5.374441329,
+     "max_ctx_tokens": 0,
+     "pess": 10.969140403042834,
+     "central": 13.191624517526074,
+     "central_mtp": 17.120062996280023,
+     "opt": 29.21216272151768
+    },
+    "MacBook M4 16 Go": {
+     "fits_4k": false,
+     "fits_32k": false,
+     "headroom_4k_gb": -10.495511750333334,
+     "headroom_32k_gb": -11.101064390333335,
+     "max_ctx_tokens": 0,
+     "pess": 11.485877386978139,
+     "central": 13.946171079106318,
+     "central_mtp": 17.954750262990675,
+     "opt": 31.729025297958753
+    }
+   }
+  },
+  "R23": {
+   "core_bytes": 22992636460,
+   "bpw": {
+    "experts": 4.968416686852773,
+    "partage": 6.929368527730306,
+    "deltanet": 6.900840950012207,
+    "qsa": 6.889259543785682,
+    "tete": 7.252858915034029,
+    "embed": 5.959313414268887,
+    "hc": 8.924562713246287,
+    "indexeur": 16.0,
+    "ple_proj": 16.0,
+    "routeur": 16.0,
+    "petits": 16.0
+   },
+   "bytes_per_token": 2804139818.084234,
+   "acceptance_used": 0.8585798816568047,
+   "acceptance_source": "celle de R18",
+   "machines": {
+    "RTX 3060 Ti 8 Go": {
+     "fits_4k": false,
+     "fits_32k": false,
+     "headroom_4k_gb": -15.852123948,
+     "headroom_32k_gb": -16.457676588,
+     "max_ctx_tokens": 0,
+     "pess": 38.53905308416937,
+     "central": 46.68477062875907,
+     "central_mtp": 60.143442866165,
+     "opt": 105.26611669852984,
+     "hybrid": {
+      "expert_fraction_vram": 0.226547691144788,
+      "cold_activation_fraction": 0.5595416075043841,
+      "cold_reads_per_token": 179.0533144014029,
+      "cold_bytes_per_token": 349809465.7961562,
+      "pess": 6.523409989678859,
+      "central": 14.180767637875448,
+      "opt": 21.753718224384993
+     }
+    },
+    "RTX 3060 12 Go": {
+     "fits_4k": false,
+     "fits_32k": false,
+     "headroom_4k_gb": -11.557156652,
+     "headroom_32k_gb": -12.162709292,
+     "max_ctx_tokens": 0,
+     "pess": 36.37059161868079,
+     "central": 43.540168942755336,
+     "central_mtp": 56.63661343819745,
+     "opt": 94.97362133832402,
+     "hybrid": {
+      "expert_fraction_vram": 0.44123714533031105,
+      "cold_activation_fraction": 0.3124201039798924,
+      "cold_reads_per_token": 99.97443327356557,
+      "cold_bytes_per_token": 195316144.87905523,
+      "pess": 10.142132996144154,
+      "central": 19.848733476071907,
+      "opt": 27.267145379416185
+     }
+    },
+    "RTX 4070 12 Go": {
+     "fits_4k": false,
+     "fits_32k": false,
+     "headroom_4k_gb": -11.557156652,
+     "headroom_32k_gb": -12.162709292,
+     "max_ctx_tokens": 0,
+     "pess": 39.612577088827756,
+     "central": 48.26938887614707,
+     "central_mtp": 61.88517476692221,
+     "opt": 110.72020126803132,
+     "hybrid": {
+      "expert_fraction_vram": 0.44123714533031105,
+      "cold_activation_fraction": 0.3124201039798924,
+      "cold_reads_per_token": 99.97443327356557,
+      "cold_bytes_per_token": 195316144.87905523,
+      "pess": 10.379004380220877,
+      "central": 20.776710424603415,
+      "opt": 29.04955168238969
+     }
+    },
+    "RTX 5070 12 Go": {
+     "fits_4k": false,
+     "fits_32k": false,
+     "headroom_4k_gb": -11.557156652,
+     "headroom_32k_gb": -12.162709292,
+     "max_ctx_tokens": 0,
+     "pess": 41.94963174156098,
+     "central": 51.784848627504076,
+     "central_mtp": 65.68988436459061,
+     "opt": 123.51991463371479,
+     "hybrid": {
+      "expert_fraction_vram": 0.44123714533031105,
+      "cold_activation_fraction": 0.3124201039798924,
+      "cold_reads_per_token": 99.97443327356557,
+      "cold_bytes_per_token": 195316144.87905523,
+      "pess": 10.532750840073804,
+      "central": 21.402085398926364,
+      "opt": 30.28692942092829
+     }
+    },
+    "RTX 4060 Ti 16 Go": {
+     "fits_4k": false,
+     "fits_32k": false,
+     "headroom_4k_gb": -7.262189356,
+     "headroom_32k_gb": -7.867741996,
+     "max_ctx_tokens": 0,
+     "pess": 33.94007383786541,
+     "central": 40.10225822989578,
+     "central_mtp": 52.723973861289466,
+     "opt": 84.46288073750982,
+     "hybrid": {
+      "expert_fraction_vram": 0.6559265995158341,
+      "cold_activation_fraction": 0.1362783848111897,
+      "cold_reads_per_token": 43.609083139580704,
+      "cold_bytes_per_token": 85197362.1818495,
+      "pess": 16.534566177493733,
+      "central": 27.10453549130676,
+      "opt": 32.346523953599785
+     }
+    },
+    "RTX 5060 Ti 16 Go": {
+     "fits_4k": false,
+     "fits_32k": false,
+     "headroom_4k_gb": -7.262189356,
+     "headroom_32k_gb": -7.867741996,
+     "max_ctx_tokens": 0,
+     "pess": 38.53905308416937,
+     "central": 46.68477062875907,
+     "central_mtp": 60.143442866165,
+     "opt": 105.26611669852984,
+     "hybrid": {
+      "expert_fraction_vram": 0.6559265995158341,
+      "cold_activation_fraction": 0.1362783848111897,
+      "cold_reads_per_token": 43.609083139580704,
+      "cold_bytes_per_token": 85197362.1818495,
+      "pess": 17.555140759961578,
+      "central": 29.959670351140495,
+      "opt": 36.49737203571057
+     }
+    },
+    "RTX 3090 24 Go": {
+     "fits_4k": true,
+     "fits_32k": true,
+     "headroom_4k_gb": 1.327745236,
+     "headroom_32k_gb": 0.722192596,
+     "max_ctx_tokens": 66962,
+     "pess": 44.15384512011039,
+     "central": 55.18568803205035,
+     "central_mtp": 69.2947103833716,
+     "opt": 136.91254743977157
+    },
+    "MacBook Air M3 24 Go": {
+     "fits_4k": false,
+     "fits_32k": false,
+     "headroom_4k_gb": -6.762189356,
+     "headroom_32k_gb": -7.367741996,
+     "max_ctx_tokens": 0,
+     "pess": 10.776993012181194,
+     "central": 12.914709057407272,
+     "central_mtp": 16.785210434460023,
+     "opt": 28.250524527670276
+    },
+    "MacBook M4 16 Go": {
+     "fits_4k": false,
+     "fits_32k": false,
+     "headroom_4k_gb": -12.488812417333333,
+     "headroom_32k_gb": -13.094365057333334,
+     "max_ctx_tokens": 0,
+     "pess": 11.309920297707125,
+     "central": 13.687608534457118,
+     "central_mtp": 17.647075173473617,
+     "opt": 30.780661619123293
     }
    }
   }

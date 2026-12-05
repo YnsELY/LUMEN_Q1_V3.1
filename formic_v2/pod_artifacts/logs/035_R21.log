@@ -1,0 +1,28 @@
+[q4_model] restauré 971 tenseurs, 70.08 Go en 7.0s
+R21 : cœur visé 21.000 Go ; calibration cal_B (793, 2048) ; multiplicateurs {'experts': 0.183635, 'partage': 0.045909, 'deltanet': 0.045909, 'qsa': 0.045909, 'embed': 0.091818, 'tete': 0.045909, 'hc': 0.011477, 'indexeur': None, 'ple_proj': None}
+[q4_model] restauré 971 tenseurs, 70.08 Go en 5.2s
+[R21] couches déchargées en 16s ; états de calibration (793, 2048, 8192) = 24.8 Gio sur le GPU
+[R21] couche 0 (linear) 19s {'ple': 0.0, 'hc_a+in': 3.7, 'bloc': 3.8, 'hc_m+gate_up': 8.2, 'down+sortie': 2.8} ; bpw idéal cumulé 5.0423 ; experts sous le seuil gate_up/down : 9/1 ; pic 76.7 Gio ; 37s
+[R21] couche 1 (linear) 25s {'ple': 5.7, 'hc_a+in': 3.6, 'bloc': 3.8, 'hc_m+gate_up': 8.6, 'down+sortie': 2.9} ; bpw idéal cumulé 4.9369 ; experts sous le seuil gate_up/down : 8/2 ; pic 76.7 Gio ; 62s
+[R21] couche 3 (indexe) 20s {'ple': 0.0, 'hc_a+in': 3.8, 'bloc': 3.9, 'hc_m+gate_up': 8.5, 'down+sortie': 2.7} ; bpw idéal cumulé 4.8652 ; experts sous le seuil gate_up/down : 8/0 ; pic 76.7 Gio ; 101s
+[R21] couche 7 (indexe) 20s {'ple': 0.0, 'hc_a+in': 3.8, 'bloc': 3.9, 'hc_m+gate_up': 8.5, 'down+sortie': 2.7} ; bpw idéal cumulé 4.8310 ; experts sous le seuil gate_up/down : 5/0 ; pic 76.7 Gio ; 179s
+[R21] couche 11 (indexe) 20s {'ple': 0.0, 'hc_a+in': 3.8, 'bloc': 3.9, 'hc_m+gate_up': 8.4, 'down+sortie': 2.7} ; bpw idéal cumulé 4.8209 ; experts sous le seuil gate_up/down : 15/5 ; pic 76.7 Gio ; 256s
+[R21] couche 15 (indexe) 20s {'ple': 0.0, 'hc_a+in': 3.8, 'bloc': 3.9, 'hc_m+gate_up': 8.5, 'down+sortie': 2.7} ; bpw idéal cumulé 4.8142 ; experts sous le seuil gate_up/down : 3/0 ; pic 76.7 Gio ; 333s
+[R21] couche 19 (indexe) 20s {'ple': 0.0, 'hc_a+in': 3.8, 'bloc': 3.9, 'hc_m+gate_up': 8.4, 'down+sortie': 2.7} ; bpw idéal cumulé 4.8082 ; experts sous le seuil gate_up/down : 6/0 ; pic 76.7 Gio ; 411s
+[R21] couche 23 (indexe) 20s {'ple': 0.0, 'hc_a+in': 3.8, 'bloc': 3.9, 'hc_m+gate_up': 8.5, 'down+sortie': 2.7} ; bpw idéal cumulé 4.8040 ; experts sous le seuil gate_up/down : 4/0 ; pic 76.7 Gio ; 489s
+[R21] couche 27 (indexe) 20s {'ple': 0.0, 'hc_a+in': 3.8, 'bloc': 3.9, 'hc_m+gate_up': 8.4, 'down+sortie': 2.7} ; bpw idéal cumulé 4.8006 ; experts sous le seuil gate_up/down : 5/0 ; pic 76.7 Gio ; 567s
+[R21] couche 31 (indexe) 20s {'ple': 0.0, 'hc_a+in': 3.8, 'bloc': 3.9, 'hc_m+gate_up': 8.4, 'down+sortie': 2.7} ; bpw idéal cumulé 4.7984 ; experts sous le seuil gate_up/down : 15/2 ; pic 76.7 Gio ; 644s
+[R21] couche 35 (indexe) 20s {'ple': 0.0, 'hc_a+in': 3.8, 'bloc': 3.9, 'hc_m+gate_up': 8.4, 'down+sortie': 2.7} ; bpw idéal cumulé 4.7958 ; experts sous le seuil gate_up/down : 24/5 ; pic 76.7 Gio ; 721s
+[R21] couche 39 (indexe) 20s {'ple': 0.0, 'hc_a+in': 3.8, 'bloc': 3.9, 'hc_m+gate_up': 8.4, 'down+sortie': 2.7} ; bpw idéal cumulé 4.7937 ; experts sous le seuil gate_up/down : 17/0 ; pic 76.7 Gio ; 799s
+[R21] passe terminée en 811s (retour des couches sur le GPU 5s) ; bpw idéal E8 4.8282 ; octets réels du texte 20570000370 (E8 20443179821, bruts 126820549) ; pic 76.7 Gio
+[R21] cœur réel 20999335793 octets (20.9993 Go), écart au budget -0.003 %
+[R21] P-Q-dev KL agentique=0.61887 [0.55957 ; 0.67066] | globale (moy. domaines)=0.12245 | par jeton=0.42200 | top1=85.50%
+      domaines : agenti:0.6189 reason:0.1575 code:0.0233 math:0.0234 conver:0.0569 multil:0.0400 encycl:0.0274 long:0.0322
+      agentique par segment : model_text:0.0183(22108) model_thinking:0.0246(2963) model_tool_call:0.0055(18295) user:0.4328(19515) tools_decl:0.7602(50875) tool_response:0.7840(152085) system:0.3785(1502) special:0.2511(5577)
+      écrit par le modèle : 0.01441 (44483) ; lu : 0.73657 (228437) ; existing:0.6362 teacher_generated:0.5956
+[R21] confirmation évaluée et scellée (154 fenêtres), non affichée
+[relecture R21] 20894 matrices E8 décodées, 0 différentes des poids évalués ; 477 petits tenseurs, 0 différents ; 59s
+[R21] appels d'outil : {'n': 246, 'parse': 0.8862, 'outil': 0.7927, 'valide': 0.5935, 'comme_bf16': 0.6951}
+[R21] variante terminée en 1432s
+
+[job 035_R21 OK in 1439.1s]

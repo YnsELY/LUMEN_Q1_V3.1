@@ -1,0 +1,28 @@
+[q4_model] restauré 971 tenseurs, 70.08 Go en 6.2s
+R10 : cœur visé 10.000 Go ; calibration cal_B (793, 2048) ; multiplicateurs {'experts': 1.089199, 'partage': 0.2723, 'deltanet': 0.2723, 'qsa': 0.2723, 'embed': 0.5446, 'tete': 0.2723, 'hc': 0.068075, 'indexeur': None, 'ple_proj': None}
+[q4_model] restauré 971 tenseurs, 70.08 Go en 5.0s
+[R10] couches déchargées en 18s ; états de calibration (793, 2048, 8192) = 24.8 Gio sur le GPU
+[R10] couche 0 (linear) 19s {'ple': 0.0, 'hc_a+in': 3.6, 'bloc': 3.8, 'hc_m+gate_up': 8.1, 'down+sortie': 2.5} ; bpw idéal cumulé 2.4380 ; experts sous le seuil gate_up/down : 9/0 ; pic 76.7 Gio ; 37s
+[R10] couche 1 (linear) 21s {'ple': 2.9, 'hc_a+in': 3.6, 'bloc': 3.8, 'hc_m+gate_up': 8.1, 'down+sortie': 2.5} ; bpw idéal cumulé 2.3196 ; experts sous le seuil gate_up/down : 8/2 ; pic 76.7 Gio ; 59s
+[R10] couche 3 (indexe) 19s {'ple': 0.0, 'hc_a+in': 3.8, 'bloc': 3.9, 'hc_m+gate_up': 8.2, 'down+sortie': 2.6} ; bpw idéal cumulé 2.2339 ; experts sous le seuil gate_up/down : 7/0 ; pic 76.7 Gio ; 97s
+[R10] couche 7 (indexe) 19s {'ple': 0.0, 'hc_a+in': 3.8, 'bloc': 3.9, 'hc_m+gate_up': 8.2, 'down+sortie': 2.6} ; bpw idéal cumulé 2.1831 ; experts sous le seuil gate_up/down : 4/0 ; pic 76.7 Gio ; 172s
+[R10] couche 11 (indexe) 19s {'ple': 0.0, 'hc_a+in': 3.7, 'bloc': 3.9, 'hc_m+gate_up': 7.9, 'down+sortie': 2.5} ; bpw idéal cumulé 2.1643 ; experts sous le seuil gate_up/down : 14/5 ; pic 76.7 Gio ; 247s
+[R10] couche 15 (indexe) 19s {'ple': 0.0, 'hc_a+in': 3.7, 'bloc': 3.9, 'hc_m+gate_up': 8.0, 'down+sortie': 2.5} ; bpw idéal cumulé 2.1542 ; experts sous le seuil gate_up/down : 4/0 ; pic 76.7 Gio ; 322s
+[R10] couche 19 (indexe) 19s {'ple': 0.0, 'hc_a+in': 3.7, 'bloc': 3.9, 'hc_m+gate_up': 7.9, 'down+sortie': 2.5} ; bpw idéal cumulé 2.1479 ; experts sous le seuil gate_up/down : 6/0 ; pic 76.7 Gio ; 396s
+[R10] couche 23 (indexe) 19s {'ple': 0.0, 'hc_a+in': 3.8, 'bloc': 3.9, 'hc_m+gate_up': 8.2, 'down+sortie': 2.5} ; bpw idéal cumulé 2.1437 ; experts sous le seuil gate_up/down : 4/0 ; pic 76.7 Gio ; 471s
+[R10] couche 27 (indexe) 19s {'ple': 0.0, 'hc_a+in': 3.8, 'bloc': 3.9, 'hc_m+gate_up': 8.2, 'down+sortie': 2.5} ; bpw idéal cumulé 2.1405 ; experts sous le seuil gate_up/down : 6/0 ; pic 76.7 Gio ; 547s
+[R10] couche 31 (indexe) 19s {'ple': 0.0, 'hc_a+in': 3.8, 'bloc': 3.9, 'hc_m+gate_up': 8.1, 'down+sortie': 2.5} ; bpw idéal cumulé 2.1379 ; experts sous le seuil gate_up/down : 15/3 ; pic 76.7 Gio ; 622s
+[R10] couche 35 (indexe) 19s {'ple': 0.0, 'hc_a+in': 3.8, 'bloc': 3.9, 'hc_m+gate_up': 8.1, 'down+sortie': 2.5} ; bpw idéal cumulé 2.1358 ; experts sous le seuil gate_up/down : 24/5 ; pic 76.7 Gio ; 698s
+[R10] couche 39 (indexe) 19s {'ple': 0.0, 'hc_a+in': 3.8, 'bloc': 3.9, 'hc_m+gate_up': 8.1, 'down+sortie': 2.5} ; bpw idéal cumulé 2.1339 ; experts sous le seuil gate_up/down : 17/0 ; pic 76.7 Gio ; 774s
+[R10] passe terminée en 786s (retour des couches sur le GPU 5s) ; bpw idéal E8 2.1616 ; octets réels du texte 9570591841 (E8 9443771292, bruts 126820549) ; pic 76.7 Gio
+[R10] cœur réel 9999927264 octets (9.9999 Go), écart au budget -0.001 %
+[R10] P-Q-dev KL agentique=1.07128 [0.99260 ; 1.14159] | globale (moy. domaines)=0.36112 | par jeton=0.79216 | top1=76.64%
+      domaines : agenti:1.0713 reason:0.3964 code:0.1904 math:0.1387 conver:0.2727 multil:0.3491 encycl:0.2125 long:0.2579
+      agentique par segment : model_text:0.0897(22108) model_thinking:0.1215(2963) model_tool_call:0.0193(18295) user:0.9300(19515) tools_decl:1.3352(50875) tool_response:1.2998(152085) system:1.0669(1502) special:0.7743(5577)
+      écrit par le modèle : 0.06628 (44483) ; lu : 1.26698 (228437) ; existing:1.0586 teacher_generated:1.0883
+[R10] confirmation évaluée et scellée (154 fenêtres), non affichée
+[relecture R10] 20894 matrices E8 décodées, 0 différentes des poids évalués ; 477 petits tenseurs, 0 différents ; 67s
+[R10] appels d'outil : {'n': 246, 'parse': 0.8293, 'outil': 0.7439, 'valide': 0.5488, 'comme_bf16': 0.6016}
+[R10] variante terminée en 1432s
+
+[job 033_R10 OK in 1438.7s]

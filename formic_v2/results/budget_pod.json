@@ -83,6 +83,55 @@
    "heures_ecoulees": 6.654,
    "depense_estimee_usd": 18.1,
    "credit_restant_estime_usd": 21.9
+  },
+  {
+   "utc": "2026-12-05T02:42:15+00:00",
+   "etape": "branche formic-v2 poussée sur GitHub (49a3041) sur instruction de l'opérateur ; grille en cours",
+   "heures_ecoulees": 6.834,
+   "depense_estimee_usd": 18.59,
+   "credit_restant_estime_usd": 21.41
+  },
+  {
+   "utc": "2026-12-05T03:47:40+00:00",
+   "etape": "grille : R10, R14, R21 mesurées sur la sélection ; R18 et R6p3 à suivre",
+   "heures_ecoulees": 7.925,
+   "depense_estimee_usd": 21.56,
+   "credit_restant_estime_usd": 18.44
+  },
+  {
+   "utc": "2026-12-05T04:22:40+00:00",
+   "etape": "grille : R18 mesurée ; seuils mémoire corrigés (Gio) ; points ajoutés à 15 et 23 Go ; R6p3 en cours",
+   "heures_ecoulees": 8.508,
+   "depense_estimee_usd": 23.14,
+   "credit_restant_estime_usd": 16.86
+  },
+  {
+   "utc": "2026-12-05T04:47:46+00:00",
+   "etape": "grille : R6p3 mesurée (non viable) ; R15 et R23 en file ; rédaction de la grille et du rapport",
+   "heures_ecoulees": 8.926,
+   "depense_estimee_usd": 24.28,
+   "credit_restant_estime_usd": 15.72
+  },
+  {
+   "utc": "2026-12-05T05:05:54+00:00",
+   "etape": "grille : R15 mesurée sur la sélection ; R23 à suivre ; documents prêts à assembler",
+   "heures_ecoulees": 9.229,
+   "depense_estimee_usd": 25.1,
+   "credit_restant_estime_usd": 14.9
+  },
+  {
+   "utc": "2026-12-05T05:42:23+00:00",
+   "etape": "grille : R23 mesurée ; R6p3b (6,3 Go refait, tête au nominal) en cours",
+   "heures_ecoulees": 9.837,
+   "depense_estimee_usd": 26.76,
+   "credit_restant_estime_usd": 13.24
+  },
+  {
+   "utc": "2026-12-05T06:11:02+00:00",
+   "etape": "fin du travail GPU ; grille de 8 tailles, rapport et recette assemblés ; archive d'export et push en cours",
+   "heures_ecoulees": 10.314,
+   "depense_estimee_usd": 28.05,
+   "credit_restant_estime_usd": 11.95
   }
  ]
 }

@@ -275,6 +275,28 @@ Lecture, sur les quatre domaines de texte brut (code, math, multilingue, encyclo
 | — | Rotations | — | plus fort à bas débit (**publié**) | support dans le runtime : une transformée par matrice lue, ~3,3 Mds de poids par jeton | décrit seulement |
 | — | Réglage des pas et des normes par KL | plus petit gain de NariQ à 3 bits (**publié**) | 5 à 15 % (**estimé**) | ~31,5 M de pas de ligne d'experts ; une époque sur 1,3 M jetons ≈ 3 forwards ≈ 10 min ; 1 à 2 h de pod par taille | **interdit** ; non exécuté |
 
+## 6 bis. Ce que les mesures ont donné (ajouté le 5 décembre, après les phases C et D)
+
+Sélection P-Q dev, à octets de cœur égaux (11,03 Go) pour les variantes ; KL agentique / KL globale contre le témoin, sauf mention.
+Détail et intervalles : `RAPPORT_FORMIC_V2_PHASE1.md` § 7 à § 9.
+
+| Rang | Piste | Prévu ci-dessus | **Mesuré** | Suite |
+|---:|---|---|---|---|
+| 1 | Taille du cœur | KL ÷ ~4 par bit ajouté aux experts | de 11,03 à 14,0 Go (experts 2,24 → 2,91 bpw) : KL des jetons écrits ÷ 1,68, KL globale ÷ 1,51, soit **÷ ~2 par bit**, pas ÷ 4 ; à 21 Go (experts 4,51 bpw) les jetons écrits sont au plancher (0,014 pour 0,015) | grille de 8 tailles |
+| 2 | DeltaNet, QSA, tête, expert partagé à +2 bits | −8 % d'excès sur le texte brut | V3a : −3,2 % / −4,1 % (−6 % d'excès sur le texte brut) ; +3 bits (V3d) fait moins bien | **dans la recette** |
+| 3 | Connexions hyper en E8 à ~6 bits | −10 % d'excès | V1b : −3,3 % / −7,1 % ; à 3,2 bpw (V1) : −1,1 % / −6,8 % | **dans la recette** |
+| 4 | Profondeur des experts | l'un ou l'autre critère, pas les deux | V3b (couches précoces) +1,3 % / +7,6 % ; V3c (couches tardives) +1,6 % / −1,4 % | écartée par la règle |
+| 5 | Calibration agentique | incertain | V2b : −4,7 % / −2,7 %, jetons écrits −11,3 % ; doubler les trajectoires réelles (V2c) n'ajoute rien | **dans la recette** |
+| 6 | Couverture des experts (calibration doublée) | faible | non exécutée | — |
+| 7 | Pondération du Gram | incertain | V5a, V5b, V7 : aucun effet au-delà de l'intervalle | écartée |
+| 8 | Lignes des jetons spéciaux plus fines | faible | V4 : +0,5 % / −1,0 % | non retenue |
+| — | `embed` plus fin (~6 bpw) | — | V8 : +2,0 % / +3,3 % | écartée |
+
+Les trois pistes retenues s'additionnent : recette R contre le témoin, KL agentique −11,6 %, jetons écrits −25,3 %, KL globale −13,7 %
+en sélection ; −11,8 %, −28,0 %, −13,1 % sur la confirmation scellée. Le rang 1 reste de loin le premier levier : passer de 11 à
+14 Go de cœur gagne trois fois plus que toute la mise au point de la recette. MTP et Vision quantifiés ont été évalués depuis
+(rapport § 9.3 et § 9.4).
+
 ## 7. Limites de cette analyse
 
 * Diagnostics par famille sur une partie de la sélection (33 fenêtres agentiques sur 66, un tiers des autres), une seule graine.

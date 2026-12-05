@@ -73,7 +73,8 @@ Dépôts de code des trajectoires : OpenHands 3 en dev, 5 en conf, 3 en calibrat
 * Il dépend de la profondeur où entre la perturbation : experts des couches 0–9 seuls 0,93 sur les jetons lus, 30–39 seuls 0,16.
 
 Conséquence : **la KL agentique tout jeton d'un modèle quantifié ne descend pas sous ~0,55** ; au-dessus, elle répond peu à la
-taille de la perturbation. La KL des jetons que le modèle écrit a un plancher de 0,015 et répond normalement au débit.
+taille de la perturbation. La KL des jetons que le modèle écrit n'a pas ce fond : le bruit numérique du professeur y vaut 0,015, et
+elle répond normalement au débit (elle descend à 0,013 avec le cœur de 23 Go, § 9.1).
 Détails : `ANALYSE_ARCHITECTURE_QWEN4.md` § 5.1, `results/diag_sensibilite_lue.json`.
 
 ## 5. Témoin T0 (F1 + V4 transposée) — mesuré

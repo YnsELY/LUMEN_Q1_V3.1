@@ -98,3 +98,15 @@ PLE 4 bits : 10237681820 octets réels (3.9990 bpw), relecture 0 différence(s) 
       écrit par le modèle : 0.05442 (44483) ; lu : 1.12415 (228437) ; existing:0.9419 teacher_generated:0.9604
 [ple.export] global val=0.0159149 : 128 fragments, 15360442754 octets réels (6.0000 bpw), 21s
 PLE 6 bits : 15360442754 octets réels (6.0000 bpw), relecture 0 différence(s) ; KL agentique 0.9498, écrits 0.0544, globale 0.2949 ; 120s
+[R11_ple8] P-Q-dev KL agentique=0.94843 [0.87508 ; 1.01590] | globale (moy. domaines)=0.29570 | par jeton=0.69133 | top1=78.56%
+      domaines : agenti:0.9484 reason:0.3449 code:0.1387 math:0.1007 conver:0.2160 multil:0.2621 encycl:0.1634 long:0.1915
+      agentique par segment : model_text:0.0695(22108) model_thinking:0.0969(2963) model_tool_call:0.0178(18295) user:0.7962(19515) tools_decl:1.1660(50875) tool_response:1.1629(152085) system:0.8192(1502) special:0.6719(5577)
+      écrit par le modèle : 0.05272 (44483) ; lu : 1.12285 (228437) ; existing:0.9414 teacher_generated:0.9579
+[ple.export] global val=0.00579453 : 128 fragments, 19092281309 octets réels (7.4578 bpw), 22s
+PLE 8 bits : 19092281309 octets réels (7.4578 bpw), relecture 0 différence(s) ; KL agentique 0.9484, écrits 0.0527, globale 0.2957 ; 121s
+[R11_pleBF16] P-Q-dev KL agentique=0.95259 [0.87996 ; 1.01848] | globale (moy. domaines)=0.29545 | par jeton=0.69372 | top1=78.51%
+      domaines : agenti:0.9526 reason:0.3418 code:0.1388 math:0.1003 conver:0.2133 multil:0.2612 encycl:0.1636 long:0.1920
+      agentique par segment : model_text:0.0703(22108) model_thinking:0.1006(2963) model_tool_call:0.0190(18295) user:0.8051(19515) tools_decl:1.1782(50875) tool_response:1.1635(152085) system:0.8550(1502) special:0.6983(5577)
+      écrit par le modèle : 0.05428 (44483) ; lu : 1.12751 (228437) ; existing:0.9418 teacher_generated:0.9670
+
+[job 032_R11 OK in 2303.9s]

@@ -3,8 +3,9 @@
 // every generic entry point -- FV2 build / attach / verify, GPU placement, matrix access, fused decode + GEMV -- works on it)
 // extended with its own layers.
 //
-// State of the port (5 Dec 2026): this file holds the configuration, the layer structure and the LOADER of the package
-// (fm_q4_load / fm_q4_free / fm_q4_info). The text graph is specified and checked against the PyTorch reference by the NumPy
+// State of the port (5 Dec 2026): this file holds the configuration, the layer structure, the LOADER of the package
+// (fm_q4_load / fm_q4_free / fm_q4_info) and the first native blocks of the text graph (hyper-connections, injection, MoE:
+// fm_q4_hc / fm_q4_inject / fm_q4_moe). The text graph is specified and checked against the PyTorch reference by the NumPy
 // oracle formic/q4/ref.py; until the native graph is written here (CPU first, then the CUDA kernels in q4_gpu.inc, same order
 // of operations), formic/q4/native.py runs that graph with every E8 linear computed by the fused kernels of this core
 // (fm_matrix_gemv: the package stays compressed, weights are decoded during the product). See docs/PLAN_PORTAGE_QWEN4.md.
@@ -148,6 +149,122 @@ FM_API void fm_q4_free(void* p) {
     Q4Model* m = &Q4(p);
     if (m->gpu) { fm_gpu_setup(p, 0, 0, 0, 0); delete m->gpu; m->gpu = nullptr; }
     delete m;
+}
+
+// ------------------------------------------------------------------------------------------------ native blocks (CPU)
+// First blocks of the native text graph, each the transcription of the oracle formic/q4/ref.py (same operations, same rounding
+// points; exponentials = the portable fm_expf of the core, so that the CUDA kernels to come can be bit-identical). They are
+// stateless: formic/q4/native.py calls them in place of the NumPy blocks. To come here: Gated DeltaNet (from the Qwen3.5 graph,
+// with a sigmoid gate), QSA attention + indexer, PLE layer, states, then fm_q4_forward.
+
+// Y[t * ldy + r] = bf16(W[r] . X[t]) for a small dense bf16 matrix held as fp32 (n % 8 == 0)
+static void q4_dense(Q4Model& m, const float* W, int rows, int n, const float* X, int ldx, int T, float* Y, int ldy) {
+    auto task = [&](int r, int) { for (int t = 0; t < T; t++) Y[(size_t)t * ldy + r] = bf16r(dot_f32(W + (size_t)r * n, X + (size_t)t * ldx, n)); };
+    if ((double)rows * n * T < 262144.0) for (int r = 0; r < rows; r++) task(r, 0); else m.pool->run(rows, task);
+}
+
+// Qwen4MoeTextGatedResidual. X [T x hc * H] -> mixed [T x H], inj [T x hc] (null for the final mixer, which has no injection).
+static void q4_hc(Q4Model& m, const Q4HC& h, const float* X, int T, float* mixed, float* inj) {
+    const fm_q4_config& c = m.c; const int H = c.hidden, hc = c.hc_count, HC = hc * H, R = c.hc_lowrank;
+    std::vector<float> hn((size_t)T * HC), d((size_t)T * R), u((size_t)T * HC);
+    m.pool->run(T * hc, [&](int k, int) {
+        const float* x = X + (size_t)k * H; float* o = hn.data() + (size_t)k * H; const float* w = h.norm.data() + (size_t)(k % hc) * H;
+        const float r = 1.0f / sqrtf(sumsq32(x, H) / (float)H + c.eps);
+        for (int j = 0; j < H; j++) o[j] = bf16r((x[j] * r) * (1.0f + w[j]));
+    });
+    LinJob jd{ h.down, hn.data(), HC, d.data(), R }; run_linears(m, &jd, 1, T);
+    for (size_t i = 0; i < d.size(); i++) d[i] = bf16r(siluf_(bf16r(d[i] / (float)hc)));
+    LinJob ju{ h.up, d.data(), R, u.data(), HC }; run_linears(m, &ju, 1, T);
+    m.pool->run(T, [&](int t, int) {
+        const float* uu = u.data() + (size_t)t * HC; const float* nn = hn.data() + (size_t)t * HC; float* o = mixed + (size_t)t * H;
+        for (int j = 0; j < H; j++) {
+            float s = 0.f;
+            for (int q = 0; q < hc; q++) s += bf16r(bf16r(sigmoidf_(uu[(size_t)q * H + j])) * nn[(size_t)q * H + j]);
+            o[j] = bf16r(s / (float)hc);
+        }
+    });
+    if (inj) {
+        q4_dense(m, h.inject.data(), hc, HC, hn.data(), HC, T, inj, hc);
+        for (int i = 0; i < T * hc; i++) inj[i] = bf16r(2.0f * bf16r(sigmoidf_(bf16r(inj[i] / (float)hc))));
+    }
+}
+
+// which: 0 = attention hyper-connection of the layer, 1 = MLP hyper-connection, 2 = final mixer (layer ignored, inj unused)
+FM_API int fm_q4_hc(void* p, int layer, int which, const float* X, int T, float* mixed, float* inj) {
+    Q4Model& m = Q4(p);
+    if (which == 2) { q4_hc(m, m.mixer, X, T, mixed, nullptr); return 0; }
+    if (layer < 0 || layer >= m.c.n_layers) { set_err("bad layer"); return -1; }
+    q4_hc(m, which ? m.L[layer].hcm : m.L[layer].hca, X, T, mixed, inj); return 0;
+}
+
+// out [T x hc * H] = bf16(hyper[t] + bf16(blk[t][j] * inj[t][s])) on every stream s
+FM_API int fm_q4_inject(void* p, const float* hyper, const float* blk, const float* inj, int T, float* out) {
+    Q4Model& m = Q4(p); const int H = m.c.hidden, hc = m.c.hc_count;
+    m.pool->run(T * hc, [&](int k, int) {
+        const int t = k / hc, s = k % hc; const float w = inj[(size_t)t * hc + s]; const float* b = blk + (size_t)t * H;
+        const float* x = hyper + (size_t)k * H; float* o = out + (size_t)k * H;
+        for (int j = 0; j < H; j++) o[j] = bf16r(x[j] + bf16r(b[j] * w));
+    });
+    return 0;
+}
+
+// Qwen4MoeTextSparseMoeBlock of one layer. X [T x H] -> Y [T x H]. idx_out [T x top_k] (may be null): the routed experts, by
+// decreasing probability (ties: lowest index). Expert contributions are added in bf16 in increasing expert index, as the
+// reference does. wts_out [T x top_k] (may be null): the renormalised bf16 routing weights.
+FM_API int fm_q4_moe(void* p, int layer, const float* X, int T, float* Y, int32_t* idx_out, float* wts_out) {
+    Q4Model& m = Q4(p); const fm_q4_config& c = m.c;
+    if (layer < 0 || layer >= c.n_layers) { set_err("bad layer"); return -1; }
+    const Q4Layer& Ly = m.L[layer]; const int H = c.hidden, E = c.n_exp, K = c.top_k, I = c.inter, SI = c.shared_inter;
+    // shared expert
+    std::vector<float> g((size_t)T * SI), u((size_t)T * SI), sh((size_t)T * H);
+    { LinJob j[2] = { { Ly.sg, X, H, g.data(), SI }, { Ly.su, X, H, u.data(), SI } }; run_linears(m, j, 2, T); }
+    for (size_t i = 0; i < g.size(); i++) g[i] = bf16r(bf16r(siluf_(g[i])) * u[i]);
+    { LinJob j{ Ly.sd, g.data(), SI, sh.data(), H }; run_linears(m, &j, 1, T); }
+    // router: softmax in fp32 over the bf16 logits, top-k, weights renormalised then rounded to bf16
+    std::vector<float> lg((size_t)T * E), wt((size_t)T * K); std::vector<int32_t> ix((size_t)T * K);
+    q4_dense(m, Ly.router.data(), E, H, X, H, T, lg.data(), E);
+    for (int t = 0; t < T; t++) {
+        float* z = lg.data() + (size_t)t * E; float mx = z[0]; for (int e = 1; e < E; e++) if (z[e] > mx) mx = z[e];
+        float sum = 0.f; std::vector<float> pr(E); for (int e = 0; e < E; e++) { pr[e] = fm_expf(z[e] - mx); sum += pr[e]; }
+        for (int e = 0; e < E; e++) pr[e] = pr[e] / sum;
+        std::vector<char> used(E, 0); float tot = 0.f;
+        for (int k = 0; k < K; k++) {
+            int best = -1; for (int e = 0; e < E; e++) if (!used[e] && (best < 0 || pr[e] > pr[best])) best = e;
+            used[best] = 1; ix[(size_t)t * K + k] = best; wt[(size_t)t * K + k] = pr[best]; tot += pr[best];
+        }
+        for (int k = 0; k < K; k++) { wt[(size_t)t * K + k] = bf16r(wt[(size_t)t * K + k] / tot); Ly.cnt[ix[(size_t)t * K + k]]++; }
+    }
+    for (size_t i = 0; i < (size_t)T * H; i++) Y[i] = 0.f;
+    std::vector<float> gu, hh, dn, xe;
+    for (int e = 0; e < E; e++) {                              // increasing expert index: the order of the bf16 additions
+        std::vector<int> tok, pos;
+        for (int t = 0; t < T; t++) for (int k = 0; k < K; k++) if (ix[(size_t)t * K + k] == e) { tok.push_back(t); pos.push_back(k); }
+        const int Te = (int)tok.size(); if (!Te) continue;
+        xe.resize((size_t)Te * H); gu.resize((size_t)Te * 2 * I); hh.resize((size_t)Te * I); dn.resize((size_t)Te * H);
+        for (int q = 0; q < Te; q++) memcpy(xe.data() + (size_t)q * H, X + (size_t)tok[q] * H, sizeof(float) * H);
+        { LinJob j{ Ly.gu[e], xe.data(), H, gu.data(), 2 * I }; run_linears(m, &j, 1, Te); }
+        for (int q = 0; q < Te; q++) for (int i = 0; i < I; i++) hh[(size_t)q * I + i] = bf16r(bf16r(siluf_(gu[(size_t)q * 2 * I + i])) * gu[(size_t)q * 2 * I + I + i]);
+        { LinJob j{ Ly.dn[e], hh.data(), I, dn.data(), H }; run_linears(m, &j, 1, Te); }
+        for (int q = 0; q < Te; q++) {
+            const float w = wt[(size_t)tok[q] * K + pos[q]]; float* y = Y + (size_t)tok[q] * H; const float* d = dn.data() + (size_t)q * H;
+            for (int j = 0; j < H; j++) y[j] = bf16r(y[j] + bf16r(d[j] * w));
+        }
+    }
+    std::vector<float> sgv(T); q4_dense(m, Ly.shared_gate.data(), 1, H, X, H, T, sgv.data(), 1);
+    for (int t = 0; t < T; t++) {
+        const float s = bf16r(sigmoidf_(sgv[t])); float* y = Y + (size_t)t * H; const float* d = sh.data() + (size_t)t * H;
+        for (int j = 0; j < H; j++) y[j] = bf16r(y[j] + bf16r(s * d[j]));
+    }
+    if (idx_out) memcpy(idx_out, ix.data(), sizeof(int32_t) * ix.size());
+    if (wts_out) memcpy(wts_out, wt.data(), sizeof(float) * wt.size());
+    return 0;
+}
+
+// expert selections counted by fm_q4_moe since the load or the last reset: out [n_layers x n_exp]
+FM_API int fm_q4_expert_counts(void* p, int64_t* out, int reset) {
+    Q4Model& m = Q4(p);
+    for (int i = 0; i < m.c.n_layers; i++) for (int e = 0; e < m.c.n_exp; e++) { if (out) out[(size_t)i * m.c.n_exp + e] = (int64_t)m.L[i].cnt[e]; if (reset) m.L[i].cnt[e] = 0; }
+    return m.c.n_layers * m.c.n_exp;
 }
 
 // out: matrices, index entries built now, index entries loaded, index bytes, index build seconds, E8 weights, package bytes of the matrices

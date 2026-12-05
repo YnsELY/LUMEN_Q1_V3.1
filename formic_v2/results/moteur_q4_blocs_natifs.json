@@ -1,0 +1,72 @@
+{
+ "layer0": {
+  "hc_mixed": {
+   "identiques": 0.9999796549479166,
+   "rel": 2.239631445695196e-05
+  },
+  "hc_inj": {
+   "identiques": 1.0,
+   "rel": 0.0
+  },
+  "inject": {
+   "identiques": 1.0,
+   "rel": 0.0
+  },
+  "moe": {
+   "identiques": 1.0,
+   "rel": 0.0
+  },
+  "experts_egaux": 1.0,
+  "poids_routage": null,
+  "moe_natif_s": 0.374,
+  "moe_numpy_s": 0.33
+ },
+ "layer3": {
+  "hc_mixed": {
+   "identiques": 1.0,
+   "rel": 0.0
+  },
+  "hc_inj": {
+   "identiques": 1.0,
+   "rel": 0.0
+  },
+  "inject": {
+   "identiques": 1.0,
+   "rel": 0.0
+  },
+  "moe": {
+   "identiques": 1.0,
+   "rel": 0.0
+  },
+  "experts_egaux": 1.0,
+  "poids_routage": null,
+  "moe_natif_s": 0.401,
+  "moe_numpy_s": 0.316
+ },
+ "layer39": {
+  "hc_mixed": {
+   "identiques": 0.99969482421875,
+   "rel": 0.00012397238788876698
+  },
+  "hc_inj": {
+   "identiques": 1.0,
+   "rel": 0.0
+  },
+  "inject": {
+   "identiques": 1.0,
+   "rel": 0.0
+  },
+  "moe": {
+   "identiques": 1.0,
+   "rel": 0.0
+  },
+  "experts_egaux": 1.0,
+  "poids_routage": null,
+  "moe_natif_s": 0.305,
+  "moe_numpy_s": 0.295
+ },
+ "mixer": {
+  "identiques": 0.99993896484375,
+  "rel": 1.5789591793739617e-05
+ }
+}

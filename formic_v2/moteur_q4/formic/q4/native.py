@@ -35,6 +35,10 @@ def lib():
         L.fm_q4_free.argtypes = [vp]; L.fm_q4_free.restype = None
         L.fm_q4_info.argtypes = [vp, ctypes.POINTER(ctypes.c_double), i32]; L.fm_q4_info.restype = i32
         L.fm_q4_api_version.argtypes = []; L.fm_q4_api_version.restype = i32
+        L.fm_q4_hc.argtypes = [vp, i32, i32, vp, i32, vp, vp]; L.fm_q4_hc.restype = i32
+        L.fm_q4_inject.argtypes = [vp, vp, vp, vp, i32, vp]; L.fm_q4_inject.restype = i32
+        L.fm_q4_moe.argtypes = [vp, i32, vp, i32, vp, vp, vp]; L.fm_q4_moe.restype = i32
+        L.fm_q4_expert_counts.argtypes = [vp, vp, i32]; L.fm_q4_expert_counts.restype = i32
         _sig_done = True
     return L
 
@@ -88,6 +92,10 @@ class Q4Model(qn.Model):
         return self.matrix_gemv(i, X)
 
 
+def _p(a):
+    return a.ctypes.data_as(ctypes.c_void_p) if a is not None else None
+
+
 class _Lazy:
     """Stands for an E8 matrix of the package in the oracle graph: `lin` sends the product to the core instead of using a
     decoded array."""
@@ -98,8 +106,33 @@ class Q4Engine(Q4Ref):
     """The text graph of the oracle with every E8 linear computed by the core (weights stay compressed). Small bf16 tensors
     (norms, routers, in_proj_a / b, convolutions, PLE projections) are read by the Python package reader as in the oracle."""
 
-    def __init__(self, model):
-        super().__init__(model.package); self.model = model
+    def __init__(self, model, native_blocks=True):
+        super().__init__(model.package); self.model = model; self.native_blocks = native_blocks
+
+    # ---- blocks computed entirely by the core (native/q4.inc): hyper-connections, injection, MoE
+    def gated_residual(self, prefix, x, combine=True):
+        if not self.native_blocks: return super().gated_residual(prefix, x, combine)
+        c = self.c; x = np.ascontiguousarray(x, F32); T = x.shape[0]; mixed = np.empty((T, c["hidden"]), F32)
+        if prefix == "hyper_connection_mixer": layer, which = 0, 2
+        else: layer = int(prefix.split(".")[1]); which = 0 if ".attn_hyper_connection" in prefix else 1
+        inj = np.empty((T, c["hc_count"]), F32) if (combine and which != 2) else None
+        if lib().fm_q4_hc(self.model.h, layer, which, _p(x), T, _p(mixed), _p(inj)) != 0: raise RuntimeError(qn._err())
+        return (mixed, x, inj) if combine else mixed
+
+    def inject(self, hyper_input, block_out, inj):
+        if not self.native_blocks: return Q4Ref.inject(hyper_input, block_out, inj)
+        h = np.ascontiguousarray(hyper_input, F32); b = np.ascontiguousarray(block_out, F32); w = np.ascontiguousarray(inj, F32); out = np.empty_like(h)
+        lib().fm_q4_inject(self.model.h, _p(h), _p(b), _p(w), h.shape[0], _p(out)); return out
+
+    def moe(self, i, x):
+        if not self.native_blocks: return super().moe(i, x)
+        c = self.c; x = np.ascontiguousarray(x, F32); T = x.shape[0]; y = np.empty((T, c["hidden"]), F32)
+        idx = np.empty((T, c["top_k"]), np.int32); w = np.empty((T, c["top_k"]), F32)
+        if lib().fm_q4_moe(self.model.h, int(i), _p(x), T, _p(y), _p(idx), _p(w)) != 0: raise RuntimeError(qn._err())
+        return y, dict(logits=None, weights=w, indices=idx.astype(np.int64))
+
+    def expert_counts(self, reset=False):
+        c = self.c; out = np.zeros((c["n_layers"], c["n_exp"]), np.int64); lib().fm_q4_expert_counts(self.model.h, _p(out), 1 if reset else 0); return out
 
     def W(self, name):
         return _Lazy(self.model, name)

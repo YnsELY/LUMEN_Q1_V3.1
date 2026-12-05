@@ -75,7 +75,8 @@ def main():
         ri = get(f"layers.{i}.mlp.gate|out2")
         if ri is not None:
             mine = np.sort(taps["route"]["indices"], -1); theirs = np.sort(np.asarray(ri)[:n], -1)
-            e["experts_identiques"] = float((mine == theirs).all(-1).mean()); e["routeur_logits"] = cmp(taps["route"]["logits"], get(f"layers.{i}.mlp.gate|out0")[:n])
+            e["experts_identiques"] = float((mine == theirs).all(-1).mean())
+            if taps["route"]["logits"] is not None: e["routeur_logits"] = cmp(taps["route"]["logits"], get(f"layers.{i}.mlp.gate|out0")[:n])
         e["s"] = round(time.time() - t, 1); res[f"layer{i}"] = e; R.drop(f"layers.{i}.")
         print(f"couche {i} ({R.c['layer_types'][i]}) : " + " ; ".join(f"{k} {v['rel']:.2e} ({100 * v['same']:.0f} % id.)" if isinstance(v, dict) else f"{k} {v}" for k, v in e.items()), flush=True)
     hin = get(f"layers.{R.c['n_layers'] - 1}|out")

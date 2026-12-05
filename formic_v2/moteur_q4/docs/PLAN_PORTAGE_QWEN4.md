@@ -24,7 +24,8 @@ puis Metal) reste à écrire : c'est lui qui donnera la vitesse.
 | Table PLE en largeur fixe | `formic/q4/ple_table.py` | fait (int8, 20,5 Go sur disque) | construite en 32 s ; lignes identiques à celles lues par PyTorch |
 | Génération jeton par jeton (états par couche) | `Q4Ref.start / step / generate` | fait | Q-G1 : bloc = jeton par jeton, logits identiques au bit près (8 jetons) ; Q-G2 : **48 jetons gloutons sur 48 identiques à PyTorch** (invite de code de 96 jetons) |
 | Émulation SIMD portable (référence du Mac ARM64) | `tools/q4_test_portable.py` | voir `results/moteur_q4_emulation_portable.json` | Q-H1 |
-| **Graphe natif CPU** | `native/q4.inc` (à compléter) | **non fait** | — |
+| Premiers blocs natifs du graphe : connexions hyper, réinjection, **MoE** (routeur, 8 experts, expert partagé) | `native/q4.inc` (`fm_q4_hc`, `fm_q4_inject`, `fm_q4_moe`) | fait (CPU) | identiques au bit près aux blocs Python sur linéaires natifs pour le MoE et la réinjection (couches 0, 3, 39) ; mélange des connexions hyper identique à 99,97–100 % ; mêmes écarts à PyTorch |
+| **Reste du graphe natif CPU** : Gated DeltaNet, attention QSA et indexeur, couche PLE, états, `fm_q4_forward` | `native/q4.inc` (à compléter) | **non fait** | — |
 | **Graphe GPU (CUDA), routage sur le GPU, un graphe CUDA par pas** | `native/q4_gpu.inc`, `q4_gpu_host.inc` | **non fait** | — |
 | **Metal** (traduction `cu2msl` des nouveaux noyaux) | `native/metal/` | **non fait** | — |
 | Bloc MTP (spéculation), Vision | — | **non fait** (références PyTorch du MTP produites) | — |
@@ -47,6 +48,7 @@ Metal du **même** moteur, comme pour F1 et Inkling.
 | Q-I2, indexeur QSA à 2 600 jetons (couches 3 et 39) | sélection identique pour 99,9 % des requêtes (3 quasi-égalités sur 549 requêtes au-delà du budget de 2 048) ; sortie de l'attention à 0,3–0,4 % |
 | Q-R1, chaîne complète jetons → logits (24 jetons de prose, les erreurs s'enchaînent) | oracle NumPy : même jeton sur 19 / 24, KL 0,031 ; linéaires natifs : 21 / 24, KL 0,020 ; l'état final est à 9,5 % de celui de PyTorch (bruit amplifié par 40 couches) |
 | Q-G2, génération gloutonne avec états (invite de code, 96 jetons) | 48 jetons sur 48 identiques à PyTorch |
+| Q-G2, invite d'agent avec outils (595 jetons) | tour d'appels d'outil bien formé de 54 jetons ; les 31 premiers jetons identiques à PyTorch (premier appel `read_file tests/test_parser.py`), puis un second appel différent (`search_code` au lieu de `list_directory`) : à ce pas PyTorch séparait les deux de 0,4 logit, et PyTorch lui-même donne un autre tour encore avec son décodage MTP |
 
 ## 3. Ce que le graphe Qwen4 réutilise du moteur, et ce qui est nouveau
 
@@ -65,7 +67,8 @@ Metal du **même** moteur, comme pour F1 et Inkling.
 ## 4. Ordre de travail proposé
 
 1. **Critères** : écrire `docs/CRITERES_QWEN4.md` (identités CPU / GPU / Metal, écarts à l'oracle, critères de vitesse), avant toute mesure.
-2. **Graphe natif CPU** dans `native/q4.inc` : `fm_q4_state_new`, `fm_q4_forward`, `fm_q4_forward_greedy`. Chaque opération suit
+2. **Graphe natif CPU** dans `native/q4.inc` (connexions hyper et MoE faits) : Gated DeltaNet, attention QSA, couche PLE, puis
+   `fm_q4_state_new`, `fm_q4_forward`, `fm_q4_forward_greedy`. Chaque opération suit
    l'oracle, avec `dot_f32`, `sumsq32` et les exponentielles portables de `fm_math.h` (ordre des sommes fixé une fois pour le CPU et le
    GPU). Contrôles : natif = `Q4Engine` à l'écart de bruit près, jeton par jeton = préremplissage au bit près, AVX2 = émulation scalaire.
 3. **Cache** (`formic/q4/prepare.py`) : vues FV2 vérifiées ligne à ligne pour les 20 894 matrices ; comptes d'usage des experts pour le

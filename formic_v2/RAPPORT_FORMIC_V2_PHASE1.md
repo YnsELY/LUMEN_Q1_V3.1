@@ -568,6 +568,7 @@ Tarif 2,72 $/h, crédit 40 $. Journal complet : `results/budget_pod.json`. L'ent
 | 12-05 05:05 | grille : R15 mesurée sur la sélection ; R23 à suivre ; documents prêts à assembler | 9,23 | 25,1 $ | 14,9 $ |
 | 12-05 05:42 | grille : R23 mesurée ; R6p3b (6,3 Go refait, tête au nominal) en cours | 9,84 | 26,8 $ | 13,2 $ |
 | 12-05 06:11 | fin du travail GPU ; grille de 8 tailles, rapport et recette assemblés ; archive d'export et push en cours | 10,31 | 28,1 $ | 11,9 $ |
+| 12-05 06:12 | clôture : commit fc0ef10 poussé sur origin/formic-v2 ; archive d'export produite ; le pod peut être arrêté | 10,34 | 28,1 $ | 11,9 $ |
 
 Ordres de grandeur mesurés : chargement du professeur 15 s ; passe complète 8,6 min (témoin) à 13,5 min (recette, connexions hyper
 quantifiées et calibration de 793 documents) ; une variante évaluée 14 à 19 min ; une taille de la grille ~24 min.

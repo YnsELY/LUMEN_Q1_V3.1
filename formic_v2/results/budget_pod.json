@@ -132,6 +132,13 @@
    "heures_ecoulees": 10.314,
    "depense_estimee_usd": 28.05,
    "credit_restant_estime_usd": 11.95
+  },
+  {
+   "utc": "2026-12-05T06:12:22+00:00",
+   "etape": "clôture : commit fc0ef10 poussé sur origin/formic-v2 ; archive d'export produite ; le pod peut être arrêté",
+   "heures_ecoulees": 10.336,
+   "depense_estimee_usd": 28.11,
+   "credit_restant_estime_usd": 11.89
   }
  ]
 }

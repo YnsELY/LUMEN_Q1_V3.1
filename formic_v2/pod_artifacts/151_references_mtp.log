@@ -1,0 +1,12 @@
+[q4_model] restauré 971 tenseurs, 70.08 Go en 5.3s
+[chargement coeur] 20894 matrices E8 écrites dans le modèle (494 groupes différents du modèle d'avant) ; 477 petits tenseurs (0 différents) ; 81s
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 51.19it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 138.17it/s]
+[références MTP] prose96 : 48 jetons en 32 passes (1.50 par passe), 32 appels du bloc MTP, 375 tableaux, complet 34.0 Mo, extrait 7.0 Mo
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 368.27it/s]
+[références MTP] code96 : 48 jetons en 24 passes (2.00 par passe), 24 appels du bloc MTP, 327 tableaux, complet 34.4 Mo, extrait 7.2 Mo
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 362.74it/s]
+[références MTP] agent_outils : 54 jetons en 27 passes (2.00 par passe), 27 appels du bloc MTP, 345 tableaux, complet 201.3 Mo, extrait 3.7 Mo
+[q4_model] restauré 971 tenseurs, 70.08 Go en 6.7s
+[références MTP] terminé en 112s
+
+[job 151_references_mtp OK in 117.8s]

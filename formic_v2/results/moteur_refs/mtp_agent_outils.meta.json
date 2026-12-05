@@ -1,0 +1,139 @@
+{
+"info": {
+"name": "agent_outils",
+"tokens": 595,
+"new_tokens": 54,
+"main_passes_after_prefill": 27,
+"mtp_calls": 27,
+"tokens_per_pass": 2.0,
+"text": "<tool_call>\n<function=search_code>\n<parameter=pattern>\ntest_empty_input\n</parameter>\n</function>\n</tool_call><tool_call>\n<function=search_code>\n<parameter=pattern>\nIndexError\n</parameter>\n</function>\n</tool_call><|im_end|>",
+"mtp": {
+"quant": true,
+"multiplier": 0.25822001070126055,
+"params_quantized": 857997312,
+"ideal_bpw": 3.999117472200965,
+"params": 1875743488
+}
+},
+"modules": [
+[
+"",
+"MtpModel",
+null
+],
+[
+"layers",
+"ModuleList",
+null
+],
+[
+"layers.0",
+"MtpLayerHC",
+null
+],
+[
+"layers.0.enorm",
+"Qwen4MoeTextRMSNorm",
+[
+2048
+]
+],
+[
+"layers.0.hnorm",
+"Qwen4MoeTextRMSNorm",
+[
+8192
+]
+],
+[
+"layers.0.e_proj",
+"Linear",
+[
+2048,
+2048
+]
+],
+[
+"layers.0.h_proj",
+"Linear",
+[
+2048,
+2048
+]
+],
+[
+"layers.0.mtp_block",
+"Qwen4MoeTextDecoderLayer",
+null
+],
+[
+"layers.0.mtp_block.self_attn",
+"Qwen4MoeTextAttention",
+null
+],
+[
+"layers.0.mtp_block.mlp",
+"Qwen4MoeTextSparseMoeBlock",
+null
+],
+[
+"layers.0.mtp_block.attn_hyper_connection",
+"Qwen4MoeTextGatedResidual",
+null
+],
+[
+"layers.0.mtp_block.mlp_hyper_connection",
+"Qwen4MoeTextGatedResidual",
+null
+],
+[
+"layers.0.hyper_connection_mixer",
+"Qwen4MoeTextGatedResidual",
+null
+],
+[
+"layers.0.hyper_connection_mixer.hc_norm",
+"Qwen4MoeTextRMSNorm",
+[
+8192
+]
+],
+[
+"layers.0.hyper_connection_mixer.input_mix_weight_down",
+"Linear",
+[
+256,
+8192
+]
+],
+[
+"layers.0.hyper_connection_mixer.input_mix_weight_up",
+"Linear",
+[
+8192,
+256
+]
+],
+[
+"embed_tokens",
+"Embedding",
+[
+248320,
+2048
+]
+],
+[
+"shared_head",
+"Linear",
+[
+248320,
+2048
+]
+],
+[
+"rotary_emb",
+"Qwen4MoeTextRotaryEmbedding",
+null
+]
+]
+}

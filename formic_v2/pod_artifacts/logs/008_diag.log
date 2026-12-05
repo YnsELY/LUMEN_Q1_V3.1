@@ -1,0 +1,116 @@
+[T0_diag_eleve] P-Q-dev KL agentique=1.13454 [1.03165 ; 1.23145] | globale (moy. domaines)=0.34833 | par jeton=0.88100 | top1=75.56%
+      domaines : agenti:1.1345 reason:0.3661 code:0.1595 math:0.1175 conver:0.2609 multil:0.3127 encycl:0.2004 long:0.2350
+      agentique par segment : model_text:0.1273(6942) model_thinking:0.1310(1322) model_tool_call:0.0245(10566) user:0.9854(9493) tools_decl:1.3787(24725) tool_response:1.3390(80055) system:1.1935(769) special:0.7854(2830)
+      écrit par le modèle : 0.07443 (19391) ; lu : 1.30977 (117311) ; existing:1.1546 teacher_generated:1.1040
+[T0_diag_A_experts] P-Q-dev KL agentique=0.85373 [0.76348 ; 0.93768] | globale (moy. domaines)=0.19093 | par jeton=0.63850 | top1=80.84%
+      domaines : agenti:0.8537 reason:0.2234 code:0.0454 math:0.0421 conver:0.1229 multil:0.0926 encycl:0.0654 long:0.0818
+      agentique par segment : model_text:0.0554(6942) model_thinking:0.0635(1322) model_tool_call:0.0078(10566) user:0.6202(9493) tools_decl:0.9562(24725) tool_response:1.0647(80055) system:0.5541(769) special:0.3417(2830)
+      écrit par le modèle : 0.03051 (19391) ; lu : 0.98980 (117311) ; existing:0.8833 teacher_generated:0.8087
+[T0_diag_A_deltanet] P-Q-dev KL agentique=1.09610 [0.99315 ; 1.19076] | globale (moy. domaines)=0.33193 | par jeton=0.84965 | top1=76.04%
+      domaines : agenti:1.0961 reason:0.3507 code:0.1471 math:0.1134 conver:0.2393 multil:0.2987 encycl:0.1881 long:0.2220
+      agentique par segment : model_text:0.1201(6942) model_thinking:0.1234(1322) model_tool_call:0.0238(10566) user:0.9442(9493) tools_decl:1.3169(24725) tool_response:1.2997(80055) system:1.1338(769) special:0.7579(2830)
+      écrit par le modèle : 0.06995 (19391) ; lu : 1.26571 (117311) ; existing:1.1149 teacher_generated:1.0675
+[T0_diag_A_qsa] P-Q-dev KL agentique=1.11818 [1.01942 ; 1.21129] | globale (moy. domaines)=0.34105 | par jeton=0.86766 | top1=75.74%
+      domaines : agenti:1.1182 reason:0.3511 code:0.1563 math:0.1156 conver:0.2549 multil:0.3073 encycl:0.1959 long:0.2290
+      agentique par segment : model_text:0.1229(6942) model_thinking:0.1285(1322) model_tool_call:0.0253(10566) user:0.9571(9493) tools_decl:1.3721(24725) tool_response:1.3176(80055) system:1.1858(769) special:0.7638(2830)
+      écrit par le modèle : 0.07180 (19391) ; lu : 1.29114 (117311) ; existing:1.1414 teacher_generated:1.0829
+[T0_diag_A_partage] P-Q-dev KL agentique=1.12751 [1.02082 ; 1.22388] | globale (moy. domaines)=0.34430 | par jeton=0.87493 | top1=75.65%
+      domaines : agenti:1.1275 reason:0.3589 code:0.1587 math:0.1179 conver:0.2565 multil:0.3075 encycl:0.1966 long:0.2308
+      agentique par segment : model_text:0.1300(6942) model_thinking:0.1285(1322) model_tool_call:0.0245(10566) user:0.9843(9493) tools_decl:1.3658(24725) tool_response:1.3318(80055) system:1.1411(769) special:0.7737(2830)
+      écrit par le modèle : 0.07461 (19391) ; lu : 1.30154 (117311) ; existing:1.1499 teacher_generated:1.0935
+[T0_diag_A_tete] P-Q-dev KL agentique=1.12564 [1.02233 ; 1.22254] | globale (moy. domaines)=0.33595 | par jeton=0.87073 | top1=76.02%
+      domaines : agenti:1.1256 reason:0.3597 code:0.1538 math:0.1108 conver:0.2496 multil:0.2920 encycl:0.1821 long:0.2140
+      agentique par segment : model_text:0.1208(6942) model_thinking:0.1191(1322) model_tool_call:0.0237(10566) user:0.9749(9493) tools_decl:1.3647(24725) tool_response:1.3307(80055) system:1.1690(769) special:0.7802(2830)
+      écrit par le modèle : 0.07082 (19391) ; lu : 1.29999 (117311) ; existing:1.1459 teacher_generated:1.0948
+[T0_diag_A_ple_table] P-Q-dev KL agentique=1.13312 [1.03142 ; 1.22789] | globale (moy. domaines)=0.34772 | par jeton=0.87972 | top1=75.70%
+      domaines : agenti:1.1331 reason:0.3715 code:0.1529 math:0.1181 conver:0.2601 multil:0.3085 encycl:0.2018 long:0.2357
+      agentique par segment : model_text:0.1294(6942) model_thinking:0.1347(1322) model_tool_call:0.0249(10566) user:0.9954(9493) tools_decl:1.3670(24725) tool_response:1.3402(80055) system:1.1971(769) special:0.7436(2830)
+      écrit par le modèle : 0.07465 (19391) ; lu : 1.30808 (117311) ; existing:1.1557 teacher_generated:1.0987
+[q4_model] restauré 971 tenseurs, 70.08 Go en 5.8s
+[T0_diag_B_experts] P-Q-dev KL agentique=1.03929 [0.94188 ; 1.12740] | globale (moy. domaines)=0.30676 | par jeton=0.80296 | top1=77.13%
+      domaines : agenti:1.0393 reason:0.3276 code:0.1318 math:0.1047 conver:0.2258 multil:0.2735 encycl:0.1624 long:0.1890
+      agentique par segment : model_text:0.1103(6942) model_thinking:0.0939(1322) model_tool_call:0.0206(10566) user:0.8975(9493) tools_decl:1.2365(24725) tool_response:1.2356(80055) system:1.1159(769) special:0.7408(2830)
+      écrit par le modèle : 0.06219 (19391) ; lu : 1.20080 (117311) ; existing:1.0627 teacher_generated:1.0037
+[T0_diag_B_deltanet] P-Q-dev KL agentique=0.75839 [0.67438 ; 0.83859] | globale (moy. domaines)=0.15289 | par jeton=0.56138 | top1=82.90%
+      domaines : agenti:0.7584 reason:0.1963 code:0.0254 math:0.0280 conver:0.0790 multil:0.0531 encycl:0.0364 long:0.0466
+      agentique par segment : model_text:0.0391(6942) model_thinking:0.0346(1322) model_tool_call:0.0063(10566) user:0.5086(9493) tools_decl:0.8494(24725) tool_response:0.9529(80055) system:0.4351(769) special:0.2987(2830)
+      écrit par le modèle : 0.02166 (19391) ; lu : 0.88017 (117311) ; existing:0.7950 teacher_generated:0.7027
+[T0_diag_B_qsa] P-Q-dev KL agentique=0.67426 [0.59433 ; 0.75154] | globale (moy. domaines)=0.12830 | par jeton=0.49667 | top1=84.34%
+      domaines : agenti:0.6743 reason:0.1588 code:0.0130 math:0.0210 conver:0.0655 multil:0.0364 encycl:0.0262 long:0.0313
+      agentique par segment : model_text:0.0296(6942) model_thinking:0.0322(1322) model_tool_call:0.0061(10566) user:0.4313(9493) tools_decl:0.7112(24725) tool_response:0.8647(80055) system:0.3147(769) special:0.2514(2830)
+      écrit par le modèle : 0.01744 (19391) ; lu : 0.78283 (117311) ; existing:0.7136 teacher_generated:0.6144
+[T0_diag_B_partage] P-Q-dev KL agentique=0.62700 [0.55066 ; 0.70089] | globale (moy. domaines)=0.11712 | par jeton=0.46112 | top1=84.99%
+      domaines : agenti:0.6270 reason:0.1483 code:0.0114 math:0.0164 conver:0.0520 multil:0.0324 encycl:0.0221 long:0.0274
+      agentique par segment : model_text:0.0274(6942) model_thinking:0.0247(1322) model_tool_call:0.0035(10566) user:0.3915(9493) tools_decl:0.7144(24725) tool_response:0.7901(80055) system:0.3165(769) special:0.2044(2830)
+      écrit par le modèle : 0.01461 (19391) ; lu : 0.72822 (117311) ; existing:0.6651 teacher_generated:0.5690
+[T0_diag_B_tete] P-Q-dev KL agentique=0.00877 [0.00804 ; 0.00944] | globale (moy. domaines)=0.01208 | par jeton=0.01007 | top1=95.87%
+      domaines : agenti:0.0088 reason:0.0065 code:0.0056 math:0.0064 conver:0.0107 multil:0.0195 encycl:0.0170 long:0.0221
+      agentique par segment : model_text:0.0067(6942) model_thinking:0.0113(1322) model_tool_call:0.0006(10566) user:0.0085(9493) tools_decl:0.0143(24725) tool_response:0.0083(80055) system:0.0146(769) special:0.0081(2830)
+      écrit par le modèle : 0.00357 (19391) ; lu : 0.00963 (117311) ; existing:0.0085 teacher_generated:0.0092
+[T0_diag_B_embed] P-Q-dev KL agentique=0.65960 [0.58101 ; 0.73397] | globale (moy. domaines)=0.11970 | par jeton=0.48410 | top1=84.89%
+      domaines : agenti:0.6596 reason:0.1405 code:0.0090 math:0.0164 conver:0.0543 multil:0.0310 encycl:0.0211 long:0.0258
+      agentique par segment : model_text:0.0253(6942) model_thinking:0.0256(1322) model_tool_call:0.0029(10566) user:0.4193(9493) tools_decl:0.7409(24725) tool_response:0.8340(80055) system:0.3436(769) special:0.2115(2830)
+      écrit par le modèle : 0.01361 (19391) ; lu : 0.76637 (117311) ; existing:0.7034 teacher_generated:0.5930
+[T0_diag_B_ple_table] P-Q-dev KL agentique=0.62554 [0.54906 ; 0.70003] | globale (moy. domaines)=0.11606 | par jeton=0.45984 | top1=85.25%
+      domaines : agenti:0.6255 reason:0.1388 code:0.0149 math:0.0172 conver:0.0626 multil:0.0287 encycl:0.0184 long:0.0223
+      agentique par segment : model_text:0.0217(6942) model_thinking:0.0230(1322) model_tool_call:0.0029(10566) user:0.4078(9493) tools_decl:0.7163(24725) tool_response:0.7862(80055) system:0.3364(769) special:0.1852(2830)
+      écrit par le modèle : 0.01214 (19391) ; lu : 0.72693 (117311) ; existing:0.6661 teacher_generated:0.5639
+[T0_diag_B_experts_0-9] P-Q-dev KL agentique=0.80147 [0.71175 ; 0.88757] | globale (moy. domaines)=0.16475 | par jeton=0.59435 | top1=82.59%
+      domaines : agenti:0.8015 reason:0.2178 code:0.0179 math:0.0296 conver:0.0910 multil:0.0634 encycl:0.0389 long:0.0578
+      agentique par segment : model_text:0.0420(6942) model_thinking:0.0334(1322) model_tool_call:0.0070(10566) user:0.6080(9493) tools_decl:0.8581(24725) tool_response:1.0117(80055) system:0.4548(769) special:0.2907(2830)
+      écrit par le modèle : 0.02349 (19391) ; lu : 0.93007 (117311) ; existing:0.8401 teacher_generated:0.7427
+[T0_diag_B_experts_10-19] P-Q-dev KL agentique=0.71498 [0.64779 ; 0.77782] | globale (moy. domaines)=0.16170 | par jeton=0.53498 | top1=82.25%
+      domaines : agenti:0.7150 reason:0.2170 code:0.0246 math:0.0408 conver:0.1026 multil:0.0773 encycl:0.0534 long:0.0629
+      agentique par segment : model_text:0.0616(6942) model_thinking:0.0524(1322) model_tool_call:0.0091(10566) user:0.5622(9493) tools_decl:0.8674(24725) tool_response:0.8562(80055) system:0.6819(769) special:0.4584(2830)
+      écrit par le modèle : 0.03377 (19391) ; lu : 0.82758 (117311) ; existing:0.7424 teacher_generated:0.6733
+[T0_diag_B_experts_20-29] P-Q-dev KL agentique=0.35333 [0.31966 ; 0.38627] | globale (moy. domaines)=0.11146 | par jeton=0.27516 | top1=85.58%
+      domaines : agenti:0.3533 reason:0.1144 code:0.0659 math:0.0521 conver:0.0827 multil:0.0942 encycl:0.0642 long:0.0648
+      agentique par segment : model_text:0.0488(6942) model_thinking:0.0374(1322) model_tool_call:0.0084(10566) user:0.3404(9493) tools_decl:0.5144(24725) tool_response:0.3795(80055) system:0.5388(769) special:0.3827(2830)
+      écrit par le modèle : 0.02744 (19391) ; lu : 0.40720 (117311) ; existing:0.3589 teacher_generated:0.3449
+[T0_diag_B_experts_30-39] P-Q-dev KL agentique=0.14225 [0.12795 ; 0.15817] | globale (moy. domaines)=0.07113 | par jeton=0.12042 | top1=89.68%
+      domaines : agenti:0.1423 reason:0.0409 code:0.0590 math:0.0339 conver:0.0560 multil:0.1126 encycl:0.0596 long:0.0649
+      agentique par segment : model_text:0.0235(6942) model_thinking:0.0183(1322) model_tool_call:0.0042(10566) user:0.1446(9493) tools_decl:0.2381(24725) tool_response:0.1374(80055) system:0.2805(769) special:0.2601(2830)
+      écrit par le modèle : 0.01300 (19391) ; lu : 0.16362 (117311) ; existing:0.1413 teacher_generated:0.1437
+[T0_diag_C_indexeur_0.47] P-Q-dev KL agentique=0.50575 [0.42853 ; 0.57324] | globale (moy. domaines)=0.06571 | par jeton=0.36366 | top1=88.48%
+      domaines : agenti:0.5057 reason:0.0000 code:0.0000 math:0.0000 conver:0.0013 multil:0.0000 encycl:0.0000 long:0.0186
+      agentique par segment : model_text:0.0082(6942) model_thinking:0.0122(1322) model_tool_call:0.0019(10566) user:0.2945(9493) tools_decl:0.4845(24725) tool_response:0.6714(80055) system:0.2668(769) special:0.1094(2830)
+      écrit par le modèle : 0.00523 (19391) ; lu : 0.58848 (117311) ; existing:0.5466 teacher_generated:0.4436
+[T0_diag_C_indexeur_0.24] P-Q-dev KL agentique=0.50394 [0.42639 ; 0.57192] | globale (moy. domaines)=0.06548 | par jeton=0.36236 | top1=88.52%
+      domaines : agenti:0.5039 reason:0.0000 code:0.0000 math:0.0000 conver:0.0012 multil:0.0000 encycl:0.0000 long:0.0186
+      agentique par segment : model_text:0.0091(6942) model_thinking:0.0114(1322) model_tool_call:0.0016(10566) user:0.2950(9493) tools_decl:0.4802(24725) tool_response:0.6696(80055) system:0.2418(769) special:0.1167(2830)
+      écrit par le modèle : 0.00537 (19391) ; lu : 0.58635 (117311) ; existing:0.5407 teacher_generated:0.4481
+[T0_diag_C_hc_0.47] P-Q-dev KL agentique=0.98048 [0.88714 ; 1.06704] | globale (moy. domaines)=0.22925 | par jeton=0.73603 | top1=79.48%
+      domaines : agenti:0.9805 reason:0.2845 code:0.1024 math:0.0535 conver:0.1460 multil:0.1055 encycl:0.0750 long:0.0867
+      agentique par segment : model_text:0.0695(6942) model_thinking:0.0642(1322) model_tool_call:0.0101(10566) user:0.7213(9493) tools_decl:1.0972(24725) tool_response:1.2204(80055) system:0.6069(769) special:0.4301(2830)
+      écrit par le modèle : 0.03782 (19391) ; lu : 1.13630 (117311) ; existing:1.0026 teacher_generated:0.9468
+[T0_diag_C_hc_0.24] P-Q-dev KL agentique=0.81723 [0.72431 ; 0.90646] | globale (moy. domaines)=0.16781 | par jeton=0.60616 | top1=82.07%
+      domaines : agenti:0.8172 reason:0.1814 code:0.0662 math:0.0342 conver:0.0930 multil:0.0566 encycl:0.0382 long:0.0557
+      agentique par segment : model_text:0.0414(6942) model_thinking:0.0372(1322) model_tool_call:0.0059(10566) user:0.5361(9493) tools_decl:0.9673(24725) tool_response:1.0128(80055) system:0.4849(769) special:0.3047(2830)
+      écrit par le modèle : 0.02227 (19391) ; lu : 0.94863 (117311) ; existing:0.8444 teacher_generated:0.7759
+  (C) indexeur@0.47  au plus proche, seul : agentique 0.50575, écrit 0.00523, globale 0.06571, long 0.01862
+  (C) indexeur@0.24  au plus proche, seul : agentique 0.50394, écrit 0.00537, globale 0.06548, long 0.01865
+  (C) hc@0.47        au plus proche, seul : agentique 0.98048, écrit 0.03782, globale 0.22925, long 0.08671
+  (C) hc@0.24        au plus proche, seul : agentique 0.81723, écrit 0.02227, globale 0.16781, long 0.05572
+
+=== T0 : contribution par famille (KL agentique / globale) ===
+élève complet : agentique 1.13454, écrit 0.07443, lu 1.30977, globale 0.34833
+  (A) experts    remis au professeur : agentique 0.85373 (-24.8 %), écrit 0.03051 (-59.0 %), globale 0.19093 (-45.2 %), réponses d'outil 1.06468
+  (A) deltanet   remis au professeur : agentique 1.09610 (-3.4 %), écrit 0.06995 (-6.0 %), globale 0.33193 (-4.7 %), réponses d'outil 1.29975
+  (A) qsa        remis au professeur : agentique 1.11818 (-1.4 %), écrit 0.07180 (-3.5 %), globale 0.34105 (-2.1 %), réponses d'outil 1.31761
+  (A) partage    remis au professeur : agentique 1.12751 (-0.6 %), écrit 0.07461 (+0.2 %), globale 0.34430 (-1.2 %), réponses d'outil 1.33184
+  (A) tete       remis au professeur : agentique 1.12564 (-0.8 %), écrit 0.07082 (-4.9 %), globale 0.33595 (-3.6 %), réponses d'outil 1.33067
+  (A) ple_table  remis au professeur : agentique 1.13312 (-0.1 %), écrit 0.07465 (+0.3 %), globale 0.34772 (-0.2 %), réponses d'outil 1.34015
+  (B) experts        seul quantifié : agentique 1.03929, écrit 0.06219, globale 0.30676, réponses d'outil 1.23563, code 0.13179
+  (B) deltanet       seul quantifié : agentique 0.75839, écrit 0.02166, globale 0.15289, réponses d'outil 0.95286, code 0.02537
+  (B) qsa            seul quantifié : agentique 0.67426, écrit 0.01744, globale 0.12830, réponses d'outil 0.86475, code 0.01297
+  (B) partage        seul quantifié : agentique 0.62700, écrit 0.01461, globale 0.11712, réponses d'outil 0.79008, code 0.01140
+  (B) tete           seul quantifié : agentique 0.00877, écrit 0.00357, globale 0.01208, réponses d'outil 0.00827, code 0.00556
+  (B) embed          seul quantifié : agentique 0.65960, écrit 0.01361, globale 0.11970, réponses d'outil 0.83401, code 0.00900
+  (B) ple_table      seul quantifié : agentique 0.62554, écrit 0.01214, globale 0.11606, réponses d'outil 0.78618, code 0.01490
+  (B) experts_0-9    seul quantifié : agentique 0.80147, écrit 0.02349, globale 0.16475, réponses d'outil 1.01172, code 0.01789
+  (B) experts_10-19  seul quantifié : agentique 0.71498, écrit 0.03377, globale 0.16170, réponses d'outil 0.85619, code 0.02461
+  (B) experts_20-29  seul quantifié : agentique 0.35333, écrit 0.02744, globale 0.11146, réponses d'outil 0.37946, code 0.06587
+  (B) experts_30-39  seul quantifié : agentique 0.14225, écrit 0.01300, globale 0.07113, réponses d'outil 0.13745, code 0.05899
+somme des KL isolées (agentique) : 4.39284 contre élève 1.13454
+
+[job 008_diag OK in 1101.9s]

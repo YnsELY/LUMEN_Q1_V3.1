@@ -1,0 +1,11 @@
+[q4_model] restauré 971 tenseurs, 70.08 Go en 4.9s
+(a) bruit numérique (lot de 2)     agentique 0.55335 | écrit 0.01549 | lu 0.64611 | model_tex:0.0184 model_thi:0.0225 model_too:0.0081 user:0.2619 tools_dec:0.6877 tool_resp:0.6944 system:0.2825 special:0.2173 | code 0.0086 math 0.0169
+(d) entropie du professeur (nats) / proba max par segment : {'model_text': (0.445, 0.851), 'model_tool_call': (0.047, 0.983), 'user': (1.749, 0.702), 'tools_decl': (4.253, 0.479), 'tool_response': (2.256, 0.7), 'system': (5.833, 0.368), 'special': (0.904, 0.845), 'model_thinking': (0.582, 0.798)}
+(b) PLE global 6 bits              agentique 0.53723 | écrit 0.01509 | lu 0.62728 | model_tex:0.0196 model_thi:0.0186 model_too:0.0061 user:0.2482 tools_dec:0.6698 tool_resp:0.6747 system:0.2757 special:0.1974 | code 0.0075 math 0.0147
+(b) PLE global 8 bits              agentique 0.53154 | écrit 0.01586 | lu 0.62048 | model_tex:0.0201 model_thi:0.0144 model_too:0.0065 user:0.2460 tools_dec:0.6549 tool_resp:0.6698 system:0.2691 special:0.2064 | code 0.0076 math 0.0154
+(b) PLE × (1 + 0.001·bruit)        agentique 0.52402 | écrit 0.01228 | lu 0.61228 | model_tex:0.0162 model_thi:0.0148 model_too:0.0044 user:0.2315 tools_dec:0.6448 tool_resp:0.6641 system:0.2371 special:0.1789 | code 0.0072 math 0.0152
+(b) PLE × (1 + 0.0001·bruit)       agentique 0.00000 | écrit 0.00000 | lu 0.00000 | model_tex:0.0000 model_thi:0.0000 model_too:0.0000 user:0.0000 tools_dec:0.0000 tool_resp:0.0000 system:0.0000 special:0.0000 | code 0.0000 math 0.0000
+(c) embed seul, E8 au plus proche ~6 bits (err. rel. 2.8e-04) agentique 0.54556 | écrit 0.01495 | lu 0.63708 | model_tex:0.0192 model_thi:0.0183 model_too:0.0068 user:0.2606 tools_dec:0.6641 tool_resp:0.6914 system:0.2548 special:0.1786 | code 0.0069 math 0.0143
+(c) tete seul, E8 au plus proche ~6 bits (err. rel. 2.8e-04) agentique 0.00037 | écrit 0.00029 | lu 0.00039 | model_tex:0.0004 model_thi:0.0006 model_too:0.0001 user:0.0004 tools_dec:0.0005 tool_resp:0.0003 system:0.0006 special:0.0003 | code 0.0004 math 0.0004
+
+[job 007a_diag_sensibilite_lue OK in 223.7s]

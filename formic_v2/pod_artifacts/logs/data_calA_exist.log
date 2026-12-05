@@ -1,0 +1,4 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+20:50:54 dépôts de dev/conf exclus de la calibration : 107 ; 13-grammes d'échafaudage : 2707
+20:50:56 cal_A openhands {'docs': 0, 'sessions': 0, 'rejected_13gram': 0}
+20:50:59 cal_A swesmith {'docs': 3, 'sessions': 1, 'rejected_13gram': 28}

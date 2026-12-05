@@ -1,0 +1,12 @@
+21:42:23 empreintes dev/conf : 301139 13-grammes, 272 identifiants
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+21:42:31 cal web 64
+21:42:35 cal chat ('ultra', 112)
+21:42:35 cal chat ('toolace', 90)
+21:42:39 cal math 128
+21:42:48 cal chat ('glaive', 58)
+21:42:48 cal chat ('ot', 94)
+21:42:48 cal chat ('gr', 94)
+21:42:52 cal prose 192 multi 192
+21:43:04 cal code {'py': 64, 'rs': 64, 'c': 64, 'js': 64}
+21:43:04 CAL (1280, 2048) {'chat': 448, 'code': 256, 'prose': 192, 'multi': 192, 'math': 128, 'web': 64}

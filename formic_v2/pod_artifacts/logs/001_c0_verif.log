@@ -1,0 +1,55 @@
+matmul {'rel_err_bf16': 0.002873861270101141, 'rel_err_fp32': 1.550885324301129e-07, 'capability': (12, 0), 'arch_list': ['sm_75', 'sm_80', 'sm_86', 'sm_90', 'sm_100', 'sm_120']}
+experts       32212254720 poids   64.425 Go cuda:0
+ple_table     20480458752 poids   40.961 Go cpu
+deltanet       1010565120 poids    2.021 Go cuda:0
+embed           508559360 poids    1.017 Go cuda:0
+tete            508559360 poids    1.017 Go cuda:0
+vision          446571248 poids    0.893 Go cuda:0
+hc              339738624 poids    0.679 Go cuda:0
+qsa             272629760 poids    0.545 Go cuda:0
+partage         125829120 poids    0.252 Go cuda:0
+ple_proj         21028864 poids    0.042 Go cuda:0
+routeur          20971520 poids    0.042 Go cuda:0
+indexeur         13107200 poids    0.026 Go cuda:0
+petits            4363392 poids    0.009 Go cuda:0
+GPU alloué 70.98 Go
+=== pensee_high (154 jetons, 19.9 j/s)
+The trip from 9:40 to 13:05.
+
+From 9:40 to 13:40 would be 4 hours. 13:05 is 35 minutes before 13:40, so 4 hours - 35 min = 3 hours 25 minutes.
+
+Check: 9:40 + 3h = 12:40, + 25 min = 13:05. ✓</think>**3 hours 25 minutes**
+
+(9:40 → 12:40 is 3 hours; 12:40 → 13:05 is 25 minutes.)<|im_end|>
+--- analysé : {"reasoning_content": "The trip from 9:40 to 13:05.\n\nFrom 9:40 to 13:40 would be 4 hours. 13:05 is 35 minutes before 13:40, so 4 hours - 35 min = 3 hours 25 minutes.\n\nCheck: 9:40 + 3h = 12:40, + 25 min = 13:05. ✓", "content": "**3 hours 25 minutes**\n\n(9:40 → 12:40 is 3 hours; 12:40 → 13:05 is 25 minutes.)", "tool_calls": []}
+=== sans_pensee (89 jetons, 20.4 j/s)
+Une table de hachage est une structure de données qui associe des clés à des valeurs en utilisant une fonction de hachage pour convertir chaque clé en un index unique, permettant ainsi un accès très rapide aux données (généralement en temps constant O(1)). Elle fonctionne en répartissant les éléments dans un tableau via cette fonction, ce qui permet des opérations d'insertion, de recherche et de suppression extrêmement efficaces.<|im_end|>
+--- analysé : {"reasoning_content": "", "content": "Une table de hachage est une structure de données qui associe des clés à des valeurs en utilisant une fonction de hachage pour convertir chaque clé en un index unique, permettant ainsi un accès très rapide aux données (généralement en temps constant O(1)). Elle fonctionne en répartissant les éléments dans un tableau via cette fonction, ce qui permet des opérations d'insertion, de recherche et de suppression extrêmement efficaces.", "tool_calls": []}
+=== appel_outil (46 jetons, 19.6 j/s)
+Just call get_weather.</think><tool_call>
+<function=get_weather>
+<parameter=city>
+Lyon
+</parameter>
+<parameter=unit>
+celsius
+</parameter>
+</function>
+</tool_call><|im_end|>
+--- analysé : {"reasoning_content": "Just call get_weather.", "content": null, "tool_calls": [{"name": "get_weather", "arguments": {"city": "Lyon", "unit": "celsius"}}]}
+=== appel_outil_sans_pensee (40 jetons, 19.5 j/s)
+<tool_call>
+<function=get_weather>
+<parameter=city>
+Lyon
+</parameter>
+<parameter=unit>
+celsius
+</parameter>
+</function>
+</tool_call><|im_end|>
+--- analysé : {"reasoning_content": "", "content": null, "tool_calls": [{"name": "get_weather", "arguments": {"city": "Lyon", "unit": "celsius"}}]}
+forward bs=4 : 1.12s, 7298 jetons/s, pic 69.0 Gio
+forward bs=8 : 2.06s, 7953 jetons/s, pic 71.8 Gio
+
+[job 001_c0_verif OK in 23.1s]

@@ -1,0 +1,30 @@
+[q4_model] restauré 971 tenseurs, 70.08 Go en 5.4s
+T0 : multiplicateurs {'experts': 0.94363, 'partage': 0.471815, 'deltanet': 0.471815, 'qsa': 0.471815, 'embed': 0.471815, 'tete': 0.471815, 'hc': None, 'indexeur': None, 'ple_proj': None} ; PLE ('global', 0.0638427734375) ; calibration (640, 2048)
+[q4_model] restauré 971 tenseurs, 70.08 Go en 5.4s
+[T0] couches déchargées en 17s ; états de calibration (640, 2048, 8192) = 20.0 Gio sur le GPU
+[T0] couche 0 (linear) 12s {'ple': 0.0, 'hc_a+in': 1.1, 'bloc': 3.1, 'hc_m+gate_up': 5.1, 'down+sortie': 2.2} ; bpw idéal cumulé 2.5839 ; experts sous le seuil gate_up/down : 13/1 ; pic 75.5 Gio ; 30s
+[T0] couche 1 (linear) 16s {'ple': 4.2, 'hc_a+in': 1.0, 'bloc': 3.1, 'hc_m+gate_up': 5.0, 'down+sortie': 2.2} ; bpw idéal cumulé 2.4518 ; experts sous le seuil gate_up/down : 11/2 ; pic 75.5 Gio ; 47s
+[T0] couche 3 (indexe) 12s {'ple': 0.0, 'hc_a+in': 1.2, 'bloc': 3.2, 'hc_m+gate_up': 5.0, 'down+sortie': 2.1} ; bpw idéal cumulé 2.3578 ; experts sous le seuil gate_up/down : 12/0 ; pic 75.5 Gio ; 71s
+[T0] couche 7 (indexe) 13s {'ple': 0.0, 'hc_a+in': 1.2, 'bloc': 3.2, 'hc_m+gate_up': 5.2, 'down+sortie': 2.2} ; bpw idéal cumulé 2.3013 ; experts sous le seuil gate_up/down : 8/0 ; pic 75.5 Gio ; 120s
+[T0] couche 11 (indexe) 12s {'ple': 0.0, 'hc_a+in': 1.2, 'bloc': 3.2, 'hc_m+gate_up': 5.0, 'down+sortie': 2.1} ; bpw idéal cumulé 2.2805 ; experts sous le seuil gate_up/down : 16/7 ; pic 75.5 Gio ; 168s
+[T0] couche 15 (indexe) 12s {'ple': 0.0, 'hc_a+in': 1.2, 'bloc': 3.2, 'hc_m+gate_up': 5.0, 'down+sortie': 2.2} ; bpw idéal cumulé 2.2694 ; experts sous le seuil gate_up/down : 6/0 ; pic 75.5 Gio ; 217s
+[T0] couche 19 (indexe) 12s {'ple': 0.0, 'hc_a+in': 1.2, 'bloc': 3.2, 'hc_m+gate_up': 5.2, 'down+sortie': 2.1} ; bpw idéal cumulé 2.2626 ; experts sous le seuil gate_up/down : 13/0 ; pic 75.5 Gio ; 265s
+[T0] couche 23 (indexe) 12s {'ple': 0.0, 'hc_a+in': 1.2, 'bloc': 3.2, 'hc_m+gate_up': 5.0, 'down+sortie': 2.1} ; bpw idéal cumulé 2.2580 ; experts sous le seuil gate_up/down : 9/1 ; pic 75.5 Gio ; 314s
+[T0] couche 27 (indexe) 12s {'ple': 0.0, 'hc_a+in': 1.2, 'bloc': 3.2, 'hc_m+gate_up': 5.0, 'down+sortie': 2.1} ; bpw idéal cumulé 2.2546 ; experts sous le seuil gate_up/down : 13/0 ; pic 75.5 Gio ; 363s
+[T0] couche 31 (indexe) 13s {'ple': 0.0, 'hc_a+in': 1.2, 'bloc': 3.2, 'hc_m+gate_up': 5.3, 'down+sortie': 2.2} ; bpw idéal cumulé 2.2519 ; experts sous le seuil gate_up/down : 19/4 ; pic 75.5 Gio ; 411s
+[T0] couche 35 (indexe) 12s {'ple': 0.0, 'hc_a+in': 1.2, 'bloc': 3.2, 'hc_m+gate_up': 4.9, 'down+sortie': 2.1} ; bpw idéal cumulé 2.2497 ; experts sous le seuil gate_up/down : 29/6 ; pic 75.5 Gio ; 459s
+[T0] couche 39 (indexe) 12s {'ple': 0.0, 'hc_a+in': 1.3, 'bloc': 3.2, 'hc_m+gate_up': 5.0, 'down+sortie': 2.2} ; bpw idéal cumulé 2.2477 ; experts sous le seuil gate_up/down : 25/0 ; pic 75.5 Gio ; 507s
+[T0] passe terminée en 515s (retour des couches sur le GPU 5s) ; bpw idéal E8 2.2610 ; octets réels du texte 10589227806 (E8 9782924663, bruts 806303143) ; pic 75.5 Gio
+[T0] cœur réel 11018563229 octets (11.0186 Go), écart au budget +0.169 %
+[T0] P-Q-dev KL agentique=1.08073 [1.00477 ; 1.15062] | globale (moy. domaines)=0.34333 | par jeton=0.79037 | top1=76.59%
+      domaines : agenti:1.0807 reason:0.3765 code:0.1721 math:0.1212 conver:0.2452 multil:0.3121 encycl:0.2013 long:0.2375
+      agentique par segment : model_text:0.0918(22108) model_thinking:0.1358(2963) model_tool_call:0.0255(18295) user:0.9545(19515) tools_decl:1.3741(50875) tool_response:1.2954(152085) system:1.2198(1502) special:0.8400(5577)
+      écrit par le modèle : 0.07178 (44483) ; lu : 1.27720 (228437) ; existing:1.0801 teacher_generated:1.0815
+[T0] confirmation évaluée et scellée (154 fenêtres), non affichée
+[relecture T0] 20732 matrices E8 décodées, 0 différentes des poids évalués ; 639 petits tenseurs, 0 différents ; 72s
+[T0] appels d'outil : {'n': 246, 'parse': 0.8537, 'outil': 0.7561, 'valide': 0.565, 'comme_bf16': 0.6098}
+[T0] élève copié en RAM en 17s
+[T0] variante terminée en 1190s
+rapports LDLQ / au plus proche par famille : {'embed': 0.99989, 'deltanet': 0.99996, 'experts': 1.00224, 'partage': 1.0008, 'qsa': 0.99976, 'tete': 0.99999}
+
+[job 007b_T0 OK in 1195.1s]

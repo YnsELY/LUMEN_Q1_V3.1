@@ -1,0 +1,151 @@
+[q4_model] restauré 971 tenseurs, 70.08 Go en 7.0s
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  32%|###2      | 10/31 [00:00<00:00, 36.73it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 108.56it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 101.70it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 272.68it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 101.05it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 270.86it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 98.08it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 262.46it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 102.32it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 273.95it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 100.52it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 268.89it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 98.16it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 262.95it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 102.02it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 272.95it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 97.56it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 262.38it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 100.02it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 268.79it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 103.66it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 278.22it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 101.71it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 272.35it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 99.46it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 267.91it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 101.78it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 272.39it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 99.92it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 267.04it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 98.25it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 265.12it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 102.69it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 274.09it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 101.51it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 272.81it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 97.94it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 262.93it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 102.23it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 272.22it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 100.64it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 271.01it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 101.42it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 272.36it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 103.51it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 277.08it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 96.92it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 260.16it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 99.43it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 266.92it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 97.26it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 261.11it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 100.58it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 268.15it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 98.68it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 264.62it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 99.37it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 266.38it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 99.96it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 268.02it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 100.65it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 269.74it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 100.11it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 269.17it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 100.38it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 268.12it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 99.69it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 267.92it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 100.62it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 269.38it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 99.50it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 265.93it/s]
+  MTP BF16 : 3127 jetons en 1671 passes -> 1.871 jetons par passe, acceptation 87.1 % ; {'appel_outil': 95.5, 'conversation': 76.7, 'raisonnement': 85.5} ; 133s
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 96.82it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 259.60it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 100.27it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 268.68it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 100.19it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 268.46it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 99.67it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 267.04it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  32%|###2      | 10/31 [00:00<00:00, 90.34it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 267.50it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 100.77it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 270.34it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 98.86it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 265.34it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 101.00it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 270.67it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 100.02it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 267.66it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 101.05it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 270.26it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 102.40it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 275.00it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 101.43it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 270.60it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 102.15it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 273.77it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 102.11it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 273.07it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 100.51it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 269.97it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 100.54it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 269.35it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 103.26it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 276.88it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 102.43it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 273.52it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 102.98it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 276.01it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 102.64it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 274.78it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 101.25it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 271.99it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 101.62it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 272.46it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 99.93it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 267.73it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 101.96it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 273.39it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 102.74it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 273.97it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 100.53it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 268.45it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 102.96it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 275.99it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 101.04it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 271.01it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 102.05it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 272.63it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 101.33it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 271.92it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 100.66it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 270.75it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 102.95it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 275.12it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 101.18it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 271.24it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 100.38it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 269.29it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 101.10it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 270.69it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 100.04it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 267.91it/s]
+  MTP quantifié 4.00 bpw : 3138 jetons en 1679 passes -> 1.869 jetons par passe, acceptation 86.9 % ; {'appel_outil': 95.0, 'conversation': 75.0, 'raisonnement': 86.4} ; 137s
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 99.87it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 268.58it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 99.93it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 267.39it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 103.23it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 276.37it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 96.97it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 260.45it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 102.31it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 274.20it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 101.95it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 272.33it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 103.10it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 276.30it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 103.14it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 276.18it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 99.02it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 265.57it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 101.31it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 271.96it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 100.51it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 269.94it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 99.01it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 265.25it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 101.39it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 271.86it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 98.47it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 264.86it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 101.57it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 272.16it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 100.07it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 267.99it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 100.77it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 270.82it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 101.09it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 270.43it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 100.87it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 270.93it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 102.25it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 273.70it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 101.10it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 271.39it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 102.78it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 275.77it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 103.00it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 275.45it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 100.98it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 270.07it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 102.20it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 274.36it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 102.69it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 275.02it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 102.72it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 274.95it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 102.93it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 274.92it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 102.37it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 274.10it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 102.71it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 274.47it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 101.41it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 272.15it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 100.86it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 271.19it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 102.17it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 273.69it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 102.38it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 274.36it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 101.23it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 270.84it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 103.17it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 276.58it/s]
+  MTP quantifié 3.01 bpw : 3138 jetons en 1708 passes -> 1.837 jetons par passe, acceptation 83.7 % ; {'appel_outil': 93.8, 'conversation': 73.7, 'raisonnement': 80.0} ; 139s
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 100.79it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 269.30it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 99.44it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 266.09it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 102.14it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 273.03it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 101.73it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 272.18it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 101.70it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 272.69it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 100.80it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 270.78it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 101.43it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 271.57it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 102.20it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 272.87it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 102.26it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 274.32it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 102.15it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 272.88it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 103.92it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 277.90it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 102.44it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 273.73it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 100.44it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 269.03it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 101.83it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 272.59it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 101.47it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 272.30it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 103.18it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 275.83it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 102.41it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 274.01it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 101.90it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 273.30it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 102.55it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 274.05it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 102.68it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 274.30it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 103.31it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 276.02it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 101.65it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 272.81it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 101.64it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 272.49it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 101.85it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 273.30it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 102.82it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 275.74it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 99.61it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 267.19it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 101.64it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 272.04it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 97.65it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 262.31it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 97.68it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 262.36it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 100.75it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 270.67it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 100.44it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 268.97it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 101.69it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 272.34it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 72.54it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 196.51it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 101.32it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 272.13it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 99.68it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 268.05it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 100.80it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 270.21it/s]
+  MTP quantifié 2.52 bpw : 3128 jetons en 1698 passes -> 1.842 jetons par passe, acceptation 84.2 % ; {'appel_outil': 94.5, 'conversation': 71.1, 'raisonnement': 82.6} ; 139s
+
+[job 023_mtp_professeur OK in 554.2s]

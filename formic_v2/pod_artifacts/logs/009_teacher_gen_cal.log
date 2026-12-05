@@ -1,0 +1,46 @@
+[q4_model] restauré 971 tenseurs, 70.08 Go en 4.9s
+sessions de calibration à générer : 66
+    lot de 4 (T=5246) : 361 pas en 21s
+    lot de 5 (T=4768) : 240 pas en 15s
+    lot de 7 (T=4002) : 512 pas en 30s
+    lot de 20 (T=662) : 512 pas en 46s
+    lot de 24 (T=718) : 275 pas en 30s
+    lot de 6 (T=345) : 86 pas en 5s
+  tour 1 : 66 sessions actives, 147s
+    lot de 4 (T=5420) : 366 pas en 21s
+    lot de 4 (T=4928) : 119 pas en 9s
+    lot de 7 (T=4093) : 388 pas en 23s
+    lot de 18 (T=800) : 512 pas en 43s
+    lot de 1 (T=20950) : 191 pas en 13s
+    lot de 1 (T=19493) : 59 pas en 7s
+    lot de 1 (T=18186) : 113 pas en 9s
+    lot de 1 (T=9848) : 74 pas en 5s
+    lot de 2 (T=6626) : 69 pas en 6s
+    lot de 8 (T=3820) : 156 pas en 12s
+    lot de 16 (T=1470) : 229 pas en 20s
+  tour 2 : 63 sessions actives, 168s
+    lot de 3 (T=5642) : 267 pas en 16s
+    lot de 14 (T=1061) : 274 pas en 21s
+    lot de 1 (T=13390) : 38 pas en 4s
+    lot de 1 (T=8417) : 45 pas en 4s
+    lot de 2 (T=7057) : 640 pas en 35s
+    lot de 5 (T=4811) : 640 pas en 36s
+    lot de 10 (T=3453) : 640 pas en 42s
+    lot de 8 (T=1925) : 522 pas en 28s
+  tour 3 : 44 sessions actives, 186s
+    lot de 9 (T=1228) : 512 pas en 28s
+    lot de 1 (T=19597) : 640 pas en 35s
+    lot de 1 (T=11745) : 41 pas en 4s
+    lot de 3 (T=6056) : 640 pas en 34s
+    lot de 6 (T=4394) : 640 pas en 36s
+    lot de 5 (T=2020) : 640 pas en 33s
+  tour 4 : 25 sessions actives, 170s
+    lot de 2 (T=6822) : 309 pas en 18s
+    lot de 8 (T=3744) : 640 pas en 39s
+  tour 5 : 10 sessions actives, 57s
+    lot de 1 (T=8154) : 132 pas en 8s
+    lot de 4 (T=3041) : 59 pas en 5s
+  tour 6 : 5 sessions actives, 12s
+génération terminée en 741s ; 294102 jetons au total
+
+[job 009_teacher_gen_cal OK in 745.9s]

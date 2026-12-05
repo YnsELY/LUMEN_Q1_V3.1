@@ -1,0 +1,197 @@
+{
+ "agentic": {
+  "what": "agentic",
+  "gain": 0.01341626362227899,
+  "ci95": [
+   0.005610750977870671,
+   0.021568695963749995
+  ],
+  "n_windows": 66,
+  "windows_won": 20
+ },
+ "macro": {
+  "what": "macro",
+  "gain": 0.07586264247771712,
+  "ci95": [
+   0.06330299536050288,
+   0.08842181677930139
+  ],
+  "n_windows": 150,
+  "windows_won": 32
+ },
+ "token": {
+  "what": "token",
+  "gain": 0.02478579650490964,
+  "ci95": [
+   0.01715679044963414,
+   0.032990952913695804
+  ],
+  "n_windows": 150,
+  "windows_won": 32
+ },
+ "agentic_written": {
+  "what": "agentic_written",
+  "gain": 0.0917031137281068,
+  "ci95": [
+   0.035305316701859546,
+   0.14651944523007
+  ],
+  "n_windows": 66,
+  "windows_won": 20
+ },
+ "seg:tool_response": {
+  "what": "seg:tool_response",
+  "gain": 0.009261192986533162,
+  "ci95": [
+   -0.00045076735451621275,
+   0.019575422710018886
+  ],
+  "n_windows": 66,
+  "windows_won": 20
+ },
+ "seg:tools_decl": {
+  "what": "seg:tools_decl",
+  "gain": 0.01904642676779722,
+  "ci95": [
+   0.002183418710490548,
+   0.038503766541376994
+  ],
+  "n_windows": 66,
+  "windows_won": 20
+ },
+ "seg:system": {
+  "what": "seg:system",
+  "gain": -0.022691902337669156,
+  "ci95": [
+   -0.07598346276003654,
+   0.04053942340575167
+  ],
+  "n_windows": 66,
+  "windows_won": 20
+ },
+ "seg:special": {
+  "what": "seg:special",
+  "gain": 0.009246126026332346,
+  "ci95": [
+   -0.03676275524637218,
+   0.06230114293688027
+  ],
+  "n_windows": 66,
+  "windows_won": 20
+ },
+ "seg:user": {
+  "what": "seg:user",
+  "gain": 0.028178559628154964,
+  "ci95": [
+   -0.02325407593620421,
+   0.0709033805245658
+  ],
+  "n_windows": 66,
+  "windows_won": 20
+ },
+ "seg:model_text": {
+  "what": "seg:model_text",
+  "gain": 0.1009615258263925,
+  "ci95": [
+   0.03186659401247094,
+   0.16990671675585345
+  ],
+  "n_windows": 66,
+  "windows_won": 20
+ },
+ "seg:model_thinking": {
+  "what": "seg:model_thinking",
+  "gain": 0.05351702663903524,
+  "ci95": [
+   -0.05864827079153656,
+   0.15538375966549522
+  ],
+  "n_windows": 66,
+  "windows_won": 20
+ },
+ "seg:model_tool_call": {
+  "what": "seg:model_tool_call",
+  "gain": 0.10326654933050405,
+  "ci95": [
+   -0.04587169703446203,
+   0.2531588312908539
+  ],
+  "n_windows": 66,
+  "windows_won": 20
+ },
+ "reasoning": {
+  "what": "reasoning",
+  "gain": 0.042552035198432314,
+  "ci95": [
+   -0.0008879492605829986,
+   0.09789817615072782
+  ],
+  "n_windows": 12,
+  "windows_won": 4
+ },
+ "code": {
+  "what": "code",
+  "gain": 0.19419940465148877,
+  "ci95": [
+   0.1369075897552403,
+   0.24822977538626234
+  ],
+  "n_windows": 12,
+  "windows_won": 2
+ },
+ "math": {
+  "what": "math",
+  "gain": 0.15972304127703096,
+  "ci95": [
+   0.1016527571386654,
+   0.21673081749272627
+  ],
+  "n_windows": 10,
+  "windows_won": 0
+ },
+ "conversation": {
+  "what": "conversation",
+  "gain": 0.09466367981106227,
+  "ci95": [
+   0.056580791752664394,
+   0.1325099254770301
+  ],
+  "n_windows": 20,
+  "windows_won": 5
+ },
+ "multilingual": {
+  "what": "multilingual",
+  "gain": 0.1550646086762657,
+  "ci95": [
+   0.11615709286069498,
+   0.19342907472404058
+  ],
+  "n_windows": 16,
+  "windows_won": 1
+ },
+ "encyclopedic": {
+  "what": "encyclopedic",
+  "gain": 0.11955845620745742,
+  "ci95": [
+   0.09240892590160099,
+   0.15175429403425977
+  ],
+  "n_windows": 10,
+  "windows_won": 0
+ },
+ "long": {
+  "what": "long",
+  "gain": 0.12372119342374566,
+  "ci95": [
+   0.07489000303063365,
+   0.1823141824124601
+  ],
+  "n_windows": 4,
+  "windows_won": 0
+ },
+ "rule": {
+  "agentic_improves": false,
+  "global_not_degraded": false,
+  "retained": false
+ }
+}

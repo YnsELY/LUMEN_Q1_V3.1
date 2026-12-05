@@ -1,0 +1,7 @@
+{
+ "ple": ["global", 0.0638427734375],
+ "debit_vise_bpw": 4.0,
+ "decide_utc": "2026-12-04T21:27:00Z",
+ "raison": "criblage results/ple_regle_criblage.json (un tiers de la sélection, cœur du professeur) : à 4 bits, règle « global » (un pas pour toute la table) erreur relative 0,00481 contre 0,00572 pour la règle « ligne » (0,125 bpw de pas par ligne de 128 poids) ; KL agentique 0,5774 contre 0,5787 et globale 0,1100 contre 0,1085 (non distinguables). Les lignes de la table ont toutes une RMS proche de 0,246 (hors 498 lignes de remplissage) : un pas par ligne n'apporte rien. Débit fixe annoncé pour toute la phase C : 4 bits (≈ 10,24 Go en RAM ou sur SSD).",
+ "note": "le témoin et toutes les variantes de la phase C lisent la table PLE quantifiée à la volée (lab/q4_ple.py), identique à une table entièrement quantifiée"
+}

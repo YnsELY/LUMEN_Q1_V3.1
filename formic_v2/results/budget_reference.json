@@ -1,0 +1,13 @@
+{
+ "ratios": {
+  "embed": 0.9998863202453974,
+  "deltanet": 0.9999637339172265,
+  "experts": 1.0022438566577039,
+  "partage": 1.0008015658292662,
+  "qsa": 0.9997578109891077,
+  "tete": 0.9999931875075989
+ },
+ "core_bytes_real": 11026350000,
+ "core_bytes_T0": 11018563229,
+ "note": "Correctif du 04/12 23:50 UTC : la réserve des petits tenseurs oubliait in_proj_a / in_proj_b (3,93 M poids, 7,86 Mo). Les variantes mesurées avant le correctif (V1_hc, V1b_hc6, V2_cal, V3a_fam, V3b_tot, V3c_tard, V4_spec) visaient le cœur de T0 (11 018 563 229) et ont fini à 11 026 34x xxx octets (+0,071 %), leur tête absorbant 7,86 Mo de trop (+0,13 bit environ). Pour que toutes les variantes et la recette R restent à octets égaux entre elles, le budget commun est fixé à 11 026 350 000 octets, avec la réserve corrigée. T0 est donc 0,071 % plus petit que les variantes."
+}

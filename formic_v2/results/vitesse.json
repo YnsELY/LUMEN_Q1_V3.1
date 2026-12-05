@@ -1,0 +1,253 @@
+{
+ "calibration": {
+  "assumptions": {
+   "v1": {
+    "bytes": 8990000000.0,
+    "launches": 500
+   },
+   "v15": {
+    "bytes": 1570000000.0,
+    "launches": 1100
+   }
+  },
+  "measured": {
+   "RTX 3090": {
+    "bw": 936000000000.0,
+    "v1": 64.0,
+    "v15": 68.0
+   },
+   "MacBook Air M3 24 Go": {
+    "bw": 100000000000.0,
+    "v1": 9.6,
+    "v15": 17.0
+   }
+  },
+  "fit": {
+   "RTX 3090": {
+    "eta": 0.9890119019090982,
+    "t_launch_us": 11.827178421896003
+   },
+   "MacBook Air M3 24 Go": {
+    "eta": 1.0689012949640286,
+    "t_launch_us": 40.1232274544264
+   }
+  }
+ },
+ "overhead": {
+  "runtime": 800000000.0,
+  "display": 500000000.0,
+  "deltanet_state": 62914560,
+  "kv_per_token": 20480,
+  "index_per_token": 640.0,
+  "ctx_4k": 949422080.0,
+  "ctx_32k": 1554974720.0
+ },
+ "launches": {
+  "base": 1276,
+  "experts_batched": 716
+ },
+ "points": {
+  "T0": {
+   "core_bytes": 11018563229,
+   "bpw": {
+    "experts": 2.195939871653992,
+    "partage": 3.1252172769449738,
+    "deltanet": 3.107886940448597,
+    "qsa": 3.10557975137745,
+    "tete": 3.1495298325744527,
+    "embed": 3.14955598998383,
+    "hc": 16.0,
+    "indexeur": 16.0,
+    "ple_proj": 16.0,
+    "routeur": 16.0,
+    "petits": 16.0
+   },
+   "bytes_per_token": 1828866240.4356885,
+   "acceptance_used": null,
+   "machines": {
+    "RTX 3060 Ti 8 Go": {
+     "fits_4k": false,
+     "fits_32k": false,
+     "headroom_4k_gb": -4.467985309,
+     "pess": 42.11134623984737,
+     "central": 52.031504108919584,
+     "central_mtp": 52.031504108919584,
+     "opt": 79.39087862149117
+    },
+    "RTX 3060 12 Go": {
+     "fits_4k": false,
+     "fits_32k": false,
+     "headroom_4k_gb": -0.467985309,
+     "pess": 40.39498325301341,
+     "central": 49.43616712872454,
+     "central_mtp": 49.43616712872454,
+     "opt": 73.50300743677167
+    },
+    "RTX 4070 12 Go": {
+     "fits_4k": false,
+     "fits_32k": false,
+     "headroom_4k_gb": -0.467985309,
+     "pess": 42.940677273815446,
+     "central": 53.303488899416784,
+     "central_mtp": 53.303488899416784,
+     "opt": 82.39079539040443
+    },
+    "RTX 5070 12 Go": {
+     "fits_4k": false,
+     "fits_32k": false,
+     "headroom_4k_gb": -0.467985309,
+     "pess": 44.701353333354206,
+     "central": 56.04362246263702,
+     "central_mtp": 56.04362246263702,
+     "opt": 89.12637269180439
+    },
+    "RTX 4060 Ti 16 Go": {
+     "fits_4k": true,
+     "fits_32k": true,
+     "headroom_4k_gb": 3.532014691,
+     "pess": 38.40289170372871,
+     "central": 46.48511657511232,
+     "central_mtp": 46.48511657511232,
+     "opt": 67.16348871161344
+    },
+    "RTX 5060 Ti 16 Go": {
+     "fits_4k": true,
+     "fits_32k": true,
+     "headroom_4k_gb": 3.532014691,
+     "pess": 42.11134623984737,
+     "central": 52.031504108919584,
+     "central_mtp": 52.031504108919584,
+     "opt": 79.39087862149117
+    },
+    "RTX 3090 24 Go": {
+     "fits_4k": true,
+     "fits_32k": true,
+     "headroom_4k_gb": 11.532014691,
+     "pess": 46.3079829428206,
+     "central": 58.592245297342025,
+     "central_mtp": 58.592245297342025,
+     "opt": 95.74980922849065
+    },
+    "MacBook Air M3 24 Go": {
+     "fits_4k": true,
+     "fits_32k": true,
+     "headroom_4k_gb": 4.032014691,
+     "pess": 11.952259852618177,
+     "central": 14.639784829023526,
+     "central_mtp": 14.639784829023526,
+     "opt": 21.81595698967018
+    },
+    "MacBook M4 16 Go": {
+     "fits_4k": false,
+     "fits_32k": false,
+     "headroom_4k_gb": -1.467985309,
+     "pess": 12.374008326815956,
+     "central": 15.277581721265234,
+     "central_mtp": 15.277581721265234,
+     "opt": 23.263183483709483
+    }
+   }
+  },
+  "V1_hc": {
+   "core_bytes": 11026361408,
+   "bpw": {
+    "experts": 2.3182860967033294,
+    "partage": 3.2539459971982203,
+    "deltanet": 3.23639011779948,
+    "qsa": 3.2340014574145415,
+    "tete": 3.577053790536479,
+    "embed": 3.278407673073836,
+    "hc": 3.2432276069853883,
+    "indexeur": 16.0,
+    "ple_proj": 16.0,
+    "routeur": 16.0,
+    "petits": 16.0
+   },
+   "bytes_per_token": 1352263234.4089823,
+   "acceptance_used": null,
+   "machines": {
+    "RTX 3060 Ti 8 Go": {
+     "fits_4k": false,
+     "fits_32k": false,
+     "headroom_4k_gb": -4.475783488,
+     "pess": 44.109401694599505,
+     "central": 55.11627928864369,
+     "central_mtp": 55.11627928864369,
+     "opt": 86.80374769194896
+    },
+    "RTX 3060 12 Go": {
+     "fits_4k": false,
+     "fits_32k": false,
+     "headroom_4k_gb": -0.475783488,
+     "pess": 42.70412177117674,
+     "central": 52.939465285850055,
+     "central_mtp": 52.939465285850055,
+     "opt": 81.52431206757088
+    },
+    "RTX 4070 12 Go": {
+     "fits_4k": false,
+     "fits_32k": false,
+     "headroom_4k_gb": -0.475783488,
+     "pess": 44.779204152367754,
+     "central": 56.16604635866089,
+     "central_mtp": 56.16604635866089,
+     "opt": 89.43639049804848
+    },
+    "RTX 5070 12 Go": {
+     "fits_4k": false,
+     "fits_32k": false,
+     "headroom_4k_gb": -0.475783488,
+     "pess": 46.18174628522376,
+     "central": 58.39029704606578,
+     "central_mtp": 58.39029704606578,
+     "opt": 95.21167897032568
+    },
+    "RTX 4060 Ti 16 Go": {
+     "fits_4k": true,
+     "fits_32k": true,
+     "headroom_4k_gb": 3.524216512,
+     "pess": 41.040039493964024,
+     "central": 50.40575527481588,
+     "central_mtp": 50.40575527481588,
+     "opt": 75.66709356185892
+    },
+    "RTX 5060 Ti 16 Go": {
+     "fits_4k": true,
+     "fits_32k": true,
+     "headroom_4k_gb": 3.524216512,
+     "pess": 44.109401694599505,
+     "central": 55.11627928864369,
+     "central_mtp": 55.11627928864369,
+     "opt": 86.80374769194896
+    },
+    "RTX 3090 24 Go": {
+     "fits_4k": true,
+     "fits_32k": true,
+     "headroom_4k_gb": 11.524216512,
+     "pess": 47.43900439154746,
+     "central": 60.41472350314438,
+     "central_mtp": 60.41472350314438,
+     "opt": 100.71470592679943
+    },
+    "MacBook Air M3 24 Go": {
+     "fits_4k": true,
+     "fits_32k": true,
+     "headroom_4k_gb": 4.024216512,
+     "pess": 12.625087120913012,
+     "central": 15.662147986999747,
+     "central_mtp": 15.662147986999747,
+     "opt": 24.166733818627396
+    },
+    "MacBook M4 16 Go": {
+     "fits_4k": false,
+     "fits_32k": false,
+     "headroom_4k_gb": -1.475783488,
+     "pess": 12.97035700638976,
+     "central": 16.19703140483483,
+     "central_mtp": 16.19703140483483,
+     "opt": 25.464276608483804
+    }
+   }
+  }
+ }
+}

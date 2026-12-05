@@ -1,0 +1,177 @@
+contrôle lot/seul : identiques = [False, False, True] ['Here are three prime numbers greater than 50:\n\n1. **53**\n2. **59**\n3. **61**\n\nA ', "**Haïku**\n\nFeuilles d'or dansent —\nle vent les porte comme un bateau\nsur une riv", 'Canberra<|im_end|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftex']
+sessions à générer : 104
+    lot de 24 (T=638) : 1536 pas en 164s
+    lot de 16 (T=552) : 768 pas en 63s
+    lot de 4 (T=5281) : 351 pas en 21s
+    lot de 6 (T=4208) : 472 pas en 28s
+    lot de 22 (T=812) : 512 pas en 51s
+    lot de 24 (T=724) : 201 pas en 23s
+    lot de 8 (T=349) : 116 pas en 6s
+  tour 1 : 104 sessions actives, 357s
+    lot de 4 (T=5199) : 216 pas en 14s
+    lot de 6 (T=4369) : 440 pas en 25s
+    lot de 18 (T=1033) : 328 pas en 29s
+    lot de 1 (T=16848) : 68 pas en 6s
+    lot de 1 (T=15221) : 640 pas en 34s
+    lot de 1 (T=10878) : 86 pas en 6s
+    lot de 2 (T=7016) : 96 pas en 7s
+    lot de 10 (T=3450) : 640 pas en 40s
+    lot de 17 (T=1428) : 284 pas en 25s
+  tour 2 : 60 sessions actives, 189s
+    lot de 4 (T=5279) : 353 pas en 21s
+    lot de 7 (T=4089) : 496 pas en 29s
+    lot de 5 (T=487) : 160 pas en 8s
+    lot de 1 (T=8923) : 41 pas en 3s
+    lot de 3 (T=6095) : 640 pas en 35s
+    lot de 4 (T=5010) : 640 pas en 36s
+    lot de 7 (T=3920) : 640 pas en 36s
+    lot de 13 (T=2148) : 354 pas en 27s
+  tour 3 : 44 sessions actives, 195s
+    lot de 4 (T=4961) : 210 pas en 13s
+    lot de 3 (T=709) : 170 pas en 9s
+    lot de 1 (T=13347) : 37 pas en 4s
+    lot de 1 (T=7934) : 45 pas en 3s
+    lot de 3 (T=5604) : 640 pas en 35s
+    lot de 9 (T=3508) : 137 pas en 11s
+    lot de 6 (T=1737) : 414 pas en 22s
+  tour 4 : 27 sessions actives, 99s
+    lot de 1 (T=11520) : 128 pas en 8s
+    lot de 1 (T=9963) : 36 pas en 3s
+    lot de 2 (T=7156) : 150 pas en 10s
+    lot de 7 (T=4045) : 136 pas en 11s
+    lot de 5 (T=2122) : 128 pas en 8s
+  tour 5 : 16 sessions actives, 40s
+    lot de 1 (T=11109) : 640 pas en 33s
+    lot de 2 (T=7450) : 175 pas en 11s
+    lot de 4 (T=4939) : 640 pas en 34s
+    lot de 5 (T=2490) : 149 pas en 9s
+  tour 6 : 12 sessions actives, 88s
+génération terminée en 967s
+('conf', 'glaive_gen') sessions 4, tours 12, jetons générés 4682, réponses d'outil 5, tronquées 0
+('conf', 'many_tools') sessions 4, tours 12, jetons générés 4370, réponses d'outil 18, tronquées 0
+('conf', 'openthoughts') sessions 12, tours 12, jetons générés 18432, réponses d'outil 0, tronquées 2
+('conf', 'sim_code') sessions 7, tours 39, jetons générés 11604, réponses d'outil 61, tronquées 0
+('conf', 'sim_code_long') sessions 3, tours 8, jetons générés 931, réponses d'outil 14, tronquées 0
+('conf', 'sim_search') sessions 6, tours 21, jetons générés 7749, réponses d'outil 29, tronquées 2
+('conf', 'toolace_gen') sessions 8, tours 18, jetons générés 7946, réponses d'outil 21, tronquées 2
+('conf', 'ultrachat_gen') sessions 8, tours 8, jetons générés 6144, réponses d'outil 0, tronquées 4
+('dev', 'glaive_gen') sessions 4, tours 14, jetons générés 4340, réponses d'outil 6, tronquées 0
+('dev', 'many_tools') sessions 4, tours 11, jetons générés 3644, réponses d'outil 13, tronquées 0
+('dev', 'openthoughts') sessions 12, tours 12, jetons générés 18432, réponses d'outil 0, tronquées 3
+('dev', 'sim_code') sessions 7, tours 36, jetons générés 10640, réponses d'outil 63, tronquées 2
+('dev', 'sim_code_long') sessions 3, tours 13, jetons générés 4424, réponses d'outil 19, tronquées 2
+('dev', 'sim_search') sessions 6, tours 23, jetons générés 8291, réponses d'outil 31, tronquées 2
+('dev', 'toolace_gen') sessions 8, tours 16, jetons générés 6960, réponses d'outil 17, tronquées 1
+('dev', 'ultrachat_gen') sessions 8, tours 8, jetons générés 6144, réponses d'outil 0, tronquées 4
+init__(self, hass, data, location, device, timeout, ffmpeg_args):
+    52	        """Initialize a Canary security camera."""
+    53	        super().__init__()
+    54	
+    55	        self._ffmpeg = hass.data[DATA_FFMPEG]
+    56	        self._ffmpeg_arguments = ffmpeg_args
+    57	        self._data = data
+    58	        self._location = location
+    59	        self._device = device
+    60	        self._timeout = timeout
+    61	        self._live_stream_session = None
+    62	
+    63	    @property
+    64	    def name(self):
+    65	        """Return the name of this device."""
+    66	        return self._device.name
+    67	
+    68	    @property
+    69	    def is_recording(self):
+    70	        """Return true if the device is recording."""
+    71	        return self._location.is_recording
+    72	
+    73	    @property
+    74	    def motion_detection_enabled(self):
+    75	        """Return the camera motion detection status."""
+    76	        return not self._location.is_recording
+    77	
+    78	    async def async_camera_image(self):
+    79	        """Return a still image response from the camera."""
+    80	        self.renew_live_stream_session()
+    81	
+    82	        from haffmpeg import ImageFrame, IMAGE_JPEG
+    83	        ffmpeg = ImageFrame(self._ffmpeg.binary, loop=self.hass.loop)
+    84	        image = await asyncio.shield(ffmpeg.get_image(
+    85	            self._live_stream_session.live_stream_url,
+    86	            output_format=IMAGE_JPEG,
+    87	            extra_cmd=self._ffmpeg_arguments), loop=self.hass.loop)
+    88	        return image
+    89	
+    90	    async def handle_async_mjpeg_stream(self, request):
+    91	        """Generate an HTTP MJPEG stream from the camera."""
+    92	        if self._live_stream_session is None:
+    93	            return
+    94	
+    95	        from haffmpeg import CameraMjpeg
+    96	        stream = CameraMjpeg(self._ffmpeg.binary, loop=self.hass.loop)
+    97	        await stream.open_camera(
+    98	            self._live_stream_session.live_stream_url,
+    99	            extra_cmd=self._ffmpeg_arguments)
+   100	
+   101	        await async_aiohttp_proxy_stream(
+   102	            self.hass, request, stream,
+   103	            'multipart/x-mixed-replace;boundary=ffserver')
+   104	        await stream.close()
+   105	
+   106	    @Throttle(MIN_TIME_BETWEEN_SESSION_RENEW)
+   107	    def renew_live_stream_session(self):
+   108	        """Renew live stream session."""
+   109	        self._live_stream_session = self._data.get_live_stream_session(
+   110	            self._device)
+   111	
+<|im_end|>
+<|im_start|>assistant
+<think></think><tool_call>
+<function=list_directory>
+<parameter=path>
+/workspace/home-assistant/Lib/site-packages/django
+</parameter>
+</function>
+</tool_call><tool_call>
+<function=list_directory>
+<parameter=path>
+/workspace/home-assistant/external/chromium_org
+</parameter>
+</function>
+</tool_call><tool_call>
+<function=list_directory>
+<parameter=path>
+/workspace/home-assistant/openerp/report
+</parameter>
+</function>
+</tool_call><tool_call>
+<function=list_directory>
+<parameter=path>
+/workspace/home-assistant/sms/requests
+</parameter>
+</function>
+</tool_call><tool_call>
+<function=list_directory>
+<parameter=path>
+/workspace/home-assistant/nuitka/build
+</parameter>
+</function>
+</tool_call><|im_end|>
+<|im_start|>tool
+contrib/
+<|im_end|>
+<|im_start|>tool
+third_party/
+<|im_end|>
+<|im_start|>tool
+print_xml.py
+<|im_end|>
+<|im_start|>tool
+packages/
+<|im_end|>
+<|im_start|>tool
+inline_copy/
+<|im_end|>
+
+
+[job 002_teacher_gen OK in 974.8s]

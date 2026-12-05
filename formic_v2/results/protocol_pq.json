@@ -1,0 +1,3781 @@
+{
+ "protocol": "P-Q",
+ "segments": [
+  "raw",
+  "model_text",
+  "model_thinking",
+  "model_tool_call",
+  "user",
+  "tools_decl",
+  "tool_response",
+  "system",
+  "special"
+ ],
+ "skipped": [],
+ "disjoint": {
+  "dev_conf": 0,
+  "dev_cal": 0,
+  "conf_cal": 0,
+  "cal_ids": 1136
+ },
+ "parts": {
+  "dev": {
+   "windows": 150,
+   "tokens": 462560,
+   "sha256": "d71e811cb4b18b27dc207a4107bb6f553d0bae6b0edb9e7bf5e9d916aa935257",
+   "by_domain": {
+    "agentic": {
+     "windows": 66,
+     "tokens": 273052,
+     "scored": 272920,
+     "subtypes": {
+      "glaive": 6,
+      "glaive_gen": 4,
+      "many_tools": 4,
+      "openhands": 4,
+      "openhands_long": 2,
+      "sim_code": 7,
+      "sim_code_long": 3,
+      "sim_search": 6,
+      "swesmith": 9,
+      "swesmith_long": 3,
+      "toolace": 10,
+      "toolace_gen": 8
+     },
+     "segments": {
+      "raw": 0,
+      "model_text": 22108,
+      "model_thinking": 2963,
+      "model_tool_call": 18295,
+      "user": 19515,
+      "tools_decl": 50875,
+      "tool_response": 152085,
+      "system": 1502,
+      "special": 5577
+     },
+     "written": 44483,
+     "kinds": {
+      "existing": 34,
+      "teacher_generated": 32
+     }
+    },
+    "code": {
+     "windows": 12,
+     "tokens": 24576,
+     "scored": 21492,
+     "subtypes": {
+      "raw": 12
+     },
+     "segments": {
+      "raw": 21492,
+      "model_text": 0,
+      "model_thinking": 0,
+      "model_tool_call": 0,
+      "user": 0,
+      "tools_decl": 0,
+      "tool_response": 0,
+      "system": 0,
+      "special": 0
+     },
+     "written": 0,
+     "kinds": {
+      "raw": 12
+     }
+    },
+    "conversation": {
+     "windows": 20,
+     "tokens": 25045,
+     "scored": 25005,
+     "subtypes": {
+      "ultrachat": 12,
+      "ultrachat_gen": 8
+     },
+     "segments": {
+      "raw": 0,
+      "model_text": 17470,
+      "model_thinking": 2386,
+      "model_tool_call": 0,
+      "user": 4317,
+      "tools_decl": 0,
+      "tool_response": 0,
+      "system": 160,
+      "special": 672
+     },
+     "written": 19932,
+     "kinds": {
+      "existing": 12,
+      "teacher_generated": 8
+     }
+    },
+    "encyclopedic": {
+     "windows": 10,
+     "tokens": 20480,
+     "scored": 17910,
+     "subtypes": {
+      "raw": 10
+     },
+     "segments": {
+      "raw": 17910,
+      "model_text": 0,
+      "model_thinking": 0,
+      "model_tool_call": 0,
+      "user": 0,
+      "tools_decl": 0,
+      "tool_response": 0,
+      "system": 0,
+      "special": 0
+     },
+     "written": 0,
+     "kinds": {
+      "raw": 10
+     }
+    },
+    "long": {
+     "windows": 4,
+     "tokens": 49152,
+     "scored": 16380,
+     "subtypes": {
+      "raw": 4
+     },
+     "segments": {
+      "raw": 16380,
+      "model_text": 0,
+      "model_thinking": 0,
+      "model_tool_call": 0,
+      "user": 0,
+      "tools_decl": 0,
+      "tool_response": 0,
+      "system": 0,
+      "special": 0
+     },
+     "written": 0,
+     "kinds": {
+      "raw": 4
+     }
+    },
+    "math": {
+     "windows": 10,
+     "tokens": 20480,
+     "scored": 17910,
+     "subtypes": {
+      "raw": 10
+     },
+     "segments": {
+      "raw": 17910,
+      "model_text": 0,
+      "model_thinking": 0,
+      "model_tool_call": 0,
+      "user": 0,
+      "tools_decl": 0,
+      "tool_response": 0,
+      "system": 0,
+      "special": 0
+     },
+     "written": 0,
+     "kinds": {
+      "raw": 10
+     }
+    },
+    "multilingual": {
+     "windows": 16,
+     "tokens": 32768,
+     "scored": 28656,
+     "subtypes": {
+      "raw": 16
+     },
+     "segments": {
+      "raw": 28656,
+      "model_text": 0,
+      "model_thinking": 0,
+      "model_tool_call": 0,
+      "user": 0,
+      "tools_decl": 0,
+      "tool_response": 0,
+      "system": 0,
+      "special": 0
+     },
+     "written": 0,
+     "kinds": {
+      "raw": 16
+     }
+    },
+    "reasoning": {
+     "windows": 12,
+     "tokens": 17007,
+     "scored": 16983,
+     "subtypes": {
+      "openthoughts": 12
+     },
+     "segments": {
+      "raw": 0,
+      "model_text": 3220,
+      "model_thinking": 8402,
+      "model_tool_call": 0,
+      "user": 5081,
+      "tools_decl": 0,
+      "tool_response": 0,
+      "system": 100,
+      "special": 180
+     },
+     "written": 11646,
+     "kinds": {
+      "teacher_generated": 12
+     }
+    }
+   },
+   "windows_list": [
+    {
+     "domain": "agentic",
+     "subtype": "glaive",
+     "kind": "existing",
+     "source_id": "glaive/1",
+     "dataset": "glaiveai/glaive-function-calling-v2",
+     "effort": "off",
+     "tokens": 497,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "agentic",
+     "subtype": "glaive",
+     "kind": "existing",
+     "source_id": "glaive/2",
+     "dataset": "glaiveai/glaive-function-calling-v2",
+     "effort": "high",
+     "tokens": 496,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "agentic",
+     "subtype": "glaive",
+     "kind": "existing",
+     "source_id": "glaive/3",
+     "dataset": "glaiveai/glaive-function-calling-v2",
+     "effort": "off",
+     "tokens": 408,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "agentic",
+     "subtype": "glaive",
+     "kind": "existing",
+     "source_id": "glaive/4",
+     "dataset": "glaiveai/glaive-function-calling-v2",
+     "effort": "high",
+     "tokens": 356,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "agentic",
+     "subtype": "glaive",
+     "kind": "existing",
+     "source_id": "glaive/5",
+     "dataset": "glaiveai/glaive-function-calling-v2",
+     "effort": "off",
+     "tokens": 486,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "agentic",
+     "subtype": "glaive",
+     "kind": "existing",
+     "source_id": "glaive/6",
+     "dataset": "glaiveai/glaive-function-calling-v2",
+     "effort": "high",
+     "tokens": 374,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "agentic",
+     "subtype": "glaive_gen",
+     "kind": "teacher_generated",
+     "source_id": "glaive/6001",
+     "dataset": "glaiveai/glaive-function-calling-v2",
+     "effort": "low",
+     "tokens": 543,
+     "truncated": null,
+     "rounds": 3
+    },
+    {
+     "domain": "agentic",
+     "subtype": "glaive_gen",
+     "kind": "teacher_generated",
+     "source_id": "glaive/6004",
+     "dataset": "glaiveai/glaive-function-calling-v2",
+     "effort": "high",
+     "tokens": 622,
+     "truncated": null,
+     "rounds": 4
+    },
+    {
+     "domain": "agentic",
+     "subtype": "glaive_gen",
+     "kind": "teacher_generated",
+     "source_id": "glaive/6005",
+     "dataset": "glaiveai/glaive-function-calling-v2",
+     "effort": "off",
+     "tokens": 359,
+     "truncated": null,
+     "rounds": 3
+    },
+    {
+     "domain": "agentic",
+     "subtype": "glaive_gen",
+     "kind": "teacher_generated",
+     "source_id": "glaive/6006",
+     "dataset": "glaiveai/glaive-function-calling-v2",
+     "effort": "low",
+     "tokens": 563,
+     "truncated": null,
+     "rounds": 4
+    },
+    {
+     "domain": "agentic",
+     "subtype": "many_tools",
+     "kind": "teacher_generated",
+     "source_id": "toolace/1309",
+     "dataset": "Team-ACE/ToolACE",
+     "effort": "high",
+     "tokens": 5392,
+     "truncated": null,
+     "rounds": 2
+    },
+    {
+     "domain": "agentic",
+     "subtype": "many_tools",
+     "kind": "teacher_generated",
+     "source_id": "toolace/1310",
+     "dataset": "Team-ACE/ToolACE",
+     "effort": "off",
+     "tokens": 5633,
+     "truncated": null,
+     "rounds": 1
+    },
+    {
+     "domain": "agentic",
+     "subtype": "many_tools",
+     "kind": "teacher_generated",
+     "source_id": "toolace/1311",
+     "dataset": "Team-ACE/ToolACE",
+     "effort": "low",
+     "tokens": 5170,
+     "truncated": null,
+     "rounds": 4
+    },
+    {
+     "domain": "agentic",
+     "subtype": "many_tools",
+     "kind": "teacher_generated",
+     "source_id": "toolace/1312",
+     "dataset": "Team-ACE/ToolACE",
+     "effort": "high",
+     "tokens": 4663,
+     "truncated": null,
+     "rounds": 4
+    },
+    {
+     "domain": "agentic",
+     "subtype": "openhands",
+     "kind": "existing",
+     "source_id": "openhands/226",
+     "dataset": "SWE-Gym/OpenHands-Sampled-Trajectories",
+     "effort": "high",
+     "tokens": 7596,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "agentic",
+     "subtype": "openhands",
+     "kind": "existing",
+     "source_id": "openhands/6",
+     "dataset": "SWE-Gym/OpenHands-Sampled-Trajectories",
+     "effort": "off",
+     "tokens": 2719,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "agentic",
+     "subtype": "openhands",
+     "kind": "existing",
+     "source_id": "openhands/69",
+     "dataset": "SWE-Gym/OpenHands-Sampled-Trajectories",
+     "effort": "off",
+     "tokens": 4181,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "agentic",
+     "subtype": "openhands",
+     "kind": "existing",
+     "source_id": "openhands/7",
+     "dataset": "SWE-Gym/OpenHands-Sampled-Trajectories",
+     "effort": "high",
+     "tokens": 2888,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "agentic",
+     "subtype": "openhands_long",
+     "kind": "existing",
+     "source_id": "openhands/224",
+     "dataset": "SWE-Gym/OpenHands-Sampled-Trajectories",
+     "effort": "off",
+     "tokens": 11892,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "agentic",
+     "subtype": "openhands_long",
+     "kind": "existing",
+     "source_id": "openhands/98",
+     "dataset": "SWE-Gym/OpenHands-Sampled-Trajectories",
+     "effort": "high",
+     "tokens": 10083,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "agentic",
+     "subtype": "sim_code",
+     "kind": "teacher_generated",
+     "source_id": "sim-code/28f5d175a1a8",
+     "dataset": "codeparrot/codeparrot-clean (outils simulés)",
+     "effort": "off",
+     "tokens": 5141,
+     "truncated": null,
+     "rounds": 6
+    },
+    {
+     "domain": "agentic",
+     "subtype": "sim_code",
+     "kind": "teacher_generated",
+     "source_id": "sim-code/580a22fc03d3",
+     "dataset": "codeparrot/codeparrot-clean (outils simulés)",
+     "effort": "high",
+     "tokens": 6091,
+     "truncated": null,
+     "rounds": 6
+    },
+    {
+     "domain": "agentic",
+     "subtype": "sim_code",
+     "kind": "teacher_generated",
+     "source_id": "sim-code/9631d6112933",
+     "dataset": "codeparrot/codeparrot-clean (outils simulés)",
+     "effort": "off",
+     "tokens": 2535,
+     "truncated": null,
+     "rounds": 6
+    },
+    {
+     "domain": "agentic",
+     "subtype": "sim_code",
+     "kind": "teacher_generated",
+     "source_id": "sim-code/bb1cca73bf52",
+     "dataset": "codeparrot/codeparrot-clean (outils simulés)",
+     "effort": "high",
+     "tokens": 2437,
+     "truncated": null,
+     "rounds": 6
+    },
+    {
+     "domain": "agentic",
+     "subtype": "sim_code",
+     "kind": "teacher_generated",
+     "source_id": "sim-code/df3f596389db",
+     "dataset": "codeparrot/codeparrot-clean (outils simulés)",
+     "effort": "off",
+     "tokens": 3474,
+     "truncated": "max_new",
+     "rounds": 2
+    },
+    {
+     "domain": "agentic",
+     "subtype": "sim_code",
+     "kind": "teacher_generated",
+     "source_id": "sim-code/f9832bd163ae",
+     "dataset": "codeparrot/codeparrot-clean (outils simulés)",
+     "effort": "low",
+     "tokens": 2152,
+     "truncated": null,
+     "rounds": 4
+    },
+    {
+     "domain": "agentic",
+     "subtype": "sim_code",
+     "kind": "teacher_generated",
+     "source_id": "sim-code/fad76d81a4e2",
+     "dataset": "codeparrot/codeparrot-clean (outils simulés)",
+     "effort": "low",
+     "tokens": 4284,
+     "truncated": "max_new",
+     "rounds": 6
+    },
+    {
+     "domain": "agentic",
+     "subtype": "sim_code_long",
+     "kind": "teacher_generated",
+     "source_id": "sim-code/3f793aeb34c5",
+     "dataset": "codeparrot/codeparrot-clean (outils simulés)",
+     "effort": "high",
+     "tokens": 11752,
+     "truncated": "think",
+     "rounds": 6
+    },
+    {
+     "domain": "agentic",
+     "subtype": "sim_code_long",
+     "kind": "teacher_generated",
+     "source_id": "sim-code/af6dfe25be0d",
+     "dataset": "codeparrot/codeparrot-clean (outils simulés)",
+     "effort": "low",
+     "tokens": 11649,
+     "truncated": null,
+     "rounds": 5
+    },
+    {
+     "domain": "agentic",
+     "subtype": "sim_code_long",
+     "kind": "teacher_generated",
+     "source_id": "sim-code/cd3aa37e0917",
+     "dataset": "codeparrot/codeparrot-clean (outils simulés)",
+     "effort": "off",
+     "tokens": 8674,
+     "truncated": "max_new",
+     "rounds": 2
+    },
+    {
+     "domain": "agentic",
+     "subtype": "sim_search",
+     "kind": "teacher_generated",
+     "source_id": "sim-search/59237eeebea1",
+     "dataset": "wikimedia/wikipedia:20231101.en (outils simulés)",
+     "effort": "high",
+     "tokens": 3929,
+     "truncated": null,
+     "rounds": 5
+    },
+    {
+     "domain": "agentic",
+     "subtype": "sim_search",
+     "kind": "teacher_generated",
+     "source_id": "sim-search/67583cbf9fd3",
+     "dataset": "wikimedia/wikipedia:20231101.en (outils simulés)",
+     "effort": "high",
+     "tokens": 4284,
+     "truncated": "max_new",
+     "rounds": 4
+    },
+    {
+     "domain": "agentic",
+     "subtype": "sim_search",
+     "kind": "teacher_generated",
+     "source_id": "sim-search/7627f1eb175b",
+     "dataset": "wikimedia/wikipedia:20231101.en (outils simulés)",
+     "effort": "off",
+     "tokens": 5954,
+     "truncated": "max_new",
+     "rounds": 3
+    },
+    {
+     "domain": "agentic",
+     "subtype": "sim_search",
+     "kind": "teacher_generated",
+     "source_id": "sim-search/7e5d3ca4c8e3",
+     "dataset": "wikimedia/wikipedia:20231101.en (outils simulés)",
+     "effort": "off",
+     "tokens": 5115,
+     "truncated": null,
+     "rounds": 3
+    },
+    {
+     "domain": "agentic",
+     "subtype": "sim_search",
+     "kind": "teacher_generated",
+     "source_id": "sim-search/7ed987360c8d",
+     "dataset": "wikimedia/wikipedia:20231101.en (outils simulés)",
+     "effort": "low",
+     "tokens": 2934,
+     "truncated": null,
+     "rounds": 5
+    },
+    {
+     "domain": "agentic",
+     "subtype": "sim_search",
+     "kind": "teacher_generated",
+     "source_id": "sim-search/c8550121e9b9",
+     "dataset": "wikimedia/wikipedia:20231101.en (outils simulés)",
+     "effort": "low",
+     "tokens": 4157,
+     "truncated": null,
+     "rounds": 3
+    },
+    {
+     "domain": "agentic",
+     "subtype": "swesmith",
+     "kind": "existing",
+     "source_id": "swesmith/24",
+     "dataset": "SWE-bench/SWE-smith-trajectories",
+     "effort": "off",
+     "tokens": 8178,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "agentic",
+     "subtype": "swesmith",
+     "kind": "existing",
+     "source_id": "swesmith/53",
+     "dataset": "SWE-bench/SWE-smith-trajectories",
+     "effort": "off",
+     "tokens": 7583,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "agentic",
+     "subtype": "swesmith",
+     "kind": "existing",
+     "source_id": "swesmith/54",
+     "dataset": "SWE-bench/SWE-smith-trajectories",
+     "effort": "high",
+     "tokens": 6101,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "agentic",
+     "subtype": "swesmith",
+     "kind": "existing",
+     "source_id": "swesmith/62",
+     "dataset": "SWE-bench/SWE-smith-trajectories",
+     "effort": "off",
+     "tokens": 7765,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "agentic",
+     "subtype": "swesmith",
+     "kind": "existing",
+     "source_id": "swesmith/67",
+     "dataset": "SWE-bench/SWE-smith-trajectories",
+     "effort": "high",
+     "tokens": 7208,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "agentic",
+     "subtype": "swesmith",
+     "kind": "existing",
+     "source_id": "swesmith/70",
+     "dataset": "SWE-bench/SWE-smith-trajectories",
+     "effort": "off",
+     "tokens": 6377,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "agentic",
+     "subtype": "swesmith",
+     "kind": "existing",
+     "source_id": "swesmith/73",
+     "dataset": "SWE-bench/SWE-smith-trajectories",
+     "effort": "high",
+     "tokens": 8161,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "agentic",
+     "subtype": "swesmith",
+     "kind": "existing",
+     "source_id": "swesmith/74",
+     "dataset": "SWE-bench/SWE-smith-trajectories",
+     "effort": "off",
+     "tokens": 5943,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "agentic",
+     "subtype": "swesmith",
+     "kind": "existing",
+     "source_id": "swesmith/85",
+     "dataset": "SWE-bench/SWE-smith-trajectories",
+     "effort": "high",
+     "tokens": 8102,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "agentic",
+     "subtype": "swesmith_long",
+     "kind": "existing",
+     "source_id": "swesmith/11",
+     "dataset": "SWE-bench/SWE-smith-trajectories",
+     "effort": "high",
+     "tokens": 9023,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "agentic",
+     "subtype": "swesmith_long",
+     "kind": "existing",
+     "source_id": "swesmith/34",
+     "dataset": "SWE-bench/SWE-smith-trajectories",
+     "effort": "high",
+     "tokens": 11568,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "agentic",
+     "subtype": "swesmith_long",
+     "kind": "existing",
+     "source_id": "swesmith/5",
+     "dataset": "SWE-bench/SWE-smith-trajectories",
+     "effort": "off",
+     "tokens": 11787,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "agentic",
+     "subtype": "toolace",
+     "kind": "existing",
+     "source_id": "toolace/1",
+     "dataset": "Team-ACE/ToolACE",
+     "effort": "off",
+     "tokens": 1654,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "agentic",
+     "subtype": "toolace",
+     "kind": "existing",
+     "source_id": "toolace/10",
+     "dataset": "Team-ACE/ToolACE",
+     "effort": "high",
+     "tokens": 2158,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "agentic",
+     "subtype": "toolace",
+     "kind": "existing",
+     "source_id": "toolace/13",
+     "dataset": "Team-ACE/ToolACE",
+     "effort": "off",
+     "tokens": 1301,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "agentic",
+     "subtype": "toolace",
+     "kind": "existing",
+     "source_id": "toolace/14",
+     "dataset": "Team-ACE/ToolACE",
+     "effort": "high",
+     "tokens": 1417,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "agentic",
+     "subtype": "toolace",
+     "kind": "existing",
+     "source_id": "toolace/17",
+     "dataset": "Team-ACE/ToolACE",
+     "effort": "off",
+     "tokens": 2533,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "agentic",
+     "subtype": "toolace",
+     "kind": "existing",
+     "source_id": "toolace/18",
+     "dataset": "Team-ACE/ToolACE",
+     "effort": "high",
+     "tokens": 1335,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "agentic",
+     "subtype": "toolace",
+     "kind": "existing",
+     "source_id": "toolace/2",
+     "dataset": "Team-ACE/ToolACE",
+     "effort": "high",
+     "tokens": 1420,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "agentic",
+     "subtype": "toolace",
+     "kind": "existing",
+     "source_id": "toolace/3",
+     "dataset": "Team-ACE/ToolACE",
+     "effort": "off",
+     "tokens": 2448,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "agentic",
+     "subtype": "toolace",
+     "kind": "existing",
+     "source_id": "toolace/4",
+     "dataset": "Team-ACE/ToolACE",
+     "effort": "high",
+     "tokens": 1228,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "agentic",
+     "subtype": "toolace",
+     "kind": "existing",
+     "source_id": "toolace/7",
+     "dataset": "Team-ACE/ToolACE",
+     "effort": "off",
+     "tokens": 1439,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "agentic",
+     "subtype": "toolace_gen",
+     "kind": "teacher_generated",
+     "source_id": "toolace/1300",
+     "dataset": "Team-ACE/ToolACE",
+     "effort": "off",
+     "tokens": 474,
+     "truncated": "tool_call",
+     "rounds": 1
+    },
+    {
+     "domain": "agentic",
+     "subtype": "toolace_gen",
+     "kind": "teacher_generated",
+     "source_id": "toolace/1302",
+     "dataset": "Team-ACE/ToolACE",
+     "effort": "low",
+     "tokens": 788,
+     "truncated": null,
+     "rounds": 2
+    },
+    {
+     "domain": "agentic",
+     "subtype": "toolace_gen",
+     "kind": "teacher_generated",
+     "source_id": "toolace/1303",
+     "dataset": "Team-ACE/ToolACE",
+     "effort": "high",
+     "tokens": 680,
+     "truncated": null,
+     "rounds": 2
+    },
+    {
+     "domain": "agentic",
+     "subtype": "toolace_gen",
+     "kind": "teacher_generated",
+     "source_id": "toolace/1304",
+     "dataset": "Team-ACE/ToolACE",
+     "effort": "off",
+     "tokens": 962,
+     "truncated": null,
+     "rounds": 2
+    },
+    {
+     "domain": "agentic",
+     "subtype": "toolace_gen",
+     "kind": "teacher_generated",
+     "source_id": "toolace/1305",
+     "dataset": "Team-ACE/ToolACE",
+     "effort": "low",
+     "tokens": 934,
+     "truncated": null,
+     "rounds": 2
+    },
+    {
+     "domain": "agentic",
+     "subtype": "toolace_gen",
+     "kind": "teacher_generated",
+     "source_id": "toolace/1306",
+     "dataset": "Team-ACE/ToolACE",
+     "effort": "high",
+     "tokens": 1914,
+     "truncated": null,
+     "rounds": 3
+    },
+    {
+     "domain": "agentic",
+     "subtype": "toolace_gen",
+     "kind": "teacher_generated",
+     "source_id": "toolace/1307",
+     "dataset": "Team-ACE/ToolACE",
+     "effort": "off",
+     "tokens": 802,
+     "truncated": null,
+     "rounds": 2
+    },
+    {
+     "domain": "agentic",
+     "subtype": "toolace_gen",
+     "kind": "teacher_generated",
+     "source_id": "toolace/1308",
+     "dataset": "Team-ACE/ToolACE",
+     "effort": "low",
+     "tokens": 2286,
+     "truncated": null,
+     "rounds": 2
+    },
+    {
+     "domain": "code",
+     "subtype": "raw",
+     "kind": "raw",
+     "source_id": "codeparrot-clean/2",
+     "dataset": "codeparrot/codeparrot-clean",
+     "effort": null,
+     "tokens": 2048,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "code",
+     "subtype": "raw",
+     "kind": "raw",
+     "source_id": "codeparrot-clean/3",
+     "dataset": "codeparrot/codeparrot-clean",
+     "effort": null,
+     "tokens": 2048,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "code",
+     "subtype": "raw",
+     "kind": "raw",
+     "source_id": "codeparrot-clean/5",
+     "dataset": "codeparrot/codeparrot-clean",
+     "effort": null,
+     "tokens": 2048,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "code",
+     "subtype": "raw",
+     "kind": "raw",
+     "source_id": "codeparrot-clean/6",
+     "dataset": "codeparrot/codeparrot-clean",
+     "effort": null,
+     "tokens": 2048,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "code",
+     "subtype": "raw",
+     "kind": "raw",
+     "source_id": "local:/usr/lib/x86_64-linux-gnu/hdf5/serial/lib/lib/lib/lib/lib/lib/lib/lib/lib/lib/lib/include/H5IMpublic.h",
+     "dataset": "local",
+     "effort": null,
+     "tokens": 2048,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "code",
+     "subtype": "raw",
+     "kind": "raw",
+     "source_id": "local:/usr/lib/x86_64-linux-gnu/hdf5/serial/lib/lib/lib/lib/lib/lib/lib/lib/lib/lib/lib/lib/include/H5Fpublic.h",
+     "dataset": "local",
+     "effort": null,
+     "tokens": 2048,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "code",
+     "subtype": "raw",
+     "kind": "raw",
+     "source_id": "local:/usr/local/cuda/targets/x86_64-linux/include/thrust/device_vector.h",
+     "dataset": "local",
+     "effort": null,
+     "tokens": 2048,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "code",
+     "subtype": "raw",
+     "kind": "raw",
+     "source_id": "local:/usr/local/lib/python3.12/dist-packages/notebook/static/3681.d5497229ce06e4a8.js",
+     "dataset": "local",
+     "effort": null,
+     "tokens": 2048,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "code",
+     "subtype": "raw",
+     "kind": "raw",
+     "source_id": "local:/usr/local/share/jupyter/lab/static/5393.e1ea0a2854451599.js",
+     "dataset": "local",
+     "effort": null,
+     "tokens": 2048,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "code",
+     "subtype": "raw",
+     "kind": "raw",
+     "source_id": "the-stack-rust-clean/0",
+     "dataset": "ammarnasr/the-stack-rust-clean",
+     "effort": null,
+     "tokens": 2048,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "code",
+     "subtype": "raw",
+     "kind": "raw",
+     "source_id": "the-stack-rust-clean/2",
+     "dataset": "ammarnasr/the-stack-rust-clean",
+     "effort": null,
+     "tokens": 2048,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "code",
+     "subtype": "raw",
+     "kind": "raw",
+     "source_id": "the-stack-rust-clean/6",
+     "dataset": "ammarnasr/the-stack-rust-clean",
+     "effort": null,
+     "tokens": 2048,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "conversation",
+     "subtype": "ultrachat",
+     "kind": "existing",
+     "source_id": "ultrachat/test_sft/127818f822e13a05929255bbbe1d8fdbaf28e78cefee5962c89a60387826ee15",
+     "dataset": "HuggingFaceH4/ultrachat_200k",
+     "effort": "off",
+     "tokens": 990,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "conversation",
+     "subtype": "ultrachat",
+     "kind": "existing",
+     "source_id": "ultrachat/test_sft/2d19b9bad5df2596c331a6882eebb2be7ff353717255479a717ef1e4a530e479",
+     "dataset": "HuggingFaceH4/ultrachat_200k",
+     "effort": "high",
+     "tokens": 1607,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "conversation",
+     "subtype": "ultrachat",
+     "kind": "existing",
+     "source_id": "ultrachat/test_sft/5f68b46a1ad7047d99c1c9c1d56f24f5b2e3d0b23064bd74b22f1fdec1daa0bf",
+     "dataset": "HuggingFaceH4/ultrachat_200k",
+     "effort": "off",
+     "tokens": 908,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "conversation",
+     "subtype": "ultrachat",
+     "kind": "existing",
+     "source_id": "ultrachat/test_sft/9572ae62907e151022d432f1f7e2c3c1f99d85bda97e38fb79a93133e2daceae",
+     "dataset": "HuggingFaceH4/ultrachat_200k",
+     "effort": "high",
+     "tokens": 1003,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "conversation",
+     "subtype": "ultrachat",
+     "kind": "existing",
+     "source_id": "ultrachat/test_sft/9ae884d0b2cc1d7e916c6a998d40b81aa9de4c7ccda46ba1914703fc32ce9d99",
+     "dataset": "HuggingFaceH4/ultrachat_200k",
+     "effort": "off",
+     "tokens": 1792,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "conversation",
+     "subtype": "ultrachat",
+     "kind": "existing",
+     "source_id": "ultrachat/test_sft/9fb649a870769f4881c647d20d178656f67fc881b2dc0b65d4860237c2c8da6c",
+     "dataset": "HuggingFaceH4/ultrachat_200k",
+     "effort": "off",
+     "tokens": 2300,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "conversation",
+     "subtype": "ultrachat",
+     "kind": "existing",
+     "source_id": "ultrachat/test_sft/b0de2e6833f6086605b68eb3af4936840fffe4a92721e45a528c4402913d1b7f",
+     "dataset": "HuggingFaceH4/ultrachat_200k",
+     "effort": "off",
+     "tokens": 2088,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "conversation",
+     "subtype": "ultrachat",
+     "kind": "existing",
+     "source_id": "ultrachat/test_sft/b2a13254d96c55e79aca062d34e0b3c39eeba4d9d324f7587dd567273731343a",
+     "dataset": "HuggingFaceH4/ultrachat_200k",
+     "effort": "high",
+     "tokens": 1545,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "conversation",
+     "subtype": "ultrachat",
+     "kind": "existing",
+     "source_id": "ultrachat/test_sft/c3ebd8266b937cc8d6c46cc0965534676f98cdc58477bbc9bf34aa9ce902f68e",
+     "dataset": "HuggingFaceH4/ultrachat_200k",
+     "effort": "high",
+     "tokens": 1190,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "conversation",
+     "subtype": "ultrachat",
+     "kind": "existing",
+     "source_id": "ultrachat/test_sft/d95e6bc0521a30a8ec8caaeb42ed32bc8db0e2963cb6a3d33425aac63a38d18b",
+     "dataset": "HuggingFaceH4/ultrachat_200k",
+     "effort": "high",
+     "tokens": 1536,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "conversation",
+     "subtype": "ultrachat",
+     "kind": "existing",
+     "source_id": "ultrachat/test_sft/dd1d1ea245e85c2e09ba9141ac042ebda4e60caf67990b8edec99c6904c84058",
+     "dataset": "HuggingFaceH4/ultrachat_200k",
+     "effort": "off",
+     "tokens": 2171,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "conversation",
+     "subtype": "ultrachat",
+     "kind": "existing",
+     "source_id": "ultrachat/test_sft/e085d7783d36b7d4161e5b8d62b4878e44557a1925d829f813dcadf571ecac81",
+     "dataset": "HuggingFaceH4/ultrachat_200k",
+     "effort": "high",
+     "tokens": 2279,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "conversation",
+     "subtype": "ultrachat_gen",
+     "kind": "teacher_generated",
+     "source_id": "ultrachat/test_sft/08b9a2a6ee6152b94ed457616783175a2787790831e0be10b7d7ea7709d4fad5",
+     "dataset": "HuggingFaceH4/ultrachat_200k",
+     "effort": "low",
+     "tokens": 919,
+     "truncated": "think",
+     "rounds": 1
+    },
+    {
+     "domain": "conversation",
+     "subtype": "ultrachat_gen",
+     "kind": "teacher_generated",
+     "source_id": "ultrachat/test_sft/1128ac2ef5f2a412e117f755aeca2ff4d5a21309167df9dc1e57aa02e43dcad0",
+     "dataset": "HuggingFaceH4/ultrachat_200k",
+     "effort": "low",
+     "tokens": 333,
+     "truncated": null,
+     "rounds": 1
+    },
+    {
+     "domain": "conversation",
+     "subtype": "ultrachat_gen",
+     "kind": "teacher_generated",
+     "source_id": "ultrachat/test_sft/2924cd0eea7c28715645945b94b58fc474ba68f35cd99f27072a0d785f60c68c",
+     "dataset": "HuggingFaceH4/ultrachat_200k",
+     "effort": "off",
+     "tokens": 485,
+     "truncated": null,
+     "rounds": 1
+    },
+    {
+     "domain": "conversation",
+     "subtype": "ultrachat_gen",
+     "kind": "teacher_generated",
+     "source_id": "ultrachat/test_sft/5716606eaf8a48410e49b74a57726cf00a9605e8514b646159acfdd42daf84a4",
+     "dataset": "HuggingFaceH4/ultrachat_200k",
+     "effort": "high",
+     "tokens": 558,
+     "truncated": null,
+     "rounds": 1
+    },
+    {
+     "domain": "conversation",
+     "subtype": "ultrachat_gen",
+     "kind": "teacher_generated",
+     "source_id": "ultrachat/test_sft/7cf623cec04732345ff22b039ace6ebca4e4ba35d15c3be80edc9b8b4562fcf6",
+     "dataset": "HuggingFaceH4/ultrachat_200k",
+     "effort": "off",
+     "tokens": 846,
+     "truncated": null,
+     "rounds": 1
+    },
+    {
+     "domain": "conversation",
+     "subtype": "ultrachat_gen",
+     "kind": "teacher_generated",
+     "source_id": "ultrachat/test_sft/b750ea229635aa6683e0018abd17f92804376c1b0c474dc4b3a636dd2beebece",
+     "dataset": "HuggingFaceH4/ultrachat_200k",
+     "effort": "off",
+     "tokens": 865,
+     "truncated": "max_new",
+     "rounds": 1
+    },
+    {
+     "domain": "conversation",
+     "subtype": "ultrachat_gen",
+     "kind": "teacher_generated",
+     "source_id": "ultrachat/test_sft/e47db19e332a6017e48bfb7eb0376fddad993b3b764bcae644609efd4ed8a0b8",
+     "dataset": "HuggingFaceH4/ultrachat_200k",
+     "effort": "high",
+     "tokens": 816,
+     "truncated": "think",
+     "rounds": 1
+    },
+    {
+     "domain": "conversation",
+     "subtype": "ultrachat_gen",
+     "kind": "teacher_generated",
+     "source_id": "ultrachat/test_sft/f52366b6b6d4fb79bcca917a155b4ed53341ce3c596dae297a4f9deeb2397bc2",
+     "dataset": "HuggingFaceH4/ultrachat_200k",
+     "effort": "low",
+     "tokens": 814,
+     "truncated": "think",
+     "rounds": 1
+    },
+    {
+     "domain": "encyclopedic",
+     "subtype": "raw",
+     "kind": "raw",
+     "source_id": "wikipedia/20231101.en/14993824",
+     "dataset": "wikimedia/wikipedia:20231101.en",
+     "effort": null,
+     "tokens": 2048,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "encyclopedic",
+     "subtype": "raw",
+     "kind": "raw",
+     "source_id": "wikipedia/20231101.en/18635044",
+     "dataset": "wikimedia/wikipedia:20231101.en",
+     "effort": null,
+     "tokens": 2048,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "encyclopedic",
+     "subtype": "raw",
+     "kind": "raw",
+     "source_id": "wikipedia/20231101.en/2095925",
+     "dataset": "wikimedia/wikipedia:20231101.en",
+     "effort": null,
+     "tokens": 2048,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "encyclopedic",
+     "subtype": "raw",
+     "kind": "raw",
+     "source_id": "wikipedia/20231101.en/2096167",
+     "dataset": "wikimedia/wikipedia:20231101.en",
+     "effort": null,
+     "tokens": 2048,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "encyclopedic",
+     "subtype": "raw",
+     "kind": "raw",
+     "source_id": "wikipedia/20231101.en/2096411",
+     "dataset": "wikimedia/wikipedia:20231101.en",
+     "effort": null,
+     "tokens": 2048,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "encyclopedic",
+     "subtype": "raw",
+     "kind": "raw",
+     "source_id": "wikipedia/20231101.en/2096514",
+     "dataset": "wikimedia/wikipedia:20231101.en",
+     "effort": null,
+     "tokens": 2048,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "encyclopedic",
+     "subtype": "raw",
+     "kind": "raw",
+     "source_id": "wikipedia/20231101.en/30873261",
+     "dataset": "wikimedia/wikipedia:20231101.en",
+     "effort": null,
+     "tokens": 2048,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "encyclopedic",
+     "subtype": "raw",
+     "kind": "raw",
+     "source_id": "wikipedia/20231101.en/35788138",
+     "dataset": "wikimedia/wikipedia:20231101.en",
+     "effort": null,
+     "tokens": 2048,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "encyclopedic",
+     "subtype": "raw",
+     "kind": "raw",
+     "source_id": "wikipedia/20231101.en/5276276",
+     "dataset": "wikimedia/wikipedia:20231101.en",
+     "effort": null,
+     "tokens": 2048,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "encyclopedic",
+     "subtype": "raw",
+     "kind": "raw",
+     "source_id": "wikipedia/20231101.en/5276814",
+     "dataset": "wikimedia/wikipedia:20231101.en",
+     "effort": null,
+     "tokens": 2048,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "long",
+     "subtype": "raw",
+     "kind": "raw",
+     "source_id": "pg19/test/0",
+     "dataset": "emozilla/pg19:test",
+     "effort": null,
+     "tokens": 12288,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "long",
+     "subtype": "raw",
+     "kind": "raw",
+     "source_id": "pg19/test/1",
+     "dataset": "emozilla/pg19:test",
+     "effort": null,
+     "tokens": 12288,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "long",
+     "subtype": "raw",
+     "kind": "raw",
+     "source_id": "pg19/test/2",
+     "dataset": "emozilla/pg19:test",
+     "effort": null,
+     "tokens": 12288,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "long",
+     "subtype": "raw",
+     "kind": "raw",
+     "source_id": "pg19/test/3",
+     "dataset": "emozilla/pg19:test",
+     "effort": null,
+     "tokens": 12288,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "math",
+     "subtype": "raw",
+     "kind": "raw",
+     "source_id": "hendrycks_math/test/pack:090ad610d6bb",
+     "dataset": "EleutherAI/hendrycks_math:test",
+     "effort": null,
+     "tokens": 2048,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "math",
+     "subtype": "raw",
+     "kind": "raw",
+     "source_id": "hendrycks_math/test/pack:3a54529e916b",
+     "dataset": "EleutherAI/hendrycks_math:test",
+     "effort": null,
+     "tokens": 2048,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "math",
+     "subtype": "raw",
+     "kind": "raw",
+     "source_id": "hendrycks_math/test/pack:68d9ddad4eff",
+     "dataset": "EleutherAI/hendrycks_math:test",
+     "effort": null,
+     "tokens": 2048,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "math",
+     "subtype": "raw",
+     "kind": "raw",
+     "source_id": "hendrycks_math/test/pack:6e29ce872e8c",
+     "dataset": "EleutherAI/hendrycks_math:test",
+     "effort": null,
+     "tokens": 2048,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "math",
+     "subtype": "raw",
+     "kind": "raw",
+     "source_id": "hendrycks_math/test/pack:818d514273f6",
+     "dataset": "EleutherAI/hendrycks_math:test",
+     "effort": null,
+     "tokens": 2048,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "math",
+     "subtype": "raw",
+     "kind": "raw",
+     "source_id": "hendrycks_math/test/pack:a2b8e912e592",
+     "dataset": "EleutherAI/hendrycks_math:test",
+     "effort": null,
+     "tokens": 2048,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "math",
+     "subtype": "raw",
+     "kind": "raw",
+     "source_id": "hendrycks_math/test/pack:b59c0f1ba0e4",
+     "dataset": "EleutherAI/hendrycks_math:test",
+     "effort": null,
+     "tokens": 2048,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "math",
+     "subtype": "raw",
+     "kind": "raw",
+     "source_id": "hendrycks_math/test/pack:e023c85b42aa",
+     "dataset": "EleutherAI/hendrycks_math:test",
+     "effort": null,
+     "tokens": 2048,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "math",
+     "subtype": "raw",
+     "kind": "raw",
+     "source_id": "hendrycks_math/test/pack:e9b33f5e9721",
+     "dataset": "EleutherAI/hendrycks_math:test",
+     "effort": null,
+     "tokens": 2048,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "math",
+     "subtype": "raw",
+     "kind": "raw",
+     "source_id": "hendrycks_math/test/pack:fbd862b0e469",
+     "dataset": "EleutherAI/hendrycks_math:test",
+     "effort": null,
+     "tokens": 2048,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "multilingual",
+     "subtype": "raw",
+     "kind": "raw",
+     "source_id": "wikipedia/20231101.ar/1613",
+     "dataset": "wikimedia/wikipedia:20231101.ar",
+     "effort": null,
+     "tokens": 2048,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "multilingual",
+     "subtype": "raw",
+     "kind": "raw",
+     "source_id": "wikipedia/20231101.de/265",
+     "dataset": "wikimedia/wikipedia:20231101.de",
+     "effort": null,
+     "tokens": 2048,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "multilingual",
+     "subtype": "raw",
+     "kind": "raw",
+     "source_id": "wikipedia/20231101.es/253",
+     "dataset": "wikimedia/wikipedia:20231101.es",
+     "effort": null,
+     "tokens": 2048,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "multilingual",
+     "subtype": "raw",
+     "kind": "raw",
+     "source_id": "wikipedia/20231101.fr/2812830",
+     "dataset": "wikimedia/wikipedia:20231101.fr",
+     "effort": null,
+     "tokens": 2048,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "multilingual",
+     "subtype": "raw",
+     "kind": "raw",
+     "source_id": "wikipedia/20231101.fr/3705977",
+     "dataset": "wikimedia/wikipedia:20231101.fr",
+     "effort": null,
+     "tokens": 2048,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "multilingual",
+     "subtype": "raw",
+     "kind": "raw",
+     "source_id": "wikipedia/20231101.fr/8133811",
+     "dataset": "wikimedia/wikipedia:20231101.fr",
+     "effort": null,
+     "tokens": 2048,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "multilingual",
+     "subtype": "raw",
+     "kind": "raw",
+     "source_id": "wikipedia/20231101.fr/899000",
+     "dataset": "wikimedia/wikipedia:20231101.fr",
+     "effort": null,
+     "tokens": 2048,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "multilingual",
+     "subtype": "raw",
+     "kind": "raw",
+     "source_id": "wikipedia/20231101.hi/3445",
+     "dataset": "wikimedia/wikipedia:20231101.hi",
+     "effort": null,
+     "tokens": 2048,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "multilingual",
+     "subtype": "raw",
+     "kind": "raw",
+     "source_id": "wikipedia/20231101.it/609876",
+     "dataset": "wikimedia/wikipedia:20231101.it",
+     "effort": null,
+     "tokens": 2048,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "multilingual",
+     "subtype": "raw",
+     "kind": "raw",
+     "source_id": "wikipedia/20231101.ja/2001578",
+     "dataset": "wikimedia/wikipedia:20231101.ja",
+     "effort": null,
+     "tokens": 2048,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "multilingual",
+     "subtype": "raw",
+     "kind": "raw",
+     "source_id": "wikipedia/20231101.ko/284",
+     "dataset": "wikimedia/wikipedia:20231101.ko",
+     "effort": null,
+     "tokens": 2048,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "multilingual",
+     "subtype": "raw",
+     "kind": "raw",
+     "source_id": "wikipedia/20231101.nl/191",
+     "dataset": "wikimedia/wikipedia:20231101.nl",
+     "effort": null,
+     "tokens": 2048,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "multilingual",
+     "subtype": "raw",
+     "kind": "raw",
+     "source_id": "wikipedia/20231101.pt/803",
+     "dataset": "wikimedia/wikipedia:20231101.pt",
+     "effort": null,
+     "tokens": 2048,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "multilingual",
+     "subtype": "raw",
+     "kind": "raw",
+     "source_id": "wikipedia/20231101.ru/743328",
+     "dataset": "wikimedia/wikipedia:20231101.ru",
+     "effort": null,
+     "tokens": 2048,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "multilingual",
+     "subtype": "raw",
+     "kind": "raw",
+     "source_id": "wikipedia/20231101.tr/2240",
+     "dataset": "wikimedia/wikipedia:20231101.tr",
+     "effort": null,
+     "tokens": 2048,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "multilingual",
+     "subtype": "raw",
+     "kind": "raw",
+     "source_id": "wikipedia/20231101.zh/518",
+     "dataset": "wikimedia/wikipedia:20231101.zh",
+     "effort": null,
+     "tokens": 2048,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "reasoning",
+     "subtype": "openthoughts",
+     "kind": "teacher_generated",
+     "source_id": "openthoughts/0",
+     "dataset": "open-thoughts/OpenThoughts-114k",
+     "effort": "high",
+     "tokens": 1086,
+     "truncated": null,
+     "rounds": 1
+    },
+    {
+     "domain": "reasoning",
+     "subtype": "openthoughts",
+     "kind": "teacher_generated",
+     "source_id": "openthoughts/148",
+     "dataset": "open-thoughts/OpenThoughts-114k",
+     "effort": "high",
+     "tokens": 1286,
+     "truncated": null,
+     "rounds": 1
+    },
+    {
+     "domain": "reasoning",
+     "subtype": "openthoughts",
+     "kind": "teacher_generated",
+     "source_id": "openthoughts/185",
+     "dataset": "open-thoughts/OpenThoughts-114k",
+     "effort": "xhigh",
+     "tokens": 1975,
+     "truncated": "think",
+     "rounds": 1
+    },
+    {
+     "domain": "reasoning",
+     "subtype": "openthoughts",
+     "kind": "teacher_generated",
+     "source_id": "openthoughts/222",
+     "dataset": "open-thoughts/OpenThoughts-114k",
+     "effort": "low",
+     "tokens": 1832,
+     "truncated": null,
+     "rounds": 1
+    },
+    {
+     "domain": "reasoning",
+     "subtype": "openthoughts",
+     "kind": "teacher_generated",
+     "source_id": "openthoughts/259",
+     "dataset": "open-thoughts/OpenThoughts-114k",
+     "effort": "high",
+     "tokens": 1928,
+     "truncated": "think",
+     "rounds": 1
+    },
+    {
+     "domain": "reasoning",
+     "subtype": "openthoughts",
+     "kind": "teacher_generated",
+     "source_id": "openthoughts/296",
+     "dataset": "open-thoughts/OpenThoughts-114k",
+     "effort": "xhigh",
+     "tokens": 1959,
+     "truncated": "think",
+     "rounds": 1
+    },
+    {
+     "domain": "reasoning",
+     "subtype": "openthoughts",
+     "kind": "teacher_generated",
+     "source_id": "openthoughts/333",
+     "dataset": "open-thoughts/OpenThoughts-114k",
+     "effort": "low",
+     "tokens": 1168,
+     "truncated": null,
+     "rounds": 1
+    },
+    {
+     "domain": "reasoning",
+     "subtype": "openthoughts",
+     "kind": "teacher_generated",
+     "source_id": "openthoughts/37",
+     "dataset": "open-thoughts/OpenThoughts-114k",
+     "effort": "xhigh",
+     "tokens": 1650,
+     "truncated": null,
+     "rounds": 1
+    },
+    {
+     "domain": "reasoning",
+     "subtype": "openthoughts",
+     "kind": "teacher_generated",
+     "source_id": "openthoughts/370",
+     "dataset": "open-thoughts/OpenThoughts-114k",
+     "effort": "high",
+     "tokens": 1372,
+     "truncated": null,
+     "rounds": 1
+    },
+    {
+     "domain": "reasoning",
+     "subtype": "openthoughts",
+     "kind": "teacher_generated",
+     "source_id": "openthoughts/407",
+     "dataset": "open-thoughts/OpenThoughts-114k",
+     "effort": "xhigh",
+     "tokens": 1459,
+     "truncated": null,
+     "rounds": 1
+    },
+    {
+     "domain": "reasoning",
+     "subtype": "openthoughts",
+     "kind": "teacher_generated",
+     "source_id": "openthoughts/444",
+     "dataset": "open-thoughts/OpenThoughts-114k",
+     "effort": "low",
+     "tokens": 539,
+     "truncated": null,
+     "rounds": 1
+    },
+    {
+     "domain": "reasoning",
+     "subtype": "openthoughts",
+     "kind": "teacher_generated",
+     "source_id": "openthoughts/74",
+     "dataset": "open-thoughts/OpenThoughts-114k",
+     "effort": "low",
+     "tokens": 753,
+     "truncated": null,
+     "rounds": 1
+    }
+   ]
+  },
+  "conf": {
+   "windows": 154,
+   "tokens": 499199,
+   "sha256": "6c14812ac0d29654bbd83f48fa2c949bf1d7253f90d9769cb1fa6b682cd2eb54",
+   "by_domain": {
+    "agentic": {
+     "windows": 70,
+     "tokens": 315336,
+     "scored": 315196,
+     "subtypes": {
+      "glaive": 6,
+      "glaive_gen": 4,
+      "many_tools": 4,
+      "openhands": 7,
+      "openhands_long": 3,
+      "sim_code": 7,
+      "sim_code_long": 3,
+      "sim_search": 6,
+      "swesmith": 9,
+      "swesmith_long": 3,
+      "toolace": 10,
+      "toolace_gen": 8
+     },
+     "segments": {
+      "raw": 0,
+      "model_text": 12775,
+      "model_thinking": 2248,
+      "model_tool_call": 23596,
+      "user": 28787,
+      "tools_decl": 52438,
+      "tool_response": 187036,
+      "system": 1785,
+      "special": 6531
+     },
+     "written": 39982,
+     "kinds": {
+      "existing": 38,
+      "teacher_generated": 32
+     }
+    },
+    "code": {
+     "windows": 12,
+     "tokens": 24576,
+     "scored": 21492,
+     "subtypes": {
+      "raw": 12
+     },
+     "segments": {
+      "raw": 21492,
+      "model_text": 0,
+      "model_thinking": 0,
+      "model_tool_call": 0,
+      "user": 0,
+      "tools_decl": 0,
+      "tool_response": 0,
+      "system": 0,
+      "special": 0
+     },
+     "written": 0,
+     "kinds": {
+      "raw": 12
+     }
+    },
+    "conversation": {
+     "windows": 20,
+     "tokens": 22760,
+     "scored": 22720,
+     "subtypes": {
+      "ultrachat": 12,
+      "ultrachat_gen": 8
+     },
+     "segments": {
+      "raw": 0,
+      "model_text": 15120,
+      "model_thinking": 2505,
+      "model_tool_call": 0,
+      "user": 4335,
+      "tools_decl": 0,
+      "tool_response": 0,
+      "system": 160,
+      "special": 600
+     },
+     "written": 17693,
+     "kinds": {
+      "existing": 12,
+      "teacher_generated": 8
+     }
+    },
+    "encyclopedic": {
+     "windows": 10,
+     "tokens": 20480,
+     "scored": 17910,
+     "subtypes": {
+      "raw": 10
+     },
+     "segments": {
+      "raw": 17910,
+      "model_text": 0,
+      "model_thinking": 0,
+      "model_tool_call": 0,
+      "user": 0,
+      "tools_decl": 0,
+      "tool_response": 0,
+      "system": 0,
+      "special": 0
+     },
+     "written": 0,
+     "kinds": {
+      "raw": 10
+     }
+    },
+    "long": {
+     "windows": 4,
+     "tokens": 49152,
+     "scored": 16380,
+     "subtypes": {
+      "raw": 4
+     },
+     "segments": {
+      "raw": 16380,
+      "model_text": 0,
+      "model_thinking": 0,
+      "model_tool_call": 0,
+      "user": 0,
+      "tools_decl": 0,
+      "tool_response": 0,
+      "system": 0,
+      "special": 0
+     },
+     "written": 0,
+     "kinds": {
+      "raw": 4
+     }
+    },
+    "math": {
+     "windows": 10,
+     "tokens": 20480,
+     "scored": 17910,
+     "subtypes": {
+      "raw": 10
+     },
+     "segments": {
+      "raw": 17910,
+      "model_text": 0,
+      "model_thinking": 0,
+      "model_tool_call": 0,
+      "user": 0,
+      "tools_decl": 0,
+      "tool_response": 0,
+      "system": 0,
+      "special": 0
+     },
+     "written": 0,
+     "kinds": {
+      "raw": 10
+     }
+    },
+    "multilingual": {
+     "windows": 16,
+     "tokens": 32768,
+     "scored": 28656,
+     "subtypes": {
+      "raw": 16
+     },
+     "segments": {
+      "raw": 28656,
+      "model_text": 0,
+      "model_thinking": 0,
+      "model_tool_call": 0,
+      "user": 0,
+      "tools_decl": 0,
+      "tool_response": 0,
+      "system": 0,
+      "special": 0
+     },
+     "written": 0,
+     "kinds": {
+      "raw": 16
+     }
+    },
+    "reasoning": {
+     "windows": 12,
+     "tokens": 13647,
+     "scored": 13623,
+     "subtypes": {
+      "openthoughts": 12
+     },
+     "segments": {
+      "raw": 0,
+      "model_text": 2991,
+      "model_thinking": 6044,
+      "model_tool_call": 0,
+      "user": 4308,
+      "tools_decl": 0,
+      "tool_response": 0,
+      "system": 100,
+      "special": 180
+     },
+     "written": 9059,
+     "kinds": {
+      "teacher_generated": 12
+     }
+    }
+   },
+   "windows_list": [
+    {
+     "domain": "agentic",
+     "subtype": "glaive",
+     "kind": "existing",
+     "source_id": "glaive/3001",
+     "dataset": "glaiveai/glaive-function-calling-v2",
+     "effort": "off",
+     "tokens": 423,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "agentic",
+     "subtype": "glaive",
+     "kind": "existing",
+     "source_id": "glaive/3002",
+     "dataset": "glaiveai/glaive-function-calling-v2",
+     "effort": "high",
+     "tokens": 460,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "agentic",
+     "subtype": "glaive",
+     "kind": "existing",
+     "source_id": "glaive/3003",
+     "dataset": "glaiveai/glaive-function-calling-v2",
+     "effort": "off",
+     "tokens": 386,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "agentic",
+     "subtype": "glaive",
+     "kind": "existing",
+     "source_id": "glaive/3005",
+     "dataset": "glaiveai/glaive-function-calling-v2",
+     "effort": "high",
+     "tokens": 412,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "agentic",
+     "subtype": "glaive",
+     "kind": "existing",
+     "source_id": "glaive/3008",
+     "dataset": "glaiveai/glaive-function-calling-v2",
+     "effort": "off",
+     "tokens": 446,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "agentic",
+     "subtype": "glaive",
+     "kind": "existing",
+     "source_id": "glaive/3010",
+     "dataset": "glaiveai/glaive-function-calling-v2",
+     "effort": "high",
+     "tokens": 529,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "agentic",
+     "subtype": "glaive_gen",
+     "kind": "teacher_generated",
+     "source_id": "glaive/9001",
+     "dataset": "glaiveai/glaive-function-calling-v2",
+     "effort": "low",
+     "tokens": 900,
+     "truncated": null,
+     "rounds": 4
+    },
+    {
+     "domain": "agentic",
+     "subtype": "glaive_gen",
+     "kind": "teacher_generated",
+     "source_id": "glaive/9002",
+     "dataset": "glaiveai/glaive-function-calling-v2",
+     "effort": "high",
+     "tokens": 550,
+     "truncated": null,
+     "rounds": 3
+    },
+    {
+     "domain": "agentic",
+     "subtype": "glaive_gen",
+     "kind": "teacher_generated",
+     "source_id": "glaive/9004",
+     "dataset": "glaiveai/glaive-function-calling-v2",
+     "effort": "off",
+     "tokens": 401,
+     "truncated": null,
+     "rounds": 2
+    },
+    {
+     "domain": "agentic",
+     "subtype": "glaive_gen",
+     "kind": "teacher_generated",
+     "source_id": "glaive/9006",
+     "dataset": "glaiveai/glaive-function-calling-v2",
+     "effort": "low",
+     "tokens": 668,
+     "truncated": null,
+     "rounds": 3
+    },
+    {
+     "domain": "agentic",
+     "subtype": "many_tools",
+     "kind": "teacher_generated",
+     "source_id": "toolace/1408",
+     "dataset": "Team-ACE/ToolACE",
+     "effort": "high",
+     "tokens": 5633,
+     "truncated": null,
+     "rounds": 3
+    },
+    {
+     "domain": "agentic",
+     "subtype": "many_tools",
+     "kind": "teacher_generated",
+     "source_id": "toolace/1409",
+     "dataset": "Team-ACE/ToolACE",
+     "effort": "off",
+     "tokens": 5111,
+     "truncated": null,
+     "rounds": 4
+    },
+    {
+     "domain": "agentic",
+     "subtype": "many_tools",
+     "kind": "teacher_generated",
+     "source_id": "toolace/1410",
+     "dataset": "Team-ACE/ToolACE",
+     "effort": "low",
+     "tokens": 4382,
+     "truncated": null,
+     "rounds": 3
+    },
+    {
+     "domain": "agentic",
+     "subtype": "many_tools",
+     "kind": "teacher_generated",
+     "source_id": "toolace/1411",
+     "dataset": "Team-ACE/ToolACE",
+     "effort": "high",
+     "tokens": 5187,
+     "truncated": null,
+     "rounds": 2
+    },
+    {
+     "domain": "agentic",
+     "subtype": "openhands",
+     "kind": "existing",
+     "source_id": "openhands/108",
+     "dataset": "SWE-Gym/OpenHands-Sampled-Trajectories",
+     "effort": "off",
+     "tokens": 7900,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "agentic",
+     "subtype": "openhands",
+     "kind": "existing",
+     "source_id": "openhands/180",
+     "dataset": "SWE-Gym/OpenHands-Sampled-Trajectories",
+     "effort": "high",
+     "tokens": 8150,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "agentic",
+     "subtype": "openhands",
+     "kind": "existing",
+     "source_id": "openhands/35",
+     "dataset": "SWE-Gym/OpenHands-Sampled-Trajectories",
+     "effort": "high",
+     "tokens": 2905,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "agentic",
+     "subtype": "openhands",
+     "kind": "existing",
+     "source_id": "openhands/45",
+     "dataset": "SWE-Gym/OpenHands-Sampled-Trajectories",
+     "effort": "off",
+     "tokens": 3073,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "agentic",
+     "subtype": "openhands",
+     "kind": "existing",
+     "source_id": "openhands/79",
+     "dataset": "SWE-Gym/OpenHands-Sampled-Trajectories",
+     "effort": "off",
+     "tokens": 2957,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "agentic",
+     "subtype": "openhands",
+     "kind": "existing",
+     "source_id": "openhands/81",
+     "dataset": "SWE-Gym/OpenHands-Sampled-Trajectories",
+     "effort": "high",
+     "tokens": 6696,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "agentic",
+     "subtype": "openhands",
+     "kind": "existing",
+     "source_id": "openhands/85",
+     "dataset": "SWE-Gym/OpenHands-Sampled-Trajectories",
+     "effort": "off",
+     "tokens": 4918,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "agentic",
+     "subtype": "openhands_long",
+     "kind": "existing",
+     "source_id": "openhands/107",
+     "dataset": "SWE-Gym/OpenHands-Sampled-Trajectories",
+     "effort": "high",
+     "tokens": 12217,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "agentic",
+     "subtype": "openhands_long",
+     "kind": "existing",
+     "source_id": "openhands/26",
+     "dataset": "SWE-Gym/OpenHands-Sampled-Trajectories",
+     "effort": "off",
+     "tokens": 12239,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "agentic",
+     "subtype": "openhands_long",
+     "kind": "existing",
+     "source_id": "openhands/46",
+     "dataset": "SWE-Gym/OpenHands-Sampled-Trajectories",
+     "effort": "high",
+     "tokens": 11691,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "agentic",
+     "subtype": "sim_code",
+     "kind": "teacher_generated",
+     "source_id": "sim-code/2e2860f15c9c",
+     "dataset": "codeparrot/codeparrot-clean (outils simulés)",
+     "effort": "high",
+     "tokens": 7947,
+     "truncated": null,
+     "rounds": 6
+    },
+    {
+     "domain": "agentic",
+     "subtype": "sim_code",
+     "kind": "teacher_generated",
+     "source_id": "sim-code/588476737000",
+     "dataset": "codeparrot/codeparrot-clean (outils simulés)",
+     "effort": "low",
+     "tokens": 1732,
+     "truncated": null,
+     "rounds": 3
+    },
+    {
+     "domain": "agentic",
+     "subtype": "sim_code",
+     "kind": "teacher_generated",
+     "source_id": "sim-code/9e72a2a98e30",
+     "dataset": "codeparrot/codeparrot-clean (outils simulés)",
+     "effort": "high",
+     "tokens": 3266,
+     "truncated": null,
+     "rounds": 6
+    },
+    {
+     "domain": "agentic",
+     "subtype": "sim_code",
+     "kind": "teacher_generated",
+     "source_id": "sim-code/aa307b1df665",
+     "dataset": "codeparrot/codeparrot-clean (outils simulés)",
+     "effort": "off",
+     "tokens": 2175,
+     "truncated": null,
+     "rounds": 6
+    },
+    {
+     "domain": "agentic",
+     "subtype": "sim_code",
+     "kind": "teacher_generated",
+     "source_id": "sim-code/aebaf8ad3e5b",
+     "dataset": "codeparrot/codeparrot-clean (outils simulés)",
+     "effort": "off",
+     "tokens": 9976,
+     "truncated": null,
+     "rounds": 6
+    },
+    {
+     "domain": "agentic",
+     "subtype": "sim_code",
+     "kind": "teacher_generated",
+     "source_id": "sim-code/f8bed1b106fc",
+     "dataset": "codeparrot/codeparrot-clean (outils simulés)",
+     "effort": "off",
+     "tokens": 5749,
+     "truncated": null,
+     "rounds": 6
+    },
+    {
+     "domain": "agentic",
+     "subtype": "sim_code",
+     "kind": "teacher_generated",
+     "source_id": "sim-code/f9091cd9a442",
+     "dataset": "codeparrot/codeparrot-clean (outils simulés)",
+     "effort": "low",
+     "tokens": 2729,
+     "truncated": null,
+     "rounds": 6
+    },
+    {
+     "domain": "agentic",
+     "subtype": "sim_code_long",
+     "kind": "teacher_generated",
+     "source_id": "sim-code/959491822365",
+     "dataset": "codeparrot/codeparrot-clean (outils simulés)",
+     "effort": "low",
+     "tokens": 8965,
+     "truncated": null,
+     "rounds": 4
+    },
+    {
+     "domain": "agentic",
+     "subtype": "sim_code_long",
+     "kind": "teacher_generated",
+     "source_id": "sim-code/cc2564268aa4",
+     "dataset": "codeparrot/codeparrot-clean (outils simulés)",
+     "effort": "off",
+     "tokens": 11347,
+     "truncated": null,
+     "rounds": 2
+    },
+    {
+     "domain": "agentic",
+     "subtype": "sim_code_long",
+     "kind": "teacher_generated",
+     "source_id": "sim-code/f6fcfa99f916",
+     "dataset": "codeparrot/codeparrot-clean (outils simulés)",
+     "effort": "high",
+     "tokens": 10965,
+     "truncated": null,
+     "rounds": 2
+    },
+    {
+     "domain": "agentic",
+     "subtype": "sim_search",
+     "kind": "teacher_generated",
+     "source_id": "sim-search/2bbdba6586e2",
+     "dataset": "wikimedia/wikipedia:20231101.en (outils simulés)",
+     "effort": "high",
+     "tokens": 4562,
+     "truncated": "max_new",
+     "rounds": 3
+    },
+    {
+     "domain": "agentic",
+     "subtype": "sim_search",
+     "kind": "teacher_generated",
+     "source_id": "sim-search/45cc935b3de5",
+     "dataset": "wikimedia/wikipedia:20231101.en (outils simulés)",
+     "effort": "low",
+     "tokens": 3540,
+     "truncated": null,
+     "rounds": 3
+    },
+    {
+     "domain": "agentic",
+     "subtype": "sim_search",
+     "kind": "teacher_generated",
+     "source_id": "sim-search/6d15b64a965a",
+     "dataset": "wikimedia/wikipedia:20231101.en (outils simulés)",
+     "effort": "off",
+     "tokens": 5517,
+     "truncated": null,
+     "rounds": 3
+    },
+    {
+     "domain": "agentic",
+     "subtype": "sim_search",
+     "kind": "teacher_generated",
+     "source_id": "sim-search/cfd1ec578250",
+     "dataset": "wikimedia/wikipedia:20231101.en (outils simulés)",
+     "effort": "high",
+     "tokens": 4889,
+     "truncated": null,
+     "rounds": 5
+    },
+    {
+     "domain": "agentic",
+     "subtype": "sim_search",
+     "kind": "teacher_generated",
+     "source_id": "sim-search/db421c9ecec6",
+     "dataset": "wikimedia/wikipedia:20231101.en (outils simulés)",
+     "effort": "off",
+     "tokens": 4760,
+     "truncated": "max_new",
+     "rounds": 3
+    },
+    {
+     "domain": "agentic",
+     "subtype": "sim_search",
+     "kind": "teacher_generated",
+     "source_id": "sim-search/e2eadf058d18",
+     "dataset": "wikimedia/wikipedia:20231101.en (outils simulés)",
+     "effort": "low",
+     "tokens": 4145,
+     "truncated": null,
+     "rounds": 4
+    },
+    {
+     "domain": "agentic",
+     "subtype": "swesmith",
+     "kind": "existing",
+     "source_id": "swesmith/14",
+     "dataset": "SWE-bench/SWE-smith-trajectories",
+     "effort": "off",
+     "tokens": 8136,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "agentic",
+     "subtype": "swesmith",
+     "kind": "existing",
+     "source_id": "swesmith/15",
+     "dataset": "SWE-bench/SWE-smith-trajectories",
+     "effort": "high",
+     "tokens": 7901,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "agentic",
+     "subtype": "swesmith",
+     "kind": "existing",
+     "source_id": "swesmith/17",
+     "dataset": "SWE-bench/SWE-smith-trajectories",
+     "effort": "off",
+     "tokens": 8113,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "agentic",
+     "subtype": "swesmith",
+     "kind": "existing",
+     "source_id": "swesmith/18",
+     "dataset": "SWE-bench/SWE-smith-trajectories",
+     "effort": "high",
+     "tokens": 8037,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "agentic",
+     "subtype": "swesmith",
+     "kind": "existing",
+     "source_id": "swesmith/30",
+     "dataset": "SWE-bench/SWE-smith-trajectories",
+     "effort": "off",
+     "tokens": 8116,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "agentic",
+     "subtype": "swesmith",
+     "kind": "existing",
+     "source_id": "swesmith/31",
+     "dataset": "SWE-bench/SWE-smith-trajectories",
+     "effort": "high",
+     "tokens": 7782,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "agentic",
+     "subtype": "swesmith",
+     "kind": "existing",
+     "source_id": "swesmith/36",
+     "dataset": "SWE-bench/SWE-smith-trajectories",
+     "effort": "off",
+     "tokens": 8185,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "agentic",
+     "subtype": "swesmith",
+     "kind": "existing",
+     "source_id": "swesmith/43",
+     "dataset": "SWE-bench/SWE-smith-trajectories",
+     "effort": "high",
+     "tokens": 7915,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "agentic",
+     "subtype": "swesmith",
+     "kind": "existing",
+     "source_id": "swesmith/9",
+     "dataset": "SWE-bench/SWE-smith-trajectories",
+     "effort": "off",
+     "tokens": 6911,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "agentic",
+     "subtype": "swesmith_long",
+     "kind": "existing",
+     "source_id": "swesmith/1",
+     "dataset": "SWE-bench/SWE-smith-trajectories",
+     "effort": "off",
+     "tokens": 11262,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "agentic",
+     "subtype": "swesmith_long",
+     "kind": "existing",
+     "source_id": "swesmith/10",
+     "dataset": "SWE-bench/SWE-smith-trajectories",
+     "effort": "high",
+     "tokens": 11109,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "agentic",
+     "subtype": "swesmith_long",
+     "kind": "existing",
+     "source_id": "swesmith/3",
+     "dataset": "SWE-bench/SWE-smith-trajectories",
+     "effort": "high",
+     "tokens": 11837,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "agentic",
+     "subtype": "toolace",
+     "kind": "existing",
+     "source_id": "toolace/500",
+     "dataset": "Team-ACE/ToolACE",
+     "effort": "off",
+     "tokens": 1508,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "agentic",
+     "subtype": "toolace",
+     "kind": "existing",
+     "source_id": "toolace/501",
+     "dataset": "Team-ACE/ToolACE",
+     "effort": "high",
+     "tokens": 818,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "agentic",
+     "subtype": "toolace",
+     "kind": "existing",
+     "source_id": "toolace/502",
+     "dataset": "Team-ACE/ToolACE",
+     "effort": "off",
+     "tokens": 1031,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "agentic",
+     "subtype": "toolace",
+     "kind": "existing",
+     "source_id": "toolace/503",
+     "dataset": "Team-ACE/ToolACE",
+     "effort": "high",
+     "tokens": 883,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "agentic",
+     "subtype": "toolace",
+     "kind": "existing",
+     "source_id": "toolace/504",
+     "dataset": "Team-ACE/ToolACE",
+     "effort": "off",
+     "tokens": 695,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "agentic",
+     "subtype": "toolace",
+     "kind": "existing",
+     "source_id": "toolace/505",
+     "dataset": "Team-ACE/ToolACE",
+     "effort": "high",
+     "tokens": 1244,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "agentic",
+     "subtype": "toolace",
+     "kind": "existing",
+     "source_id": "toolace/506",
+     "dataset": "Team-ACE/ToolACE",
+     "effort": "off",
+     "tokens": 912,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "agentic",
+     "subtype": "toolace",
+     "kind": "existing",
+     "source_id": "toolace/508",
+     "dataset": "Team-ACE/ToolACE",
+     "effort": "high",
+     "tokens": 1085,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "agentic",
+     "subtype": "toolace",
+     "kind": "existing",
+     "source_id": "toolace/509",
+     "dataset": "Team-ACE/ToolACE",
+     "effort": "off",
+     "tokens": 571,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "agentic",
+     "subtype": "toolace",
+     "kind": "existing",
+     "source_id": "toolace/510",
+     "dataset": "Team-ACE/ToolACE",
+     "effort": "high",
+     "tokens": 1277,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "agentic",
+     "subtype": "toolace_gen",
+     "kind": "teacher_generated",
+     "source_id": "toolace/1400",
+     "dataset": "Team-ACE/ToolACE",
+     "effort": "off",
+     "tokens": 1220,
+     "truncated": null,
+     "rounds": 4
+    },
+    {
+     "domain": "agentic",
+     "subtype": "toolace_gen",
+     "kind": "teacher_generated",
+     "source_id": "toolace/1401",
+     "dataset": "Team-ACE/ToolACE",
+     "effort": "low",
+     "tokens": 2679,
+     "truncated": null,
+     "rounds": 3
+    },
+    {
+     "domain": "agentic",
+     "subtype": "toolace_gen",
+     "kind": "teacher_generated",
+     "source_id": "toolace/1402",
+     "dataset": "Team-ACE/ToolACE",
+     "effort": "high",
+     "tokens": 1080,
+     "truncated": "think",
+     "rounds": 1
+    },
+    {
+     "domain": "agentic",
+     "subtype": "toolace_gen",
+     "kind": "teacher_generated",
+     "source_id": "toolace/1403",
+     "dataset": "Team-ACE/ToolACE",
+     "effort": "off",
+     "tokens": 1357,
+     "truncated": null,
+     "rounds": 2
+    },
+    {
+     "domain": "agentic",
+     "subtype": "toolace_gen",
+     "kind": "teacher_generated",
+     "source_id": "toolace/1404",
+     "dataset": "Team-ACE/ToolACE",
+     "effort": "low",
+     "tokens": 1130,
+     "truncated": null,
+     "rounds": 2
+    },
+    {
+     "domain": "agentic",
+     "subtype": "toolace_gen",
+     "kind": "teacher_generated",
+     "source_id": "toolace/1405",
+     "dataset": "Team-ACE/ToolACE",
+     "effort": "high",
+     "tokens": 579,
+     "truncated": "max_new",
+     "rounds": 1
+    },
+    {
+     "domain": "agentic",
+     "subtype": "toolace_gen",
+     "kind": "teacher_generated",
+     "source_id": "toolace/1406",
+     "dataset": "Team-ACE/ToolACE",
+     "effort": "off",
+     "tokens": 950,
+     "truncated": null,
+     "rounds": 3
+    },
+    {
+     "domain": "agentic",
+     "subtype": "toolace_gen",
+     "kind": "teacher_generated",
+     "source_id": "toolace/1407",
+     "dataset": "Team-ACE/ToolACE",
+     "effort": "low",
+     "tokens": 515,
+     "truncated": null,
+     "rounds": 2
+    },
+    {
+     "domain": "code",
+     "subtype": "raw",
+     "kind": "raw",
+     "source_id": "codeparrot-clean/6003",
+     "dataset": "codeparrot/codeparrot-clean",
+     "effort": null,
+     "tokens": 2048,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "code",
+     "subtype": "raw",
+     "kind": "raw",
+     "source_id": "codeparrot-clean/6010",
+     "dataset": "codeparrot/codeparrot-clean",
+     "effort": null,
+     "tokens": 2048,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "code",
+     "subtype": "raw",
+     "kind": "raw",
+     "source_id": "codeparrot-clean/6012",
+     "dataset": "codeparrot/codeparrot-clean",
+     "effort": null,
+     "tokens": 2048,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "code",
+     "subtype": "raw",
+     "kind": "raw",
+     "source_id": "codeparrot-clean/6013",
+     "dataset": "codeparrot/codeparrot-clean",
+     "effort": null,
+     "tokens": 2048,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "code",
+     "subtype": "raw",
+     "kind": "raw",
+     "source_id": "local:/usr/include/linux/dcbnl.h",
+     "dataset": "local",
+     "effort": null,
+     "tokens": 2048,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "code",
+     "subtype": "raw",
+     "kind": "raw",
+     "source_id": "local:/usr/lib/x86_64-linux-gnu/perl/5.38.2/CORE/charclass_invlists.h",
+     "dataset": "local",
+     "effort": null,
+     "tokens": 2048,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "code",
+     "subtype": "raw",
+     "kind": "raw",
+     "source_id": "local:/usr/local/cuda-12/targets/x86_64-linux/include/cooperative_groups.h",
+     "dataset": "local",
+     "effort": null,
+     "tokens": 2048,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "code",
+     "subtype": "raw",
+     "kind": "raw",
+     "source_id": "local:/usr/local/cuda/compute-sanitizer/docs/_static/underscore.js",
+     "dataset": "local",
+     "effort": null,
+     "tokens": 2048,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "code",
+     "subtype": "raw",
+     "kind": "raw",
+     "source_id": "local:/usr/local/lib/python3.12/dist-packages/notebook/static/5876.25a2e65f23831b68.js",
+     "dataset": "local",
+     "effort": null,
+     "tokens": 2048,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "code",
+     "subtype": "raw",
+     "kind": "raw",
+     "source_id": "the-stack-rust-clean/3002",
+     "dataset": "ammarnasr/the-stack-rust-clean",
+     "effort": null,
+     "tokens": 2048,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "code",
+     "subtype": "raw",
+     "kind": "raw",
+     "source_id": "the-stack-rust-clean/3006",
+     "dataset": "ammarnasr/the-stack-rust-clean",
+     "effort": null,
+     "tokens": 2048,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "code",
+     "subtype": "raw",
+     "kind": "raw",
+     "source_id": "the-stack-rust-clean/3009",
+     "dataset": "ammarnasr/the-stack-rust-clean",
+     "effort": null,
+     "tokens": 2048,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "conversation",
+     "subtype": "ultrachat",
+     "kind": "existing",
+     "source_id": "ultrachat/test_sft/08baf4a15bf8841413c53d62edca63154fdd6969dca26aebc2372a6e57dfd7c2",
+     "dataset": "HuggingFaceH4/ultrachat_200k",
+     "effort": "off",
+     "tokens": 1070,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "conversation",
+     "subtype": "ultrachat",
+     "kind": "existing",
+     "source_id": "ultrachat/test_sft/18d585b3c543c26e71b4e83d0d3ae4408b331000c7333a07595b6df3d1b78bd7",
+     "dataset": "HuggingFaceH4/ultrachat_200k",
+     "effort": "high",
+     "tokens": 1214,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "conversation",
+     "subtype": "ultrachat",
+     "kind": "existing",
+     "source_id": "ultrachat/test_sft/53f46195f5b546bd79789f220e446deaf2e997cf8b918e8d104a3b9558165ec3",
+     "dataset": "HuggingFaceH4/ultrachat_200k",
+     "effort": "off",
+     "tokens": 952,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "conversation",
+     "subtype": "ultrachat",
+     "kind": "existing",
+     "source_id": "ultrachat/test_sft/5ba17b73e249d63ecddf29f8b2d7ab4975a6cd5d1cc95605d93d151563e38759",
+     "dataset": "HuggingFaceH4/ultrachat_200k",
+     "effort": "high",
+     "tokens": 1258,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "conversation",
+     "subtype": "ultrachat",
+     "kind": "existing",
+     "source_id": "ultrachat/test_sft/5dac3c072ba477af9ed0c71a31a806f307d7ea839a7977e3befa7d9b060d5bee",
+     "dataset": "HuggingFaceH4/ultrachat_200k",
+     "effort": "off",
+     "tokens": 1308,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "conversation",
+     "subtype": "ultrachat",
+     "kind": "existing",
+     "source_id": "ultrachat/test_sft/5f8d8dd54366681c4ac7fdcb69c2fe201d7a2e6a75f9b4a9d397c72217f6fe2b",
+     "dataset": "HuggingFaceH4/ultrachat_200k",
+     "effort": "off",
+     "tokens": 1242,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "conversation",
+     "subtype": "ultrachat",
+     "kind": "existing",
+     "source_id": "ultrachat/test_sft/6a411ec5ca984ad069bbf0a38143e5da68d4977f78feb36e2aa944d84807b20c",
+     "dataset": "HuggingFaceH4/ultrachat_200k",
+     "effort": "off",
+     "tokens": 2544,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "conversation",
+     "subtype": "ultrachat",
+     "kind": "existing",
+     "source_id": "ultrachat/test_sft/8b88568be6fca159d0b74daf6e96781291fcd268b7a8a6e904fc45408913aacf",
+     "dataset": "HuggingFaceH4/ultrachat_200k",
+     "effort": "high",
+     "tokens": 1874,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "conversation",
+     "subtype": "ultrachat",
+     "kind": "existing",
+     "source_id": "ultrachat/test_sft/af6afc098ff212e7cb2ef95a8da0cc8ecc4c205b9e5f6c5460a6593d683c7450",
+     "dataset": "HuggingFaceH4/ultrachat_200k",
+     "effort": "high",
+     "tokens": 1716,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "conversation",
+     "subtype": "ultrachat",
+     "kind": "existing",
+     "source_id": "ultrachat/test_sft/c24af8edd9821f36634c45ccedd850ef682a8b9b1e45d8af8697e09fb3f70c4a",
+     "dataset": "HuggingFaceH4/ultrachat_200k",
+     "effort": "off",
+     "tokens": 985,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "conversation",
+     "subtype": "ultrachat",
+     "kind": "existing",
+     "source_id": "ultrachat/test_sft/c927cc4f32ca752d9887acf519e295da71943dbb81eebd887d58909388e7f622",
+     "dataset": "HuggingFaceH4/ultrachat_200k",
+     "effort": "high",
+     "tokens": 1123,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "conversation",
+     "subtype": "ultrachat",
+     "kind": "existing",
+     "source_id": "ultrachat/test_sft/eedf84f9e787a8e80acc54d5cf2f6757e7ab464aab4aa5906b6b013ca08d2e2c",
+     "dataset": "HuggingFaceH4/ultrachat_200k",
+     "effort": "high",
+     "tokens": 969,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "conversation",
+     "subtype": "ultrachat_gen",
+     "kind": "teacher_generated",
+     "source_id": "ultrachat/test_sft/26afb4f9bffc82fbbfdcaa8f0eec0833780e411799dceed12d639c71ce08da25",
+     "dataset": "HuggingFaceH4/ultrachat_200k",
+     "effort": "off",
+     "tokens": 873,
+     "truncated": null,
+     "rounds": 1
+    },
+    {
+     "domain": "conversation",
+     "subtype": "ultrachat_gen",
+     "kind": "teacher_generated",
+     "source_id": "ultrachat/test_sft/333d0b2591e14672c723868d4b4538864a8f761590939978b68b40bfb2bbf14f",
+     "dataset": "HuggingFaceH4/ultrachat_200k",
+     "effort": "high",
+     "tokens": 896,
+     "truncated": "think",
+     "rounds": 1
+    },
+    {
+     "domain": "conversation",
+     "subtype": "ultrachat_gen",
+     "kind": "teacher_generated",
+     "source_id": "ultrachat/test_sft/a7d455bdc14741b56d8752a7fa806ee7593aea1c597dc7425334bfd90744e616",
+     "dataset": "HuggingFaceH4/ultrachat_200k",
+     "effort": "low",
+     "tokens": 894,
+     "truncated": "max_new",
+     "rounds": 1
+    },
+    {
+     "domain": "conversation",
+     "subtype": "ultrachat_gen",
+     "kind": "teacher_generated",
+     "source_id": "ultrachat/test_sft/d089d9db3769166616cbc6b5cce9f465b466fa6b93231c696381e435e5ea0030",
+     "dataset": "HuggingFaceH4/ultrachat_200k",
+     "effort": "low",
+     "tokens": 807,
+     "truncated": "max_new",
+     "rounds": 1
+    },
+    {
+     "domain": "conversation",
+     "subtype": "ultrachat_gen",
+     "kind": "teacher_generated",
+     "source_id": "ultrachat/test_sft/da663e7d72a11c67a692f985dfb3be631fec1b3f8550105739cd8508985b4b8a",
+     "dataset": "HuggingFaceH4/ultrachat_200k",
+     "effort": "low",
+     "tokens": 1200,
+     "truncated": null,
+     "rounds": 1
+    },
+    {
+     "domain": "conversation",
+     "subtype": "ultrachat_gen",
+     "kind": "teacher_generated",
+     "source_id": "ultrachat/test_sft/da754affe2f6586c3c611909ce68bbd42fba1fc9d09533cb441f3eb56c585121",
+     "dataset": "HuggingFaceH4/ultrachat_200k",
+     "effort": "off",
+     "tokens": 579,
+     "truncated": null,
+     "rounds": 1
+    },
+    {
+     "domain": "conversation",
+     "subtype": "ultrachat_gen",
+     "kind": "teacher_generated",
+     "source_id": "ultrachat/test_sft/e3633211b23c3526eb9bc6a8a74e7a9d070f16ec346bc67caececc4ff7b964d3",
+     "dataset": "HuggingFaceH4/ultrachat_200k",
+     "effort": "high",
+     "tokens": 855,
+     "truncated": "think",
+     "rounds": 1
+    },
+    {
+     "domain": "conversation",
+     "subtype": "ultrachat_gen",
+     "kind": "teacher_generated",
+     "source_id": "ultrachat/test_sft/ef5eeaed2806c8ed063787ba05c284ca6aaa7c38367cc14052136b1d8698f567",
+     "dataset": "HuggingFaceH4/ultrachat_200k",
+     "effort": "off",
+     "tokens": 401,
+     "truncated": null,
+     "rounds": 1
+    },
+    {
+     "domain": "encyclopedic",
+     "subtype": "raw",
+     "kind": "raw",
+     "source_id": "wikipedia/20231101.en/18636995",
+     "dataset": "wikimedia/wikipedia:20231101.en",
+     "effort": null,
+     "tokens": 2048,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "encyclopedic",
+     "subtype": "raw",
+     "kind": "raw",
+     "source_id": "wikipedia/20231101.en/2096531",
+     "dataset": "wikimedia/wikipedia:20231101.en",
+     "effort": null,
+     "tokens": 2048,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "encyclopedic",
+     "subtype": "raw",
+     "kind": "raw",
+     "source_id": "wikipedia/20231101.en/2096655",
+     "dataset": "wikimedia/wikipedia:20231101.en",
+     "effort": null,
+     "tokens": 2048,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "encyclopedic",
+     "subtype": "raw",
+     "kind": "raw",
+     "source_id": "wikipedia/20231101.en/28821362",
+     "dataset": "wikimedia/wikipedia:20231101.en",
+     "effort": null,
+     "tokens": 2048,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "encyclopedic",
+     "subtype": "raw",
+     "kind": "raw",
+     "source_id": "wikipedia/20231101.en/30872767",
+     "dataset": "wikimedia/wikipedia:20231101.en",
+     "effort": null,
+     "tokens": 2048,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "encyclopedic",
+     "subtype": "raw",
+     "kind": "raw",
+     "source_id": "wikipedia/20231101.en/30873053",
+     "dataset": "wikimedia/wikipedia:20231101.en",
+     "effort": null,
+     "tokens": 2048,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "encyclopedic",
+     "subtype": "raw",
+     "kind": "raw",
+     "source_id": "wikipedia/20231101.en/30873268",
+     "dataset": "wikimedia/wikipedia:20231101.en",
+     "effort": null,
+     "tokens": 2048,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "encyclopedic",
+     "subtype": "raw",
+     "kind": "raw",
+     "source_id": "wikipedia/20231101.en/5275684",
+     "dataset": "wikimedia/wikipedia:20231101.en",
+     "effort": null,
+     "tokens": 2048,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "encyclopedic",
+     "subtype": "raw",
+     "kind": "raw",
+     "source_id": "wikipedia/20231101.en/5275919",
+     "dataset": "wikimedia/wikipedia:20231101.en",
+     "effort": null,
+     "tokens": 2048,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "encyclopedic",
+     "subtype": "raw",
+     "kind": "raw",
+     "source_id": "wikipedia/20231101.en/64504979",
+     "dataset": "wikimedia/wikipedia:20231101.en",
+     "effort": null,
+     "tokens": 2048,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "long",
+     "subtype": "raw",
+     "kind": "raw",
+     "source_id": "pg19/test/50",
+     "dataset": "emozilla/pg19:test",
+     "effort": null,
+     "tokens": 12288,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "long",
+     "subtype": "raw",
+     "kind": "raw",
+     "source_id": "pg19/test/51",
+     "dataset": "emozilla/pg19:test",
+     "effort": null,
+     "tokens": 12288,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "long",
+     "subtype": "raw",
+     "kind": "raw",
+     "source_id": "pg19/test/53",
+     "dataset": "emozilla/pg19:test",
+     "effort": null,
+     "tokens": 12288,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "long",
+     "subtype": "raw",
+     "kind": "raw",
+     "source_id": "pg19/test/54",
+     "dataset": "emozilla/pg19:test",
+     "effort": null,
+     "tokens": 12288,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "math",
+     "subtype": "raw",
+     "kind": "raw",
+     "source_id": "hendrycks_math/test/pack:156060089772",
+     "dataset": "EleutherAI/hendrycks_math:test",
+     "effort": null,
+     "tokens": 2048,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "math",
+     "subtype": "raw",
+     "kind": "raw",
+     "source_id": "hendrycks_math/test/pack:4afcb1220b07",
+     "dataset": "EleutherAI/hendrycks_math:test",
+     "effort": null,
+     "tokens": 2048,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "math",
+     "subtype": "raw",
+     "kind": "raw",
+     "source_id": "hendrycks_math/test/pack:6e350726f0bf",
+     "dataset": "EleutherAI/hendrycks_math:test",
+     "effort": null,
+     "tokens": 2048,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "math",
+     "subtype": "raw",
+     "kind": "raw",
+     "source_id": "hendrycks_math/test/pack:8343e8d7ce2f",
+     "dataset": "EleutherAI/hendrycks_math:test",
+     "effort": null,
+     "tokens": 2048,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "math",
+     "subtype": "raw",
+     "kind": "raw",
+     "source_id": "hendrycks_math/test/pack:8df9578a39c8",
+     "dataset": "EleutherAI/hendrycks_math:test",
+     "effort": null,
+     "tokens": 2048,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "math",
+     "subtype": "raw",
+     "kind": "raw",
+     "source_id": "hendrycks_math/test/pack:95e56425d57f",
+     "dataset": "EleutherAI/hendrycks_math:test",
+     "effort": null,
+     "tokens": 2048,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "math",
+     "subtype": "raw",
+     "kind": "raw",
+     "source_id": "hendrycks_math/test/pack:9b51bf838db5",
+     "dataset": "EleutherAI/hendrycks_math:test",
+     "effort": null,
+     "tokens": 2048,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "math",
+     "subtype": "raw",
+     "kind": "raw",
+     "source_id": "hendrycks_math/test/pack:b07763a3c853",
+     "dataset": "EleutherAI/hendrycks_math:test",
+     "effort": null,
+     "tokens": 2048,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "math",
+     "subtype": "raw",
+     "kind": "raw",
+     "source_id": "hendrycks_math/test/pack:b6773b8a8228",
+     "dataset": "EleutherAI/hendrycks_math:test",
+     "effort": null,
+     "tokens": 2048,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "math",
+     "subtype": "raw",
+     "kind": "raw",
+     "source_id": "hendrycks_math/test/pack:c272df9c86da",
+     "dataset": "EleutherAI/hendrycks_math:test",
+     "effort": null,
+     "tokens": 2048,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "multilingual",
+     "subtype": "raw",
+     "kind": "raw",
+     "source_id": "wikipedia/20231101.ar/1692",
+     "dataset": "wikimedia/wikipedia:20231101.ar",
+     "effort": null,
+     "tokens": 2048,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "multilingual",
+     "subtype": "raw",
+     "kind": "raw",
+     "source_id": "wikipedia/20231101.de/260",
+     "dataset": "wikimedia/wikipedia:20231101.de",
+     "effort": null,
+     "tokens": 2048,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "multilingual",
+     "subtype": "raw",
+     "kind": "raw",
+     "source_id": "wikipedia/20231101.es/4514471",
+     "dataset": "wikimedia/wikipedia:20231101.es",
+     "effort": null,
+     "tokens": 2048,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "multilingual",
+     "subtype": "raw",
+     "kind": "raw",
+     "source_id": "wikipedia/20231101.fr/2813303",
+     "dataset": "wikimedia/wikipedia:20231101.fr",
+     "effort": null,
+     "tokens": 2048,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "multilingual",
+     "subtype": "raw",
+     "kind": "raw",
+     "source_id": "wikipedia/20231101.fr/7088127",
+     "dataset": "wikimedia/wikipedia:20231101.fr",
+     "effort": null,
+     "tokens": 2048,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "multilingual",
+     "subtype": "raw",
+     "kind": "raw",
+     "source_id": "wikipedia/20231101.fr/899046",
+     "dataset": "wikimedia/wikipedia:20231101.fr",
+     "effort": null,
+     "tokens": 2048,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "multilingual",
+     "subtype": "raw",
+     "kind": "raw",
+     "source_id": "wikipedia/20231101.fr/899114",
+     "dataset": "wikimedia/wikipedia:20231101.fr",
+     "effort": null,
+     "tokens": 2048,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "multilingual",
+     "subtype": "raw",
+     "kind": "raw",
+     "source_id": "wikipedia/20231101.hi/1764",
+     "dataset": "wikimedia/wikipedia:20231101.hi",
+     "effort": null,
+     "tokens": 2048,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "multilingual",
+     "subtype": "raw",
+     "kind": "raw",
+     "source_id": "wikipedia/20231101.it/259",
+     "dataset": "wikimedia/wikipedia:20231101.it",
+     "effort": null,
+     "tokens": 2048,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "multilingual",
+     "subtype": "raw",
+     "kind": "raw",
+     "source_id": "wikipedia/20231101.ja/296",
+     "dataset": "wikimedia/wikipedia:20231101.ja",
+     "effort": null,
+     "tokens": 2048,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "multilingual",
+     "subtype": "raw",
+     "kind": "raw",
+     "source_id": "wikipedia/20231101.ko/831",
+     "dataset": "wikimedia/wikipedia:20231101.ko",
+     "effort": null,
+     "tokens": 2048,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "multilingual",
+     "subtype": "raw",
+     "kind": "raw",
+     "source_id": "wikipedia/20231101.nl/160",
+     "dataset": "wikimedia/wikipedia:20231101.nl",
+     "effort": null,
+     "tokens": 2048,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "multilingual",
+     "subtype": "raw",
+     "kind": "raw",
+     "source_id": "wikipedia/20231101.pt/848",
+     "dataset": "wikimedia/wikipedia:20231101.pt",
+     "effort": null,
+     "tokens": 2048,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "multilingual",
+     "subtype": "raw",
+     "kind": "raw",
+     "source_id": "wikipedia/20231101.ru/743014",
+     "dataset": "wikimedia/wikipedia:20231101.ru",
+     "effort": null,
+     "tokens": 2048,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "multilingual",
+     "subtype": "raw",
+     "kind": "raw",
+     "source_id": "wikipedia/20231101.tr/1484",
+     "dataset": "wikimedia/wikipedia:20231101.tr",
+     "effort": null,
+     "tokens": 2048,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "multilingual",
+     "subtype": "raw",
+     "kind": "raw",
+     "source_id": "wikipedia/20231101.zh/1329",
+     "dataset": "wikimedia/wikipedia:20231101.zh",
+     "effort": null,
+     "tokens": 2048,
+     "truncated": null,
+     "rounds": null
+    },
+    {
+     "domain": "reasoning",
+     "subtype": "openthoughts",
+     "kind": "teacher_generated",
+     "source_id": "openthoughts/1036",
+     "dataset": "open-thoughts/OpenThoughts-114k",
+     "effort": "xhigh",
+     "tokens": 263,
+     "truncated": null,
+     "rounds": 1
+    },
+    {
+     "domain": "reasoning",
+     "subtype": "openthoughts",
+     "kind": "teacher_generated",
+     "source_id": "openthoughts/1073",
+     "dataset": "open-thoughts/OpenThoughts-114k",
+     "effort": "low",
+     "tokens": 1358,
+     "truncated": null,
+     "rounds": 1
+    },
+    {
+     "domain": "reasoning",
+     "subtype": "openthoughts",
+     "kind": "teacher_generated",
+     "source_id": "openthoughts/1110",
+     "dataset": "open-thoughts/OpenThoughts-114k",
+     "effort": "high",
+     "tokens": 1670,
+     "truncated": null,
+     "rounds": 1
+    },
+    {
+     "domain": "reasoning",
+     "subtype": "openthoughts",
+     "kind": "teacher_generated",
+     "source_id": "openthoughts/1147",
+     "dataset": "open-thoughts/OpenThoughts-114k",
+     "effort": "xhigh",
+     "tokens": 828,
+     "truncated": null,
+     "rounds": 1
+    },
+    {
+     "domain": "reasoning",
+     "subtype": "openthoughts",
+     "kind": "teacher_generated",
+     "source_id": "openthoughts/1184",
+     "dataset": "open-thoughts/OpenThoughts-114k",
+     "effort": "low",
+     "tokens": 2098,
+     "truncated": "think",
+     "rounds": 1
+    },
+    {
+     "domain": "reasoning",
+     "subtype": "openthoughts",
+     "kind": "teacher_generated",
+     "source_id": "openthoughts/703",
+     "dataset": "open-thoughts/OpenThoughts-114k",
+     "effort": "high",
+     "tokens": 1547,
+     "truncated": null,
+     "rounds": 1
+    },
+    {
+     "domain": "reasoning",
+     "subtype": "openthoughts",
+     "kind": "teacher_generated",
+     "source_id": "openthoughts/740",
+     "dataset": "open-thoughts/OpenThoughts-114k",
+     "effort": "xhigh",
+     "tokens": 373,
+     "truncated": null,
+     "rounds": 1
+    },
+    {
+     "domain": "reasoning",
+     "subtype": "openthoughts",
+     "kind": "teacher_generated",
+     "source_id": "openthoughts/777",
+     "dataset": "open-thoughts/OpenThoughts-114k",
+     "effort": "low",
+     "tokens": 579,
+     "truncated": null,
+     "rounds": 1
+    },
+    {
+     "domain": "reasoning",
+     "subtype": "openthoughts",
+     "kind": "teacher_generated",
+     "source_id": "openthoughts/814",
+     "dataset": "open-thoughts/OpenThoughts-114k",
+     "effort": "high",
+     "tokens": 1094,
+     "truncated": null,
+     "rounds": 1
+    },
+    {
+     "domain": "reasoning",
+     "subtype": "openthoughts",
+     "kind": "teacher_generated",
+     "source_id": "openthoughts/851",
+     "dataset": "open-thoughts/OpenThoughts-114k",
+     "effort": "xhigh",
+     "tokens": 870,
+     "truncated": null,
+     "rounds": 1
+    },
+    {
+     "domain": "reasoning",
+     "subtype": "openthoughts",
+     "kind": "teacher_generated",
+     "source_id": "openthoughts/888",
+     "dataset": "open-thoughts/OpenThoughts-114k",
+     "effort": "low",
+     "tokens": 1970,
+     "truncated": "think",
+     "rounds": 1
+    },
+    {
+     "domain": "reasoning",
+     "subtype": "openthoughts",
+     "kind": "teacher_generated",
+     "source_id": "openthoughts/925",
+     "dataset": "open-thoughts/OpenThoughts-114k",
+     "effort": "high",
+     "tokens": 997,
+     "truncated": null,
+     "rounds": 1
+    }
+   ]
+  }
+ }
+}

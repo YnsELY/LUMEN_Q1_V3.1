@@ -1,0 +1,62 @@
+V5a_pond_ecrits : jetons pondérés 22923 sur 1624064
+[q4_model] restauré 971 tenseurs, 70.08 Go en 5.9s
+[V5a_pond_ecrits] couches déchargées en 17s ; états de calibration (793, 2048, 8192) = 24.8 Gio sur le GPU
+[V5a_pond_ecrits] couche 0 (linear) 14s {'ple': 0.0, 'hc_a+in': 1.2, 'bloc': 3.8, 'hc_m+gate_up': 5.7, 'down+sortie': 2.5} ; bpw idéal cumulé 2.5836 ; experts sous le seuil gate_up/down : 9/0 ; pic 76.1 Gio ; 31s
+[V5a_pond_ecrits] couche 1 (linear) 18s {'ple': 4.3, 'hc_a+in': 1.2, 'bloc': 3.8, 'hc_m+gate_up': 5.7, 'down+sortie': 2.5} ; bpw idéal cumulé 2.4515 ; experts sous le seuil gate_up/down : 8/2 ; pic 76.1 Gio ; 50s
+[V5a_pond_ecrits] couche 3 (indexe) 14s {'ple': 0.0, 'hc_a+in': 1.4, 'bloc': 3.9, 'hc_m+gate_up': 5.7, 'down+sortie': 2.5} ; bpw idéal cumulé 2.3575 ; experts sous le seuil gate_up/down : 8/0 ; pic 76.1 Gio ; 78s
+[V5a_pond_ecrits] couche 7 (indexe) 14s {'ple': 0.0, 'hc_a+in': 1.4, 'bloc': 3.9, 'hc_m+gate_up': 5.8, 'down+sortie': 2.5} ; bpw idéal cumulé 2.3010 ; experts sous le seuil gate_up/down : 4/0 ; pic 76.1 Gio ; 135s
+[V5a_pond_ecrits] couche 11 (indexe) 14s {'ple': 0.0, 'hc_a+in': 1.4, 'bloc': 3.9, 'hc_m+gate_up': 5.8, 'down+sortie': 2.6} ; bpw idéal cumulé 2.2802 ; experts sous le seuil gate_up/down : 14/5 ; pic 76.1 Gio ; 191s
+[V5a_pond_ecrits] couche 15 (indexe) 14s {'ple': 0.0, 'hc_a+in': 1.4, 'bloc': 3.9, 'hc_m+gate_up': 5.8, 'down+sortie': 2.6} ; bpw idéal cumulé 2.2691 ; experts sous le seuil gate_up/down : 4/0 ; pic 76.1 Gio ; 248s
+[V5a_pond_ecrits] couche 19 (indexe) 14s {'ple': 0.0, 'hc_a+in': 1.4, 'bloc': 3.9, 'hc_m+gate_up': 5.8, 'down+sortie': 2.6} ; bpw idéal cumulé 2.2622 ; experts sous le seuil gate_up/down : 6/0 ; pic 76.1 Gio ; 304s
+[V5a_pond_ecrits] couche 23 (indexe) 14s {'ple': 0.0, 'hc_a+in': 1.4, 'bloc': 4.0, 'hc_m+gate_up': 5.7, 'down+sortie': 2.6} ; bpw idéal cumulé 2.2576 ; experts sous le seuil gate_up/down : 4/0 ; pic 76.1 Gio ; 361s
+[V5a_pond_ecrits] couche 27 (indexe) 14s {'ple': 0.0, 'hc_a+in': 1.4, 'bloc': 3.9, 'hc_m+gate_up': 5.7, 'down+sortie': 2.6} ; bpw idéal cumulé 2.2542 ; experts sous le seuil gate_up/down : 6/0 ; pic 76.1 Gio ; 417s
+[V5a_pond_ecrits] couche 31 (indexe) 14s {'ple': 0.0, 'hc_a+in': 1.4, 'bloc': 4.0, 'hc_m+gate_up': 5.8, 'down+sortie': 2.6} ; bpw idéal cumulé 2.2515 ; experts sous le seuil gate_up/down : 15/2 ; pic 76.1 Gio ; 473s
+[V5a_pond_ecrits] couche 35 (indexe) 15s {'ple': 0.0, 'hc_a+in': 1.4, 'bloc': 3.9, 'hc_m+gate_up': 5.7, 'down+sortie': 2.6} ; bpw idéal cumulé 2.2493 ; experts sous le seuil gate_up/down : 24/5 ; pic 76.1 Gio ; 530s
+[V5a_pond_ecrits] couche 39 (indexe) 14s {'ple': 0.0, 'hc_a+in': 1.4, 'bloc': 3.9, 'hc_m+gate_up': 5.7, 'down+sortie': 2.6} ; bpw idéal cumulé 2.2473 ; experts sous le seuil gate_up/down : 18/0 ; pic 76.1 Gio ; 587s
+[V5a_pond_ecrits] passe terminée en 598s (retour des couches sur le GPU 7s) ; bpw idéal E8 2.2628 ; octets réels du texte 10596920725 (E8 9790617582, bruts 806303143) ; pic 76.1 Gio
+[V5a_pond_ecrits] cœur réel 11026256148 octets (11.0263 Go), écart au budget -0.001 %
+[V5a_pond_ecrits] P-Q-dev KL agentique=1.03408 [0.95559 ; 1.10230] | globale (moy. domaines)=0.33521 | par jeton=0.75894 | top1=77.13%
+      domaines : agenti:1.0341 reason:0.3750 code:0.1703 math:0.1198 conver:0.2490 multil:0.3043 encycl:0.1942 long:0.2350
+      agentique par segment : model_text:0.0802(22108) model_thinking:0.1264(2963) model_tool_call:0.0223(18295) user:0.8594(19515) tools_decl:1.2788(50875) tool_response:1.2641(152085) system:1.0178(1502) special:0.7287(5577)
+      écrit par le modèle : 0.06295 (44483) ; lu : 1.22319 (228437) ; existing:1.0134 teacher_generated:1.0620
+[V5a_pond_ecrits] confirmation évaluée et scellée (154 fenêtres), non affichée
+[relecture V5a_pond_ecrits] 20732 matrices E8 décodées, 0 différentes des poids évalués ; 639 petits tenseurs, 0 différents ; 70s
+[V5a_pond_ecrits] variante terminée en 852s
+[V5a_pond_ecrits contre V2b_calB] agentic +0.4 % [-0.4 ; +1.2] | macro +0.3 % [-0.4 ; +1.0] | token +0.4 % [-0.3 ; +1.2] | agentic_written -1.2 % [-5.3 ; +2.9] | seg:tool_response -0.0 % [-1.3 ; +1.2]
+      domaines : agenti +0.4% reason -2.4% code -0.8% math +0.5% conver +3.8% multil +1.0% encycl +0.2% long +0.6%
+      règle : baisse agentique au-delà de l'IC = False ; globale non dégradée = True -> retenue = False
+[V5a_pond_ecrits contre T0] agentic -4.3 % [-5.3 ; -3.3] | macro -2.4 % [-3.2 ; -1.6] | token -4.0 % [-4.9 ; -3.0] | agentic_written -12.3 % [-16.8 ; -8.0] | seg:tool_response -2.4 % [-3.5 ; -1.4]
+      domaines : agenti -4.3% reason -0.4% code -1.1% math -1.2% conver +1.6% multil -2.5% encycl -3.5% long -1.1%
+      règle : baisse agentique au-delà de l'IC = True ; globale non dégradée = True -> retenue = True
+V5b_pond_outils : jetons pondérés 178855 sur 1624064
+[q4_model] restauré 971 tenseurs, 70.08 Go en 6.0s
+[V5b_pond_outils] couches déchargées en 17s ; états de calibration (793, 2048, 8192) = 24.8 Gio sur le GPU
+[V5b_pond_outils] couche 0 (linear) 14s {'ple': 0.0, 'hc_a+in': 1.2, 'bloc': 3.8, 'hc_m+gate_up': 5.7, 'down+sortie': 2.6} ; bpw idéal cumulé 2.5837 ; experts sous le seuil gate_up/down : 9/1 ; pic 76.1 Gio ; 31s
+[V5b_pond_outils] couche 1 (linear) 19s {'ple': 5.0, 'hc_a+in': 1.2, 'bloc': 3.8, 'hc_m+gate_up': 5.8, 'down+sortie': 2.6} ; bpw idéal cumulé 2.4516 ; experts sous le seuil gate_up/down : 7/2 ; pic 76.1 Gio ; 51s
+[V5b_pond_outils] couche 3 (indexe) 15s {'ple': 0.0, 'hc_a+in': 1.4, 'bloc': 4.0, 'hc_m+gate_up': 5.8, 'down+sortie': 2.6} ; bpw idéal cumulé 2.3577 ; experts sous le seuil gate_up/down : 7/0 ; pic 76.1 Gio ; 79s
+[V5b_pond_outils] couche 7 (indexe) 14s {'ple': 0.0, 'hc_a+in': 1.4, 'bloc': 3.9, 'hc_m+gate_up': 5.8, 'down+sortie': 2.6} ; bpw idéal cumulé 2.3011 ; experts sous le seuil gate_up/down : 5/0 ; pic 76.1 Gio ; 137s
+[V5b_pond_outils] couche 11 (indexe) 15s {'ple': 0.0, 'hc_a+in': 1.4, 'bloc': 4.0, 'hc_m+gate_up': 5.8, 'down+sortie': 2.6} ; bpw idéal cumulé 2.2803 ; experts sous le seuil gate_up/down : 15/5 ; pic 76.1 Gio ; 193s
+[V5b_pond_outils] couche 15 (indexe) 14s {'ple': 0.0, 'hc_a+in': 1.4, 'bloc': 3.9, 'hc_m+gate_up': 5.8, 'down+sortie': 2.6} ; bpw idéal cumulé 2.2692 ; experts sous le seuil gate_up/down : 4/0 ; pic 76.1 Gio ; 250s
+[V5b_pond_outils] couche 19 (indexe) 14s {'ple': 0.0, 'hc_a+in': 1.4, 'bloc': 3.9, 'hc_m+gate_up': 5.7, 'down+sortie': 2.6} ; bpw idéal cumulé 2.2623 ; experts sous le seuil gate_up/down : 6/0 ; pic 76.1 Gio ; 307s
+[V5b_pond_outils] couche 23 (indexe) 15s {'ple': 0.0, 'hc_a+in': 1.4, 'bloc': 4.0, 'hc_m+gate_up': 5.8, 'down+sortie': 2.6} ; bpw idéal cumulé 2.2577 ; experts sous le seuil gate_up/down : 4/0 ; pic 76.1 Gio ; 364s
+[V5b_pond_outils] couche 27 (indexe) 15s {'ple': 0.0, 'hc_a+in': 1.4, 'bloc': 4.0, 'hc_m+gate_up': 5.8, 'down+sortie': 2.6} ; bpw idéal cumulé 2.2543 ; experts sous le seuil gate_up/down : 5/0 ; pic 76.1 Gio ; 422s
+[V5b_pond_outils] couche 31 (indexe) 15s {'ple': 0.0, 'hc_a+in': 1.4, 'bloc': 3.9, 'hc_m+gate_up': 5.7, 'down+sortie': 2.5} ; bpw idéal cumulé 2.2516 ; experts sous le seuil gate_up/down : 15/3 ; pic 76.1 Gio ; 479s
+[V5b_pond_outils] couche 35 (indexe) 15s {'ple': 0.0, 'hc_a+in': 1.4, 'bloc': 3.9, 'hc_m+gate_up': 5.7, 'down+sortie': 2.6} ; bpw idéal cumulé 2.2494 ; experts sous le seuil gate_up/down : 24/6 ; pic 76.1 Gio ; 537s
+[V5b_pond_outils] couche 39 (indexe) 14s {'ple': 0.0, 'hc_a+in': 1.4, 'bloc': 4.0, 'hc_m+gate_up': 5.7, 'down+sortie': 2.6} ; bpw idéal cumulé 2.2474 ; experts sous le seuil gate_up/down : 17/0 ; pic 76.1 Gio ; 593s
+[V5b_pond_outils] passe terminée en 607s (retour des couches sur le GPU 9s) ; bpw idéal E8 2.2628 ; octets réels du texte 10596920224 (E8 9790617081, bruts 806303143) ; pic 76.1 Gio
+[V5b_pond_outils] cœur réel 11026255647 octets (11.0263 Go), écart au budget -0.001 %
+[V5b_pond_outils] P-Q-dev KL agentique=1.02361 [0.94433 ; 1.09258] | globale (moy. domaines)=0.33488 | par jeton=0.75257 | top1=77.18%
+      domaines : agenti:1.0236 reason:0.3760 code:0.1761 math:0.1176 conver:0.2446 multil:0.3110 encycl:0.1947 long:0.2354
+      agentique par segment : model_text:0.0832(22108) model_thinking:0.1225(2963) model_tool_call:0.0199(18295) user:0.8797(19515) tools_decl:1.2584(50875) tool_response:1.2493(152085) system:0.9039(1502) special:0.7616(5577)
+      écrit par le modèle : 0.06347 (44483) ; lu : 1.21058 (228437) ; existing:1.0123 teacher_generated:1.0388
+[V5b_pond_outils] confirmation évaluée et scellée (154 fenêtres), non affichée
+[relecture V5b_pond_outils] 20732 matrices E8 décodées, 0 différentes des poids évalués ; 639 petits tenseurs, 0 différents ; 69s
+[V5b_pond_outils] variante terminée en 862s
+[V5b_pond_outils contre V2b_calB] agentic -0.6 % [-1.3 ; +0.1] | macro +0.2 % [-0.7 ; +1.0] | token -0.4 % [-1.0 ; +0.2] | agentic_written -0.4 % [-5.2 ; +4.2] | seg:tool_response -1.2 % [-2.2 ; -0.3]
+      domaines : agenti -0.6% reason -2.2% code +2.6% math -1.3% conver +2.0% multil +3.2% encycl +0.5% long +0.8%
+      règle : baisse agentique au-delà de l'IC = False ; globale non dégradée = True -> retenue = False
+[V5b_pond_outils contre T0] agentic -5.3 % [-6.1 ; -4.5] | macro -2.5 % [-3.3 ; -1.6] | token -4.8 % [-5.5 ; -4.1] | agentic_written -11.6 % [-15.8 ; -7.3] | seg:tool_response -3.6 % [-4.3 ; -2.8]
+      domaines : agenti -5.3% reason -0.1% code +2.3% math -3.0% conver -0.3% multil -0.3% encycl -3.3% long -0.9%
+      règle : baisse agentique au-delà de l'IC = True ; globale non dégradée = True -> retenue = True
+
+[job 021_V5_pond OK in 1714.5s]

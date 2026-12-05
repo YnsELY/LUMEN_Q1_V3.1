@@ -1,0 +1,30 @@
+[q4_model] restauré 971 tenseurs, 70.08 Go en 5.1s
+V1b_hc6 : multiplicateurs {'experts': 0.880099, 'partage': 0.440049, 'deltanet': 0.440049, 'qsa': 0.440049, 'embed': 0.440049, 'tete': 0.440049, 'hc': 0.055006, 'indexeur': None, 'ple_proj': None} None
+[q4_model] restauré 971 tenseurs, 70.08 Go en 5.1s
+[V1b_hc6] couches déchargées en 18s ; états de calibration (640, 2048, 8192) = 20.0 Gio sur le GPU
+[V1b_hc6] couche 0 (linear) 17s {'ple': 0.0, 'hc_a+in': 3.1, 'bloc': 3.1, 'hc_m+gate_up': 7.4, 'down+sortie': 2.1} ; bpw idéal cumulé 2.7252 ; experts sous le seuil gate_up/down : 14/1 ; pic 76.1 Gio ; 35s
+[V1b_hc6] couche 1 (linear) 20s {'ple': 4.0, 'hc_a+in': 3.2, 'bloc': 3.1, 'hc_m+gate_up': 7.3, 'down+sortie': 2.1} ; bpw idéal cumulé 2.6038 ; experts sous le seuil gate_up/down : 11/2 ; pic 76.1 Gio ; 55s
+[V1b_hc6] couche 3 (indexe) 17s {'ple': 0.0, 'hc_a+in': 3.3, 'bloc': 3.3, 'hc_m+gate_up': 7.5, 'down+sortie': 2.1} ; bpw idéal cumulé 2.5191 ; experts sous le seuil gate_up/down : 12/0 ; pic 76.1 Gio ; 89s
+[V1b_hc6] couche 7 (indexe) 17s {'ple': 0.0, 'hc_a+in': 3.3, 'bloc': 3.3, 'hc_m+gate_up': 7.3, 'down+sortie': 2.2} ; bpw idéal cumulé 2.4679 ; experts sous le seuil gate_up/down : 7/0 ; pic 76.1 Gio ; 155s
+[V1b_hc6] couche 11 (indexe) 17s {'ple': 0.0, 'hc_a+in': 3.3, 'bloc': 3.2, 'hc_m+gate_up': 7.4, 'down+sortie': 2.2} ; bpw idéal cumulé 2.4489 ; experts sous le seuil gate_up/down : 17/7 ; pic 76.1 Gio ; 221s
+[V1b_hc6] couche 15 (indexe) 17s {'ple': 0.0, 'hc_a+in': 3.3, 'bloc': 3.3, 'hc_m+gate_up': 7.3, 'down+sortie': 2.2} ; bpw idéal cumulé 2.4390 ; experts sous le seuil gate_up/down : 6/0 ; pic 76.1 Gio ; 288s
+[V1b_hc6] couche 19 (indexe) 17s {'ple': 0.0, 'hc_a+in': 3.3, 'bloc': 3.2, 'hc_m+gate_up': 7.3, 'down+sortie': 2.2} ; bpw idéal cumulé 2.4329 ; experts sous le seuil gate_up/down : 14/0 ; pic 76.1 Gio ; 354s
+[V1b_hc6] couche 23 (indexe) 16s {'ple': 0.0, 'hc_a+in': 3.3, 'bloc': 3.2, 'hc_m+gate_up': 7.1, 'down+sortie': 2.1} ; bpw idéal cumulé 2.4291 ; experts sous le seuil gate_up/down : 8/1 ; pic 76.1 Gio ; 420s
+[V1b_hc6] couche 27 (indexe) 17s {'ple': 0.0, 'hc_a+in': 3.3, 'bloc': 3.2, 'hc_m+gate_up': 7.3, 'down+sortie': 2.2} ; bpw idéal cumulé 2.4264 ; experts sous le seuil gate_up/down : 14/0 ; pic 76.1 Gio ; 486s
+[V1b_hc6] couche 31 (indexe) 17s {'ple': 0.0, 'hc_a+in': 3.3, 'bloc': 3.2, 'hc_m+gate_up': 7.3, 'down+sortie': 2.2} ; bpw idéal cumulé 2.4243 ; experts sous le seuil gate_up/down : 19/5 ; pic 76.1 Gio ; 551s
+[V1b_hc6] couche 35 (indexe) 17s {'ple': 0.0, 'hc_a+in': 3.4, 'bloc': 3.3, 'hc_m+gate_up': 7.3, 'down+sortie': 2.2} ; bpw idéal cumulé 2.4226 ; experts sous le seuil gate_up/down : 29/7 ; pic 76.1 Gio ; 618s
+[V1b_hc6] couche 39 (indexe) 17s {'ple': 0.0, 'hc_a+in': 3.4, 'bloc': 3.3, 'hc_m+gate_up': 7.3, 'down+sortie': 2.2} ; bpw idéal cumulé 2.4210 ; experts sous le seuil gate_up/down : 25/0 ; pic 76.1 Gio ; 685s
+[V1b_hc6] passe terminée en 698s (retour des couches sur le GPU 7s) ; bpw idéal E8 2.4377 ; octets réels du texte 10597026070 (E8 10470205521, bruts 126820549) ; pic 76.1 Gio
+[V1b_hc6] cœur réel 11026361493 octets (11.0264 Go), écart au budget +0.071 %
+[V1b_hc6] P-Q-dev KL agentique=1.04455 [0.97021 ; 1.11276] | globale (moy. domaines)=0.31902 | par jeton=0.75850 | top1=77.34%
+      domaines : agenti:1.0446 reason:0.3690 code:0.1459 math:0.1074 conver:0.2282 multil:0.2727 encycl:0.1747 long:0.2097
+      agentique par segment : model_text:0.0841(22108) model_thinking:0.1092(2963) model_tool_call:0.0266(18295) user:0.9088(19515) tools_decl:1.3065(50875) tool_response:1.2658(152085) system:1.0000(1502) special:0.7518(5577)
+      écrit par le modèle : 0.06554 (44483) ; lu : 1.23519 (228437) ; existing:1.0457 teacher_generated:1.0430
+[V1b_hc6] confirmation évaluée et scellée (154 fenêtres), non affichée
+[relecture V1b_hc6] 20894 matrices E8 décodées, 0 différentes des poids évalués ; 477 petits tenseurs, 0 différents ; 69s
+[V1b_hc6] variante terminée en 955s
+[V1b_hc6 contre T0] agentic -3.3 % [-4.2 ; -2.6] | macro -7.1 % [-8.0 ; -6.1] | token -4.0 % [-4.9 ; -3.3] | agentic_written -8.7 % [-12.6 ; -4.6] | seg:tool_response -2.3 % [-3.3 ; -1.3]
+      domaines : agenti -3.3% reason -2.0% code -15.2% math -11.4% conver -6.9% multil -12.6% encycl -13.2% long -11.7%
+      règle : baisse agentique au-delà de l'IC = True ; globale non dégradée = True -> retenue = True
+
+[job 017_V1b_hc6 OK in 1121.0s]

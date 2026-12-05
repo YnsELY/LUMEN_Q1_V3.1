@@ -1,0 +1,88 @@
+{
+ "tarif_usd_par_heure": 2.72,
+ "credit_initial_usd": 40.0,
+ "ajouts_declares_usd": [],
+ "depart_pod_utc": "2026-12-04T19:52:12+00:00",
+ "source_depart": "heure de démarrage du processus 1 du conteneur (ps -o lstart= -p 1) : le téléchargement et l'installation comptent",
+ "premiere_action_agent_utc": "2026-12-04T20:08:51+00:00",
+ "seuil_alerte_usd": 5.0,
+ "journal": [
+  {
+   "utc": "2026-12-04T20:10:09.282862+00:00",
+   "etape": "C0 début (lecture du mandat, relevé du pod)",
+   "heures_ecoulees": 0.299,
+   "depense_estimee_usd": 0.81,
+   "credit_restant_estime_usd": 39.19
+  },
+  {
+   "utc": "2026-12-04T20:42:10+00:00",
+   "etape": "C0 terminé ; données étape 1 et calibration témoin construites ; génération du professeur en cours ; critères enregistrés",
+   "heures_ecoulees": 0.833,
+   "depense_estimee_usd": 2.27,
+   "credit_restant_estime_usd": 37.73
+  },
+  {
+   "utc": "2026-12-04T20:53:46+00:00",
+   "etape": "protocole P-Q assemblé ; caches du professeur, fumée, blocs fixes, règle PLE en file",
+   "heures_ecoulees": 1.026,
+   "depense_estimee_usd": 2.79,
+   "credit_restant_estime_usd": 37.21
+  },
+  {
+   "utc": "2026-12-04T21:26:58+00:00",
+   "etape": "diagnostic de sensibilité des segments lus terminé ; témoin T0 lancé",
+   "heures_ecoulees": 1.58,
+   "depense_estimee_usd": 4.3,
+   "credit_restant_estime_usd": 35.7
+  },
+  {
+   "utc": "2026-12-04T21:52:51+00:00",
+   "etape": "T0 mesuré (passe 515 s, cœur 11,019 Go, relecture OK) ; diagnostic par famille en cours",
+   "heures_ecoulees": 2.011,
+   "depense_estimee_usd": 5.47,
+   "credit_restant_estime_usd": 34.53
+  },
+  {
+   "utc": "2026-12-04T22:40:25+00:00",
+   "etape": "T0, diagnostic, V1-hc (retenue), V2-cal (retenue) mesurés",
+   "heures_ecoulees": 2.804,
+   "depense_estimee_usd": 7.63,
+   "credit_restant_estime_usd": 32.37
+  },
+  {
+   "utc": "2026-12-04T23:22:08+00:00",
+   "etape": "V4-spec (non retenue), contrôle Vision, V1b-hc6 (retenue) mesurés",
+   "heures_ecoulees": 3.499,
+   "depense_estimee_usd": 9.52,
+   "credit_restant_estime_usd": 30.48
+  },
+  {
+   "utc": "2026-12-05T00:17:50+00:00",
+   "etape": "V3a (retenue), V3b, V3c (non retenues) mesurées ; V2b en cours",
+   "heures_ecoulees": 4.427,
+   "depense_estimee_usd": 12.04,
+   "credit_restant_estime_usd": 27.96
+  },
+  {
+   "utc": "2026-12-05T00:58:03+00:00",
+   "etape": "V2b (retenue), V2c (égale à V2b) mesurées ; réponse de l'opérateur reçue ; V5, V7, V8, V3d en file",
+   "heures_ecoulees": 5.098,
+   "depense_estimee_usd": 13.87,
+   "credit_restant_estime_usd": 26.13
+  },
+  {
+   "utc": "2026-12-05T01:57:11+00:00",
+   "etape": "phase C terminée côté variantes (13 variantes mesurées) ; recette R arrêtée ; R11 et grille en file",
+   "heures_ecoulees": 6.083,
+   "depense_estimee_usd": 16.55,
+   "credit_restant_estime_usd": 23.45
+  },
+  {
+   "utc": "2026-12-05T02:31:26+00:00",
+   "etape": "R11 mesurée ; sélection gelée 02:30 UTC ; confirmation lue (T0, R11) ; recette écrite",
+   "heures_ecoulees": 6.654,
+   "depense_estimee_usd": 18.1,
+   "credit_restant_estime_usd": 21.9
+  }
+ ]
+}

@@ -1,0 +1,165 @@
+{
+ "families": {
+  "ple_table": {
+   "tensors": 128,
+   "params": 20480458752,
+   "bf16_bytes": 40960917504,
+   "where": "RAM ou SSD",
+   "read": "16 lignes de 128 par jeton",
+   "params_read_per_token": 2048
+  },
+  "petits": {
+   "tensors": 428,
+   "params": 8352931,
+   "bf16_bytes": 16705862,
+   "where": "VRAM",
+   "read": "normes, convolutions, portes, biais",
+   "params_read_per_token": 8352931
+  },
+  "experts": {
+   "tensors": 80,
+   "params": 32212254720,
+   "bf16_bytes": 64424509440,
+   "where": "VRAM",
+   "read": "8 experts sur 256 par couche et par jeton",
+   "params_read_per_token": 1006632960
+  },
+  "hc": {
+   "tensors": 162,
+   "params": 339738624,
+   "bf16_bytes": 679477248,
+   "where": "VRAM",
+   "read": "lu en entier à chaque jeton (81 connexions hyper)",
+   "params_read_per_token": 339738624
+  },
+  "vision": {
+   "tensors": 333,
+   "params": 446571248,
+   "bf16_bytes": 893142496,
+   "where": "VRAM ou RAM",
+   "read": "une fois par image / par requête",
+   "params_read_per_token": 0
+  },
+  "deltanet": {
+   "tensors": 90,
+   "params": 1006632960,
+   "bf16_bytes": 2013265920,
+   "where": "VRAM",
+   "read": "lu en entier à chaque jeton (30 couches)",
+   "params_read_per_token": 1006632960
+  },
+  "partage": {
+   "tensors": 120,
+   "params": 125829120,
+   "bf16_bytes": 251658240,
+   "where": "VRAM",
+   "read": "lu en entier à chaque jeton",
+   "params_read_per_token": 125829120
+  },
+  "routeur": {
+   "tensors": 40,
+   "params": 20971520,
+   "bf16_bytes": 41943040,
+   "where": "VRAM",
+   "read": "lu en entier à chaque jeton",
+   "params_read_per_token": 20971520
+  },
+  "indexeur": {
+   "tensors": 10,
+   "params": 13107200,
+   "bf16_bytes": 26214400,
+   "where": "VRAM",
+   "read": "lu en entier à chaque jeton (10 couches)",
+   "params_read_per_token": 13107200
+  },
+  "qsa": {
+   "tensors": 40,
+   "params": 272629760,
+   "bf16_bytes": 545259520,
+   "where": "VRAM",
+   "read": "lu en entier à chaque jeton (10 couches)",
+   "params_read_per_token": 272629760
+  },
+  "mtp": {
+   "tensors": 31,
+   "params": 858624768,
+   "bf16_bytes": 1717249536,
+   "where": "VRAM",
+   "read": "1 couche par jeton proposé (8 experts sur 256) ; partage embed et tête",
+   "params_read_per_token": 0
+  },
+  "tete": {
+   "tensors": 1,
+   "params": 508559360,
+   "bf16_bytes": 1017118720,
+   "where": "VRAM",
+   "read": "lue en entier à chaque jeton (248 320 lignes)",
+   "params_read_per_token": 508559360
+  },
+  "embed": {
+   "tensors": 1,
+   "params": 508559360,
+   "bf16_bytes": 1017118720,
+   "where": "VRAM ou RAM",
+   "read": "1 ligne par jeton",
+   "params_read_per_token": 2048
+  },
+  "ple_proj": {
+   "tensors": 2,
+   "params": 20971520,
+   "bf16_bytes": 41943040,
+   "where": "VRAM",
+   "read": "lu en entier à chaque jeton (couche 2)",
+   "params_read_per_token": 20971520
+  }
+ },
+ "per_token_params": {
+  "experts": 1006632960,
+  "partage": 125829120,
+  "deltanet": 1006632960,
+  "qsa": 272629760,
+  "indexeur": 13107200,
+  "hc": 339738624,
+  "routeur": 20971520,
+  "tete": 508559360,
+  "embed": 2048,
+  "ple_table": 2048,
+  "ple_proj": 20971520,
+  "petits": 8352931
+ },
+ "per_token_total": 3323430051,
+ "core_params": 35896231843,
+ "text_params": 35037607075,
+ "bytes_per_token": {
+  "BF16": {
+   "experts_bpw": 16,
+   "denses_bpw": 16,
+   "hc_bpw": 16,
+   "bytes": 6646857030.0
+  },
+  "temoin_11Go": {
+   "experts_bpw": 2.19,
+   "denses_bpw": 3.19,
+   "hc_bpw": 16,
+   "bytes": 1844919619.44
+  },
+  "hc_4bits": {
+   "experts_bpw": 2.3,
+   "denses_bpw": 3.3,
+   "hc_bpw": 4,
+   "bytes": 1375465618.8
+  },
+  "coeur_7Go": {
+   "experts_bpw": 1.4,
+   "denses_bpw": 2.4,
+   "hc_bpw": 3.4,
+   "bytes": 1021453023.6
+  },
+  "coeur_15Go": {
+   "experts_bpw": 3.1,
+   "denses_bpw": 4.1,
+   "hc_bpw": 5.1,
+   "bytes": 1714208300.3999999
+  }
+ }
+}

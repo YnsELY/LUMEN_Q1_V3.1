@@ -1,0 +1,366 @@
+{
+ "gele_utc": "2026-12-05T02:30:05+00:00",
+ "finalistes": [
+  "T0",
+  "R11"
+ ],
+ "recette": {
+  "nom": "R (recette Formic V2, phase 1)",
+  "cal": "cal_B",
+  "rel": {
+   "experts": 1.0,
+   "partage": 0.25,
+   "deltanet": 0.25,
+   "qsa": 0.25,
+   "tete": 0.25,
+   "embed": 0.5,
+   "hc": 0.0625
+  },
+  "extra": {},
+  "tokw": null,
+  "compare_to": [
+   "T0",
+   "V1b_hc6",
+   "V3a_fam",
+   "V2b_calB"
+  ],
+  "facteurs_retenus": [
+   "V1b_hc6 : connexions hyper en E8-LDLQ au multiplicateur m/16 (~6,2 bpw réels)",
+   "V3a_fam : DeltaNet, QSA, tête, expert partagé au multiplicateur m/4 (+2 bits)",
+   "V2b_calB : calibration cal_B (cal_w entière + 153 documents agentiques)"
+  ],
+  "facteurs_non_retenus": [
+   "V1_hc (connexions hyper à 3,2 bpw : moins bien que 6,2)",
+   "V2_cal (cal_A : moins bien que cal_B sur la KL globale)",
+   "V2c_calC (égale à cal_B)",
+   "V3b_tot",
+   "V3c_tard",
+   "V4_spec",
+   "V5a_pond_ecrits",
+   "V5b_pond_outils",
+   "V7_routew",
+   "V8_embed6"
+  ]
+ },
+ "regle": {
+  "critere_principal": "KL agentique sur la sélection (P-Q dev, domaine `agentic`, toutes les positions notées)",
+  "condition_de_retenue": "une variante n'est retenue que si elle baisse la KL agentique au-delà de l'intervalle de confiance ET ne dégrade pas la KL globale au-delà de son intervalle",
+  "departage": "en cas d'égalité sur l'agentique, la KL globale départage",
+  "pour_information": "KL agentique restreinte aux jetons que le modèle écrit (segments marqués `trainable` par le codeur officiel : raisonnement, réponse, appels d'outil, </think>, <|im_end|>)"
+ },
+ "selection": {
+  "T0": {
+   "kl_agentic": 1.0807334022759398,
+   "ci_agentic": [
+    1.0047736416344628,
+    1.1506205323870042
+   ],
+   "kl_macro": 0.3433333417178571,
+   "ci_macro": [
+    0.32471575637117384,
+    0.3652448375157022
+   ],
+   "kl_written": 0.07178296614350396,
+   "kl_read": 1.2772039488619968,
+   "kl_token": 0.790374220247465,
+   "core_bytes": 11018563229
+  },
+  "R11": {
+   "kl_agentic": 0.9549848047837599,
+   "ci_agentic": [
+    0.881969815838598,
+    1.0205482692287307
+   ],
+   "kl_macro": 0.29623124996383987,
+   "ci_macro": [
+    0.278482454450405,
+    0.31705975519381374
+   ],
+   "kl_written": 0.053614056088150765,
+   "kl_read": 1.1305066117337148,
+   "kl_token": 0.6955875583566529,
+   "core_bytes": 11026271789
+  }
+ },
+ "comparaisons": {
+  "compare_R11_vs_T0_dev.json": {
+   "agentic": {
+    "what": "agentic",
+    "gain": -0.11635541934223781,
+    "ci95": [
+     -0.12556272369299593,
+     -0.10742633233260701
+    ],
+    "n_windows": 66,
+    "windows_won": 64
+   },
+   "macro": {
+    "what": "macro",
+    "gain": -0.13719106365885203,
+    "ci95": [
+     -0.1459665342933616,
+     -0.12833272367197457
+    ],
+    "n_windows": 150,
+    "windows_won": 147
+   },
+   "agentic_written": {
+    "what": "agentic_written",
+    "gain": -0.25310629597805445,
+    "ci95": [
+     -0.2961614133162971,
+     -0.20530623432687445
+    ],
+    "n_windows": 66,
+    "windows_won": 64
+   },
+   "rule": {
+    "agentic_improves": true,
+    "global_not_degraded": true,
+    "retained": true
+   }
+  },
+  "compare_R11_vs_V1b_hc6_dev.json": {
+   "agentic": {
+    "what": "agentic",
+    "gain": -0.08574905714433911,
+    "ci95": [
+     -0.09410560822899428,
+     -0.07728598595862413
+    ],
+    "n_windows": 66,
+    "windows_won": 60
+   },
+   "macro": {
+    "what": "macro",
+    "gain": -0.07142510656298451,
+    "ci95": [
+     -0.08140832488478356,
+     -0.06158389433403044
+    ],
+    "n_windows": 150,
+    "windows_won": 130
+   },
+   "agentic_written": {
+    "what": "agentic_written",
+    "gain": -0.18195398677916752,
+    "ci95": [
+     -0.23058947241889516,
+     -0.12790124055069585
+    ],
+    "n_windows": 66,
+    "windows_won": 60
+   },
+   "rule": {
+    "agentic_improves": true,
+    "global_not_degraded": true,
+    "retained": true
+   }
+  },
+  "compare_R11_vs_V2b_calB_dev.json": {
+   "agentic": {
+    "what": "agentic",
+    "gain": -0.07238423562153584,
+    "ci95": [
+     -0.08089970703777716,
+     -0.06405248396344754
+    ],
+    "n_windows": 66,
+    "windows_won": 64
+   },
+   "macro": {
+    "what": "macro",
+    "gain": -0.11350093082627033,
+    "ci95": [
+     -0.12037263442823087,
+     -0.10678450056619337
+    ],
+    "n_windows": 150,
+    "windows_won": 147
+   },
+   "agentic_written": {
+    "what": "agentic_written",
+    "gain": -0.1583874824378213,
+    "ci95": [
+     -0.20019871340680473,
+     -0.11132082990258951
+    ],
+    "n_windows": 66,
+    "windows_won": 64
+   },
+   "rule": {
+    "agentic_improves": true,
+    "global_not_degraded": true,
+    "retained": true
+   }
+  },
+  "compare_R11_vs_V3a_fam_dev.json": {
+   "agentic": {
+    "what": "agentic",
+    "gain": -0.0868599151317393,
+    "ci95": [
+     -0.09756391772354234,
+     -0.07650458831856988
+    ],
+    "n_windows": 66,
+    "windows_won": 61
+   },
+   "macro": {
+    "what": "macro",
+    "gain": -0.10070347065337104,
+    "ci95": [
+     -0.10982805310671206,
+     -0.09168349546963461
+    ],
+    "n_windows": 150,
+    "windows_won": 140
+   },
+   "agentic_written": {
+    "what": "agentic_written",
+    "gain": -0.21274544189011735,
+    "ci95": [
+     -0.2635414847159878,
+     -0.15295207365436647
+    ],
+    "n_windows": 66,
+    "windows_won": 61
+   },
+   "rule": {
+    "agentic_improves": true,
+    "global_not_degraded": true,
+    "retained": true
+   }
+  }
+ },
+ "declaration": "Aucun résultat de confirmation (fichiers de /workspace/work_v2/sealed) n'a été lu, affiché ni utilisé avant l'écriture de ce verrou. Les tailles de la grille (phase D) appliquent la même recette à d'autres budgets : elles ne sont pas des candidats à la sélection.",
+ "fichiers_scelles": {
+  "perwin_conf_R11.pt": {
+   "bytes": 2442335,
+   "sha256": "525e607956f01af3db8841d4da52be6c60e23b57c3549bf0a27f944ada743431"
+  },
+  "perwin_conf_T0.pt": {
+   "bytes": 2441393,
+   "sha256": "202d57e4b3f9bfc0e1b258360089e8324333fb0e329c84b34fb43d4cc499a168"
+  },
+  "perwin_conf_V1_hc.pt": {
+   "bytes": 2444987,
+   "sha256": "2b2cf91d89523a62133d6c240cac8188f4cf2d76b9a9f2bb0b72562c6f48d7b6"
+  },
+  "perwin_conf_V1b_hc6.pt": {
+   "bytes": 2447575,
+   "sha256": "a0e3f14be5f21d9c58ea5d28dcbdbbf1e0b715a74fe47d8075da188f66c82780"
+  },
+  "perwin_conf_V2_cal.pt": {
+   "bytes": 2446185,
+   "sha256": "8a6c37ea88907cffe325b10f7d367b27d31275dab4150854bee0bd4b678244be"
+  },
+  "perwin_conf_V2b_calB.pt": {
+   "bytes": 2448645,
+   "sha256": "a8c11ac8e53776ce3c2d8f7a9cd4cec88f9b1976a9ea36753b42c04831a37b9b"
+  },
+  "perwin_conf_V2c_calC.pt": {
+   "bytes": 2448645,
+   "sha256": "8f13dd40acaf2548b949946e243e6d88413092d37ed440180b74a7a8d37c0fb7"
+  },
+  "perwin_conf_V3a_fam.pt": {
+   "bytes": 2447575,
+   "sha256": "06786f534196315f7cea6d3c56484c75793cbe52062037bded8230cc0f9e7b33"
+  },
+  "perwin_conf_V3b_tot.pt": {
+   "bytes": 2447575,
+   "sha256": "7dd1612e03ead5ae242d6663fcb41027c94b41432600317f801d1417cd0df0c6"
+  },
+  "perwin_conf_V3c_tard.pt": {
+   "bytes": 2448645,
+   "sha256": "6d8d52b442285764a41dc7d31d69cabd1eb482bdffb36641cb79bb4872a5b489"
+  },
+  "perwin_conf_V3d_fam3.pt": {
+   "bytes": 2448645,
+   "sha256": "a3c5655079d0806b6be38ff5e710ef341b00d8331717ddacdbd19b099d8e54cb"
+  },
+  "perwin_conf_V4_spec.pt": {
+   "bytes": 2447575,
+   "sha256": "b6f354b0965e661ed82d27809187f20f183405313608b8e0b9f345fe7179e668"
+  },
+  "perwin_conf_V5a_pond_ecrits.pt": {
+   "bytes": 2455431,
+   "sha256": "958e79a1f11ec10147c3a390f4288aab5dacb267f28a9360758bb83a9a0d444b"
+  },
+  "perwin_conf_V5b_pond_outils.pt": {
+   "bytes": 2455431,
+   "sha256": "b517baab1585e6a5ff79527bced2f8d1072057ab27099d2af982561a69749847"
+  },
+  "perwin_conf_V7_routew.pt": {
+   "bytes": 2449459,
+   "sha256": "a42bdd23be4ddd9928a82ea903dd54885571a83c3d2093eb2f5fb1971825aeed"
+  },
+  "perwin_conf_V8_embed6.pt": {
+   "bytes": 2449459,
+   "sha256": "b7eb9edaf253f147eb1b01b80f04477ec81e547be64922839fbdc091c4963c5c"
+  },
+  "pq_conf_R11.json": {
+   "bytes": 34602,
+   "sha256": "4567c3f5710a14a47ec13b81cb5f581f8dc455c16155b6dc4190304f3070ceb5"
+  },
+  "pq_conf_T0.json": {
+   "bytes": 34210,
+   "sha256": "b25027fc413593dc52406df574afc2a59af47c036e485aec66c18ff5dff8297c"
+  },
+  "pq_conf_V1_hc.json": {
+   "bytes": 34646,
+   "sha256": "bc05afa6d339fa7a66a847a1435eae717c021218cfd674db238dad405fc938c1"
+  },
+  "pq_conf_V1b_hc6.json": {
+   "bytes": 34612,
+   "sha256": "8815349eba73fc6d02d5372bd37666d25eecb9e9da0454ffc1f63ae8a88f5ac6"
+  },
+  "pq_conf_V2_cal.json": {
+   "bytes": 34522,
+   "sha256": "613e047c4f73defc8b2db4f8d700510f3c3a0bda1a123064164a3bcded782f74"
+  },
+  "pq_conf_V2b_calB.json": {
+   "bytes": 34504,
+   "sha256": "f23fac40558b97027b95257c75e08632618b22652d0e2b2706ebcdf04c06491e"
+  },
+  "pq_conf_V2c_calC.json": {
+   "bytes": 34473,
+   "sha256": "1baa3956627c31fafb71051e41fc1c84d2bce6ec798f87e305d6e137c0925023"
+  },
+  "pq_conf_V3a_fam.json": {
+   "bytes": 34517,
+   "sha256": "6d3ac919d0cd4950b988d915d8b821e51b113af4760f390bd42a86c46627f1f0"
+  },
+  "pq_conf_V3b_tot.json": {
+   "bytes": 35320,
+   "sha256": "bfbec0946306ccae059344bad5a32c020262df39520135475348e5f9972c47ab"
+  },
+  "pq_conf_V3c_tard.json": {
+   "bytes": 35353,
+   "sha256": "ed6028c9c0e6520ada2a5e65a65f62db946e8c94a6eadff2aedfc98e0a8e2c88"
+  },
+  "pq_conf_V3d_fam3.json": {
+   "bytes": 34512,
+   "sha256": "03dd15720e6158bbe27ad8a98438830942b23e6633a483d6c9d5ec9ac8a138ac"
+  },
+  "pq_conf_V4_spec.json": {
+   "bytes": 38209,
+   "sha256": "37fae81084c7be753b790abe37b8cef77136ab50db8b90d958a6cec0947e256a"
+  },
+  "pq_conf_V5a_pond_ecrits.json": {
+   "bytes": 34635,
+   "sha256": "089519c9699a2e65f3a210cfbdea69d7d1187bc1a13e29921abda4e3b0739d0c"
+  },
+  "pq_conf_V5b_pond_outils.json": {
+   "bytes": 34612,
+   "sha256": "518ca57cd43839a90239679b60403a4ef05a1dd10d76f7f70816b3af6721335c"
+  },
+  "pq_conf_V7_routew.json": {
+   "bytes": 34522,
+   "sha256": "4048b992f4994a35e5e81eb5f872844aecc66df86f70b6cd9d5d5e35fece178e"
+  },
+  "pq_conf_V8_embed6.json": {
+   "bytes": 34522,
+   "sha256": "04047ca306558b2f69ffce32fb62183b327816bc2f2979a474d23f976000eb44"
+  }
+ }
+}

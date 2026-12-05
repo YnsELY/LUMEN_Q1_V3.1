@@ -1,0 +1,22 @@
+[ple_ligne_4b_coeur_professeur] P-Q-dev KL agentique=0.57866 [0.48372 ; 0.66065] | globale (moy. domaines)=0.10854 | par jeton=0.38119 | top1=86.77%
+      domaines : agenti:0.5787 reason:0.1320 code:0.0185 math:0.0165 conver:0.0515 multil:0.0295 encycl:0.0192 long:0.0224
+      agentique par segment : model_text:0.0190(6015) model_thinking:0.0162(1270) model_tool_call:0.0042(5449) user:0.3503(6390) tools_decl:0.6901(14816) tool_response:0.7173(57261) system:0.3275(480) special:0.1840(2027)
+      écrit par le modèle : 0.01285 (13141) ; lu : 0.67095 (80567) ; existing:0.6164 teacher_generated:0.5263
+PLE ligne 4.0 bits : val=0.28243 bpw=4.0000 erreur relative=0.00572 vecteurs nuls=0.000 -> KL agentique 0.57866, globale 0.10854 (48s)
+[ple_global_4b_coeur_professeur] P-Q-dev KL agentique=0.57742 [0.48395 ; 0.66095] | globale (moy. domaines)=0.11005 | par jeton=0.38101 | top1=86.91%
+      domaines : agenti:0.5774 reason:0.1388 code:0.0149 math:0.0172 conver:0.0626 multil:0.0287 encycl:0.0184 long:0.0223
+      agentique par segment : model_text:0.0181(6015) model_thinking:0.0163(1270) model_tool_call:0.0055(5449) user:0.3486(6390) tools_decl:0.6960(14816) tool_response:0.7134(57261) system:0.3164(480) special:0.2014(2027)
+      écrit par le modèle : 0.01348 (13141) ; lu : 0.66941 (80567) ; existing:0.6187 teacher_generated:0.5200
+PLE global 4.0 bits : val=0.0638428 bpw=3.9991 erreur relative=0.00481 vecteurs nuls=0.000 -> KL agentique 0.57742, globale 0.11005 (46s)
+[ple_ligne_3b_coeur_professeur] P-Q-dev KL agentique=0.63016 [0.53396 ; 0.71407] | globale (moy. domaines)=0.12140 | par jeton=0.41659 | top1=86.02%
+      domaines : agenti:0.6302 reason:0.1384 code:0.0358 math:0.0208 conver:0.0573 multil:0.0387 encycl:0.0241 long:0.0258
+      agentique par segment : model_text:0.0227(6015) model_thinking:0.0207(1270) model_tool_call:0.0056(5449) user:0.3923(6390) tools_decl:0.7647(14816) tool_response:0.7748(57261) system:0.3867(480) special:0.2325(2027)
+      écrit par le modèle : 0.01601 (13141) ; lu : 0.73033 (80567) ; existing:0.6662 teacher_generated:0.5801
+PLE ligne 3.0 bits : val=0.569784 bpw=3.0000 erreur relative=0.02327 vecteurs nuls=0.000 -> KL agentique 0.63016, globale 0.12140 (46s)
+[ple_global_3b_coeur_professeur] P-Q-dev KL agentique=0.61784 [0.52060 ; 0.70637] | globale (moy. domaines)=0.11824 | par jeton=0.40816 | top1=86.20%
+      domaines : agenti:0.6178 reason:0.1341 code:0.0351 math:0.0192 conver:0.0523 multil:0.0387 encycl:0.0232 long:0.0255
+      agentique par segment : model_text:0.0220(6015) model_thinking:0.0182(1270) model_tool_call:0.0069(5449) user:0.3856(6390) tools_decl:0.7414(14816) tool_response:0.7622(57261) system:0.3901(480) special:0.2088(2027)
+      écrit par le modèle : 0.01637 (13141) ; lu : 0.71594 (80567) ; existing:0.6469 teacher_generated:0.5775
+PLE global 3.0 bits : val=0.128418 bpw=3.0013 erreur relative=0.01947 vecteurs nuls=0.000 -> KL agentique 0.61784, globale 0.11824 (46s)
+
+[job 006_ple_regle OK in 185.0s]

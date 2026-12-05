@@ -1,0 +1,38 @@
+{
+ "nom": "R (recette Formic V2, phase 1)",
+ "cal": "cal_B",
+ "rel": {
+  "experts": 1.0,
+  "partage": 0.25,
+  "deltanet": 0.25,
+  "qsa": 0.25,
+  "tete": 0.25,
+  "embed": 0.5,
+  "hc": 0.0625
+ },
+ "extra": {},
+ "tokw": null,
+ "compare_to": [
+  "T0",
+  "V1b_hc6",
+  "V3a_fam",
+  "V2b_calB"
+ ],
+ "facteurs_retenus": [
+  "V1b_hc6 : connexions hyper en E8-LDLQ au multiplicateur m/16 (~6,2 bpw réels)",
+  "V3a_fam : DeltaNet, QSA, tête, expert partagé au multiplicateur m/4 (+2 bits)",
+  "V2b_calB : calibration cal_B (cal_w entière + 153 documents agentiques)"
+ ],
+ "facteurs_non_retenus": [
+  "V1_hc (connexions hyper à 3,2 bpw : moins bien que 6,2)",
+  "V2_cal (cal_A : moins bien que cal_B sur la KL globale)",
+  "V2c_calC (égale à cal_B)",
+  "V3b_tot",
+  "V3c_tard",
+  "V4_spec",
+  "V5a_pond_ecrits",
+  "V5b_pond_outils",
+  "V7_routew",
+  "V8_embed6"
+ ]
+}

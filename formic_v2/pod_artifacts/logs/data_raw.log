@@ -1,0 +1,20 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+20:26:26 raw long {'dev': 4, 'conf': 4}
+20:26:33 raw math dev 10
+20:26:33 raw math conf 10
+20:26:35 raw wiki 20231101.en {'dev': 10, 'conf': 10}
+20:26:35 raw wiki 20231101.fr {'dev': 4, 'conf': 4}
+20:26:36 raw wiki 20231101.de {'dev': 1, 'conf': 1}
+20:26:36 raw wiki 20231101.es {'dev': 1, 'conf': 1}
+20:26:36 raw wiki 20231101.it {'dev': 1, 'conf': 1}
+20:26:36 raw wiki 20231101.pt {'dev': 1, 'conf': 1}
+20:26:36 raw wiki 20231101.ru {'dev': 1, 'conf': 1}
+20:26:36 raw wiki 20231101.zh {'dev': 1, 'conf': 1}
+20:26:39 raw wiki 20231101.ja {'dev': 1, 'conf': 1}
+20:26:41 raw code {('dev', 'py'): 4, ('dev', 'rs'): 3, ('dev', 'c'): 3, ('dev', 'js'): 2, ('conf', 'py'): 4, ('conf', 'rs'): 3, ('conf', 'c'): 3, ('conf', 'js'): 2}
+20:26:42 raw wiki 20231101.ar {'dev': 1, 'conf': 1}
+20:26:42 raw wiki 20231101.hi {'dev': 1, 'conf': 1}
+20:26:43 raw wiki 20231101.ko {'dev': 1, 'conf': 1}
+20:26:43 raw wiki 20231101.tr {'dev': 1, 'conf': 1}
+20:26:43 raw wiki 20231101.nl {'dev': 1, 'conf': 1}
+20:26:43 RAW 104 [(('conf', 'code'), 12), (('conf', 'encyclopedic'), 10), (('conf', 'long'), 4), (('conf', 'math'), 10), (('conf', 'multilingual'), 16), (('dev', 'code'), 12), (('dev', 'encyclopedic'), 10), (('dev', 'long'), 4), (('dev', 'math'), 10), (('dev', 'multilingual'), 16)]

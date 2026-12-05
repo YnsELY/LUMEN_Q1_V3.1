@@ -1,0 +1,51 @@
+[smoke] couches déchargées en 18s ; états de calibration (32, 2048, 8192) = 1.0 Gio sur le GPU
+[smoke] couche 0 (linear) 7s {'ple': 0.0, 'hc_a+in': 1.5, 'bloc': 0.5, 'hc_m+gate_up': 3.8, 'down+sortie': 0.7} ; bpw idéal cumulé 2.6648 ; experts sous le seuil gate_up/down : 15/2 ; pic 74.7 Gio ; 26s
+[smoke] couche 1 (linear) 8s {'ple': 0.8, 'hc_a+in': 1.5, 'bloc': 0.5, 'hc_m+gate_up': 3.8, 'down+sortie': 0.7} ; bpw idéal cumulé 2.5492 ; experts sous le seuil gate_up/down : 17/2 ; pic 74.7 Gio ; 34s
+[smoke] couche 3 (indexe) 7s {'ple': 0.0, 'hc_a+in': 1.8, 'bloc': 0.6, 'hc_m+gate_up': 3.8, 'down+sortie': 0.7} ; bpw idéal cumulé 2.4563 ; experts sous le seuil gate_up/down : 23/2 ; pic 74.7 Gio ; 48s
+[smoke] passe terminée en 57s (retour des couches sur le GPU 5s) ; bpw idéal E8 2.5447 ; octets réels du texte 1469390507 (E8 1410727794, bruts 58662713) ; pic 74.7 Gio
+{'embed': 3.2168, 'hc': 3.7141, 'deltanet': 3.1813, 'experts': 2.2826, 'partage': 3.163, 'ple_proj': 3.7353, 'qsa': 3.1897, 'indexeur': 3.7681, 'tete': 3.2172} réel E8 bpw 2.5425 idéal 2.5447
+{
+"0": {
+"total": 7.220382213592529,
+"ple": 6.4373016357421875e-06,
+"hc_a+in": 1.4803943634033203,
+"bloc": 0.5402040481567383,
+"hc_m+gate_up": 3.7999725341796875,
+"down+sortie": 0.7338857650756836
+},
+"1": {
+"total": 7.953439235687256,
+"ple": 0.7662231922149658,
+"hc_a+in": 1.4504730701446533,
+"bloc": 0.5473179817199707,
+"hc_m+gate_up": 3.805091619491577,
+"down+sortie": 0.7377665042877197
+},
+"2": {
+"total": 7.112926721572876,
+"ple": 4.0531158447265625e-06,
+"hc_a+in": 1.4224905967712402,
+"bloc": 0.5419204235076904,
+"hc_m+gate_up": 3.7955310344696045,
+"down+sortie": 0.7388739585876465
+},
+"3": {
+"total": 7.455841064453125,
+"ple": 4.5299530029296875e-06,
+"hc_a+in": 1.7918291091918945,
+"bloc": 0.5564708709716797,
+"hc_m+gate_up": 3.7757906913757324,
+"down+sortie": 0.7311580181121826
+},
+"final+tete": 3.9681506156921387
+}
+[relecture smoke] 2096 matrices E8 décodées, 0 différentes des poids évalués ; 465 petits tenseurs, 0 différents ; 18s
+{'e8_matrices': 2096, 'e8_mismatch': 0, 'raw_tensors': 465, 'raw_mismatch': 0, 'seconds': 18.159459352493286}
+[q4_model] restauré 971 tenseurs, 70.08 Go en 8.1s
+restauration 8s
+[apres_restauration] P-Q-dev KL agentique=0.00000 [0.00000 ; 0.00000] | globale (moy. domaines)=0.00000 | par jeton=0.00000 | top1=100.00%
+      domaines : agenti:0.0000 code:0.0000 math:0.0000 conver:0.0000 encycl:0.0000 long:0.0000
+      agentique par segment : model_text:0.0000(2867) model_thinking:0.0000(949) model_tool_call:0.0000(3304) user:0.0000(3127) tools_decl:0.0000(4097) tool_response:0.0000(29671) system:0.0000(200) special:0.0000(1008)
+      écrit par le modèle : 0.00000 (7330) ; lu : 0.00000 (37893) ; existing:0.0000 teacher_generated:0.0000
+
+[job 004_smoke_pass OK in 102.4s]

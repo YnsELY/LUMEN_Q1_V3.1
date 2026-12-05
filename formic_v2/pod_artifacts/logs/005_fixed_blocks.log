@@ -1,0 +1,4 @@
+fixed_mtp {'vid': 'fixed_mtp', 'multiplier': 0.25822, 'target_bpw': 4.0, 'e8_params': 857997312, 'ideal_bpw': 4.00007, 'e8_bytes_real': 428080154, 'real_bpw': 3.99144, 'small_params': 627456, 'small_bytes': 1255269, 'total_bytes': 429335423, 'files': 541, 'reread_mismatch': 0, 'seconds': 5.83849, 'e8_tensors': 18, 'raw_tensors': 13}
+fixed_vision {'vid': 'fixed_vision', 'multiplier': 0.12972, 'target_bpw': 5.0, 'e8_params': 446164992, 'ideal_bpw': 5.00288, 'e8_bytes_real': 278562697, 'real_bpw': 4.99479, 'small_params': 406256, 'small_bytes': 818037, 'total_bytes': 279380734, 'files': 333, 'reread_mismatch': 1, 'seconds': 2.03358, 'e8_tensors': 112, 'raw_tensors': 221}
+
+[job 005_fixed_blocks OK in 13.3s]

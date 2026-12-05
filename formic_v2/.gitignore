@@ -1,0 +1,4 @@
+__pycache__/
+*.so
+# manifestes des variantes de la phase C (4,7 Mo chacun) : gardés dans l'archive d'export, pas dans le dépôt
+results/manifests/manifest_V*.json

@@ -1,0 +1,1211 @@
+{
+ "vid": "T0",
+ "rows": 64,
+ "A_restore_one": {
+  "experts": {
+   "kl_macro": 0.1909262763899077,
+   "kl_token": 0.6384996513587997,
+   "by_domain": {
+    "agentic": 0.8537253434236657,
+    "reasoning": 0.22341046272340406,
+    "code": 0.04544156250302857,
+    "math": 0.04210406370569088,
+    "conversation": 0.12292051460743313,
+    "multilingual": 0.09261129519657908,
+    "encyclopedic": 0.06537813876652028,
+    "long": 0.08181883019293988
+   },
+   "agentic_by_segment": {
+    "model_text": {
+     "kl": 0.05539993762995944,
+     "positions": 6942
+    },
+    "model_thinking": {
+     "kl": 0.06347548613749787,
+     "positions": 1322
+    },
+    "model_tool_call": {
+     "kl": 0.007839336596392696,
+     "positions": 10566
+    },
+    "user": {
+     "kl": 0.6201500058403759,
+     "positions": 9493
+    },
+    "tools_decl": {
+     "kl": 0.9561862635251568,
+     "positions": 24725
+    },
+    "tool_response": {
+     "kl": 1.0646763309663336,
+     "positions": 80055
+    },
+    "system": {
+     "kl": 0.5540931426629914,
+     "positions": 769
+    },
+    "special": {
+     "kl": 0.34172432268680714,
+     "positions": 2830
+    }
+   },
+   "agentic_written": 0.030514720743860132,
+   "agentic_read": 0.9897984924410991,
+   "agentic_by_kind": {
+    "existing": 0.8833398993109962,
+    "teacher_generated": 0.8086770499341772
+   }
+  },
+  "deltanet": {
+   "kl_macro": 0.3319271924221993,
+   "kl_token": 0.8496504279254162,
+   "by_domain": {
+    "agentic": 1.0960978152949827,
+    "reasoning": 0.35074494765764375,
+    "code": 0.1470664683096085,
+    "math": 0.11340068565224352,
+    "conversation": 0.2392983077902632,
+    "multilingual": 0.2986818552176913,
+    "encyclopedic": 0.18807900905043595,
+    "long": 0.22204845040472543
+   },
+   "agentic_by_segment": {
+    "model_text": {
+     "kl": 0.12011075985074082,
+     "positions": 6942
+    },
+    "model_thinking": {
+     "kl": 0.12336821190608324,
+     "positions": 1322
+    },
+    "model_tool_call": {
+     "kl": 0.023776294161981838,
+     "positions": 10566
+    },
+    "user": {
+     "kl": 0.94419019234557,
+     "positions": 9493
+    },
+    "tools_decl": {
+     "kl": 1.3168530698333718,
+     "positions": 24725
+    },
+    "tool_response": {
+     "kl": 1.299748851478426,
+     "positions": 80055
+    },
+    "system": {
+     "kl": 1.1338404694958162,
+     "positions": 769
+    },
+    "special": {
+     "kl": 0.7579273065728975,
+     "positions": 2830
+    }
+   },
+   "agentic_written": 0.06995418000626487,
+   "agentic_read": 1.2657149120027382,
+   "agentic_by_kind": {
+    "existing": 1.1148760186865223,
+    "teacher_generated": 1.0675332803140862
+   }
+  },
+  "qsa": {
+   "kl_macro": 0.34104687694291047,
+   "kl_token": 0.8676585726657879,
+   "by_domain": {
+    "agentic": 1.1181758459513222,
+    "reasoning": 0.35106565543298224,
+    "code": 0.15628656740891966,
+    "math": 0.11563092633267737,
+    "conversation": 0.25493573348593707,
+    "multilingual": 0.307340590995504,
+    "encyclopedic": 0.19593764306267428,
+    "long": 0.22900205287326686
+   },
+   "agentic_by_segment": {
+    "model_text": {
+     "kl": 0.12293374820149,
+     "positions": 6942
+    },
+    "model_thinking": {
+     "kl": 0.12848516435520502,
+     "positions": 1322
+    },
+    "model_tool_call": {
+     "kl": 0.0252815975672167,
+     "positions": 10566
+    },
+    "user": {
+     "kl": 0.9570692895636718,
+     "positions": 9493
+    },
+    "tools_decl": {
+     "kl": 1.3721396249300613,
+     "positions": 24725
+    },
+    "tool_response": {
+     "kl": 1.3176128344975488,
+     "positions": 80055
+    },
+    "system": {
+     "kl": 1.185818767381038,
+     "positions": 769
+    },
+    "special": {
+     "kl": 0.7637754685544588,
+     "positions": 2830
+    }
+   },
+   "agentic_written": 0.07180118324836245,
+   "agentic_read": 1.291137043831087,
+   "agentic_by_kind": {
+    "existing": 1.14136256940037,
+    "teacher_generated": 1.0829052740418117
+   }
+  },
+  "partage": {
+   "kl_macro": 0.34430433132721544,
+   "kl_token": 0.8749314372317276,
+   "by_domain": {
+    "agentic": 1.1275053733974398,
+    "reasoning": 0.35889978764492314,
+    "code": 0.15873617945204094,
+    "math": 0.11788777601679798,
+    "conversation": 0.2565318790719716,
+    "multilingual": 0.30746411178693794,
+    "encyclopedic": 0.1965998477276028,
+    "long": 0.23080969552000935
+   },
+   "agentic_by_segment": {
+    "model_text": {
+     "kl": 0.12998419038932232,
+     "positions": 6942
+    },
+    "model_thinking": {
+     "kl": 0.12845448691626346,
+     "positions": 1322
+    },
+    "model_tool_call": {
+     "kl": 0.024482156692726985,
+     "positions": 10566
+    },
+    "user": {
+     "kl": 0.9843070823547175,
+     "positions": 9493
+    },
+    "tools_decl": {
+     "kl": 1.365802716153738,
+     "positions": 24725
+    },
+    "tool_response": {
+     "kl": 1.3318437563617431,
+     "positions": 80055
+    },
+    "system": {
+     "kl": 1.1410929384504043,
+     "positions": 769
+    },
+    "special": {
+     "kl": 0.7737252050435721,
+     "positions": 2830
+    }
+   },
+   "agentic_written": 0.07461107923467297,
+   "agentic_read": 1.3015442381084237,
+   "agentic_by_kind": {
+    "existing": 1.149877631078245,
+    "teacher_generated": 1.0934737291660803
+   }
+  },
+  "tete": {
+   "kl_macro": 0.33594876009645014,
+   "kl_token": 0.8707318186453092,
+   "by_domain": {
+    "agentic": 1.125635409488495,
+    "reasoning": 0.3597012460914757,
+    "code": 0.15383103448025554,
+    "math": 0.11080799612228308,
+    "conversation": 0.2495810710536808,
+    "multilingual": 0.29195889359172433,
+    "encyclopedic": 0.18208186652103436,
+    "long": 0.2139925634226524
+   },
+   "agentic_by_segment": {
+    "model_text": {
+     "kl": 0.12077264316039453,
+     "positions": 6942
+    },
+    "model_thinking": {
+     "kl": 0.11913038195149879,
+     "positions": 1322
+    },
+    "model_tool_call": {
+     "kl": 0.02370526503981029,
+     "positions": 10566
+    },
+    "user": {
+     "kl": 0.9748780409407789,
+     "positions": 9493
+    },
+    "tools_decl": {
+     "kl": 1.3646988329900105,
+     "positions": 24725
+    },
+    "tool_response": {
+     "kl": 1.3306667562955823,
+     "positions": 80055
+    },
+    "system": {
+     "kl": 1.1690360249922567,
+     "positions": 769
+    },
+    "special": {
+     "kl": 0.7802247692351708,
+     "positions": 2830
+    }
+   },
+   "agentic_written": 0.07081697314386727,
+   "agentic_read": 1.2999923265649724,
+   "agentic_by_kind": {
+    "existing": 1.1458810711751823,
+    "teacher_generated": 1.0948386447819554
+   }
+  },
+  "ple_table": {
+   "kl_macro": 0.3477150549133624,
+   "kl_token": 0.879724851498176,
+   "by_domain": {
+    "agentic": 1.1331171337193937,
+    "reasoning": 0.37146454509456234,
+    "code": 0.15291376486815644,
+    "math": 0.11810970503420028,
+    "conversation": 0.2600789611697051,
+    "multilingual": 0.30853184981236575,
+    "encyclopedic": 0.20176538567657,
+    "long": 0.23573909393194553
+   },
+   "agentic_by_segment": {
+    "model_text": {
+     "kl": 0.1293826470479526,
+     "positions": 6942
+    },
+    "model_thinking": {
+     "kl": 0.13474838123648192,
+     "positions": 1322
+    },
+    "model_tool_call": {
+     "kl": 0.02491255954754295,
+     "positions": 10566
+    },
+    "user": {
+     "kl": 0.9953979357445542,
+     "positions": 9493
+    },
+    "tools_decl": {
+     "kl": 1.3670188424943606,
+     "positions": 24725
+    },
+    "tool_response": {
+     "kl": 1.3401532522024568,
+     "positions": 80055
+    },
+    "system": {
+     "kl": 1.197137135103701,
+     "positions": 769
+    },
+    "special": {
+     "kl": 0.7436113311198534,
+     "positions": 2830
+    }
+   },
+   "agentic_written": 0.07465172394317318,
+   "agentic_read": 1.3080768797020441,
+   "agentic_by_kind": {
+    "existing": 1.155746944370848,
+    "teacher_generated": 1.0986937118144122
+   }
+  }
+ },
+ "B_only_one": {
+  "experts": {
+   "kl_macro": 0.3067599146006061,
+   "kl_token": 0.8029600831875058,
+   "by_domain": {
+    "agentic": 1.0392897629627902,
+    "reasoning": 0.3275525638549967,
+    "code": 0.13179348635661225,
+    "math": 0.10471515872988389,
+    "conversation": 0.22580085073512304,
+    "multilingual": 0.2734900740595371,
+    "encyclopedic": 0.16241096243569905,
+    "long": 0.18902645767020645
+   },
+   "agentic_by_segment": {
+    "model_text": {
+     "kl": 0.11027921339091773,
+     "positions": 6942
+    },
+    "model_thinking": {
+     "kl": 0.09387726510500724,
+     "positions": 1322
+    },
+    "model_tool_call": {
+     "kl": 0.020566963346171134,
+     "positions": 10566
+    },
+    "user": {
+     "kl": 0.8974508343189205,
+     "positions": 9493
+    },
+    "tools_decl": {
+     "kl": 1.2365428669035026,
+     "positions": 24725
+    },
+    "tool_response": {
+     "kl": 1.2356306971528364,
+     "positions": 80055
+    },
+    "system": {
+     "kl": 1.1159198677868363,
+     "positions": 769
+    },
+    "special": {
+     "kl": 0.7407892596177232,
+     "positions": 2830
+    }
+   },
+   "agentic_written": 0.06219417449056863,
+   "agentic_read": 1.2007994300533864,
+   "agentic_by_kind": {
+    "existing": 1.0626882260447528,
+    "teacher_generated": 1.0036971025113082
+   }
+  },
+  "deltanet": {
+   "kl_macro": 0.15288598530317618,
+   "kl_token": 0.5613849941967393,
+   "by_domain": {
+    "agentic": 0.7583910794522656,
+    "reasoning": 0.1962687804937697,
+    "code": 0.02537186874798457,
+    "math": 0.027962602560802203,
+    "conversation": 0.07899772096269317,
+    "multilingual": 0.05309857587204959,
+    "encyclopedic": 0.03636247395084226,
+    "long": 0.04663478038500241
+   },
+   "agentic_by_segment": {
+    "model_text": {
+     "kl": 0.03911049540698199,
+     "positions": 6942
+    },
+    "model_thinking": {
+     "kl": 0.03463604180392703,
+     "positions": 1322
+    },
+    "model_tool_call": {
+     "kl": 0.006276601922973006,
+     "positions": 10566
+    },
+    "user": {
+     "kl": 0.5086017443676412,
+     "positions": 9493
+    },
+    "tools_decl": {
+     "kl": 0.849364346833838,
+     "positions": 24725
+    },
+    "tool_response": {
+     "kl": 0.9528614442419648,
+     "positions": 80055
+    },
+    "system": {
+     "kl": 0.4351138670104994,
+     "positions": 769
+    },
+    "special": {
+     "kl": 0.29871008611845845,
+     "positions": 2830
+    }
+   },
+   "agentic_written": 0.02166493065084109,
+   "agentic_read": 0.8801687196685152,
+   "agentic_by_kind": {
+    "existing": 0.7950255867148782,
+    "teacher_generated": 0.7026643604264045
+   }
+  },
+  "qsa": {
+   "kl_macro": 0.12830055968672452,
+   "kl_token": 0.49667442711606874,
+   "by_domain": {
+    "agentic": 0.6742614993160351,
+    "reasoning": 0.15876974597806645,
+    "code": 0.01297142113711286,
+    "math": 0.02098913867285904,
+    "conversation": 0.06549815331595629,
+    "multilingual": 0.03640642232500753,
+    "encyclopedic": 0.02623421461993361,
+    "long": 0.031273882128825224
+   },
+   "agentic_by_segment": {
+    "model_text": {
+     "kl": 0.029609593200700945,
+     "positions": 6942
+    },
+    "model_thinking": {
+     "kl": 0.03215282000449192,
+     "positions": 1322
+    },
+    "model_tool_call": {
+     "kl": 0.006119021157712101,
+     "positions": 10566
+    },
+    "user": {
+     "kl": 0.4312974146302118,
+     "positions": 9493
+    },
+    "tools_decl": {
+     "kl": 0.7112194290098149,
+     "positions": 24725
+    },
+    "tool_response": {
+     "kl": 0.8647485710692162,
+     "positions": 80055
+    },
+    "system": {
+     "kl": 0.31465713081564856,
+     "positions": 769
+    },
+    "special": {
+     "kl": 0.25143503463158773,
+     "positions": 2830
+    }
+   },
+   "agentic_written": 0.017439151626340115,
+   "agentic_read": 0.7828313874258533,
+   "agentic_by_kind": {
+    "existing": 0.7135986947890873,
+    "teacher_generated": 0.6144235759156191
+   }
+  },
+  "partage": {
+   "kl_macro": 0.11712081538449115,
+   "kl_token": 0.4611249555168377,
+   "by_domain": {
+    "agentic": 0.6269969268662531,
+    "reasoning": 0.148335480362543,
+    "code": 0.011399534819364609,
+    "math": 0.01636211958865745,
+    "conversation": 0.05198137091049247,
+    "multilingual": 0.0324362284966185,
+    "encyclopedic": 0.022063334734718464,
+    "long": 0.027391527297281587
+   },
+   "agentic_by_segment": {
+    "model_text": {
+     "kl": 0.02740568458105035,
+     "positions": 6942
+    },
+    "model_thinking": {
+     "kl": 0.02471708752426657,
+     "positions": 1322
+    },
+    "model_tool_call": {
+     "kl": 0.0035129207162980904,
+     "positions": 10566
+    },
+    "user": {
+     "kl": 0.39148285114049425,
+     "positions": 9493
+    },
+    "tools_decl": {
+     "kl": 0.7143902416434256,
+     "positions": 24725
+    },
+    "tool_response": {
+     "kl": 0.7900832081634945,
+     "positions": 80055
+    },
+    "system": {
+     "kl": 0.31645136035972965,
+     "positions": 769
+    },
+    "special": {
+     "kl": 0.20444606641618784,
+     "positions": 2830
+    }
+   },
+   "agentic_written": 0.014607915608768991,
+   "agentic_read": 0.7282221769902306,
+   "agentic_by_kind": {
+    "existing": 0.6650977508815933,
+    "teacher_generated": 0.569039714576311
+   }
+  },
+  "tete": {
+   "kl_macro": 0.012082344803253249,
+   "kl_token": 0.010065199176709842,
+   "by_domain": {
+    "agentic": 0.008767749612515065,
+    "reasoning": 0.00650482044169851,
+    "code": 0.0055649835273178655,
+    "math": 0.006449714158254306,
+    "conversation": 0.010723948367860264,
+    "multilingual": 0.019515948733315778,
+    "encyclopedic": 0.017044127374572886,
+    "long": 0.022087466210491312
+   },
+   "agentic_by_segment": {
+    "model_text": {
+     "kl": 0.006695154517335425,
+     "positions": 6942
+    },
+    "model_thinking": {
+     "kl": 0.011300775982393494,
+     "positions": 1322
+    },
+    "model_tool_call": {
+     "kl": 0.0005818498620319127,
+     "positions": 10566
+    },
+    "user": {
+     "kl": 0.008480861181533366,
+     "positions": 9493
+    },
+    "tools_decl": {
+     "kl": 0.014336461154409098,
+     "positions": 24725
+    },
+    "tool_response": {
+     "kl": 0.008267220559293293,
+     "positions": 80055
+    },
+    "system": {
+     "kl": 0.014616166555594856,
+     "positions": 769
+    },
+    "special": {
+     "kl": 0.008110848828692644,
+     "positions": 2830
+    }
+   },
+   "agentic_written": 0.0035682626837683323,
+   "agentic_read": 0.009627202272839567,
+   "agentic_by_kind": {
+    "existing": 0.008477496393247184,
+    "teacher_generated": 0.009209269392774276
+   }
+  },
+  "embed": {
+   "kl_macro": 0.11970393504085608,
+   "kl_token": 0.48410023737552765,
+   "by_domain": {
+    "agentic": 0.6595950980654961,
+    "reasoning": 0.14051131975774717,
+    "code": 0.008996527195152279,
+    "math": 0.01641332621413134,
+    "conversation": 0.05430789738167471,
+    "multilingual": 0.03096182455784374,
+    "encyclopedic": 0.02107055779888615,
+    "long": 0.02577492935591716
+   },
+   "agentic_by_segment": {
+    "model_text": {
+     "kl": 0.025316340408995434,
+     "positions": 6942
+    },
+    "model_thinking": {
+     "kl": 0.025620915011553766,
+     "positions": 1322
+    },
+    "model_tool_call": {
+     "kl": 0.0029212000955575815,
+     "positions": 10566
+    },
+    "user": {
+     "kl": 0.41927650839577757,
+     "positions": 9493
+    },
+    "tools_decl": {
+     "kl": 0.7408546224378557,
+     "positions": 24725
+    },
+    "tool_response": {
+     "kl": 0.8340135564503548,
+     "positions": 80055
+    },
+    "system": {
+     "kl": 0.3436218069199769,
+     "positions": 769
+    },
+    "special": {
+     "kl": 0.21147135888465587,
+     "positions": 2830
+    }
+   },
+   "agentic_written": 0.013610462459802766,
+   "agentic_read": 0.7663735593268441,
+   "agentic_by_kind": {
+    "existing": 0.7033940765459449,
+    "teacher_generated": 0.5929701165991649
+   }
+  },
+  "ple_table": {
+   "kl_macro": 0.11606081954089334,
+   "kl_token": 0.4598405103477858,
+   "by_domain": {
+    "agentic": 0.6255412215255216,
+    "reasoning": 0.13883741608650085,
+    "code": 0.014895304017376418,
+    "math": 0.01724079342579732,
+    "conversation": 0.06261519996876672,
+    "multilingual": 0.028673401703723053,
+    "encyclopedic": 0.018366694650851445,
+    "long": 0.02231652494860936
+   },
+   "agentic_by_segment": {
+    "model_text": {
+     "kl": 0.02165812142352306,
+     "positions": 6942
+    },
+    "model_thinking": {
+     "kl": 0.02301193597018944,
+     "positions": 1322
+    },
+    "model_tool_call": {
+     "kl": 0.0028822451871689954,
+     "positions": 10566
+    },
+    "user": {
+     "kl": 0.40778129786146217,
+     "positions": 9493
+    },
+    "tools_decl": {
+     "kl": 0.7162864313792776,
+     "positions": 24725
+    },
+    "tool_response": {
+     "kl": 0.7861785593266667,
+     "positions": 80055
+    },
+    "system": {
+     "kl": 0.33637757827832576,
+     "positions": 769
+    },
+    "special": {
+     "kl": 0.1851805664366396,
+     "positions": 2830
+    }
+   },
+   "agentic_written": 0.012137620421096281,
+   "agentic_read": 0.7269341789550542,
+   "agentic_by_kind": {
+    "existing": 0.6660507425079515,
+    "teacher_generated": 0.5639200107507282
+   }
+  },
+  "experts_0-9": {
+   "kl_macro": 0.1647451299396054,
+   "kl_token": 0.5943508011930023,
+   "by_domain": {
+    "agentic": 0.8014697187011823,
+    "reasoning": 0.21784561582669673,
+    "code": 0.01788903517536661,
+    "math": 0.029636654878674666,
+    "conversation": 0.09104345325745017,
+    "multilingual": 0.06339431339627456,
+    "encyclopedic": 0.03885866337887426,
+    "long": 0.057823584902323984
+   },
+   "agentic_by_segment": {
+    "model_text": {
+     "kl": 0.041994693418397254,
+     "positions": 6942
+    },
+    "model_thinking": {
+     "kl": 0.03343852453241983,
+     "positions": 1322
+    },
+    "model_tool_call": {
+     "kl": 0.006962906103915362,
+     "positions": 10566
+    },
+    "user": {
+     "kl": 0.6080326365084011,
+     "positions": 9493
+    },
+    "tools_decl": {
+     "kl": 0.858066624953835,
+     "positions": 24725
+    },
+    "tool_response": {
+     "kl": 1.0117171521171358,
+     "positions": 80055
+    },
+    "system": {
+     "kl": 0.4547903708516307,
+     "positions": 769
+    },
+    "special": {
+     "kl": 0.2907098941952846,
+     "positions": 2830
+    }
+   },
+   "agentic_written": 0.023490984848123644,
+   "agentic_read": 0.9300662324820267,
+   "agentic_by_kind": {
+    "existing": 0.8401279389753827,
+    "teacher_generated": 0.7426646209877807
+   }
+  },
+  "experts_10-19": {
+   "kl_macro": 0.1616999485629891,
+   "kl_token": 0.5349825727310058,
+   "by_domain": {
+    "agentic": 0.7149787146528656,
+    "reasoning": 0.2170073989098843,
+    "code": 0.02460529062859624,
+    "math": 0.040763863770463614,
+    "conversation": 0.10261799615073831,
+    "multilingual": 0.07733109573412474,
+    "encyclopedic": 0.053353224253618325,
+    "long": 0.06294200440362185
+   },
+   "agentic_by_segment": {
+    "model_text": {
+     "kl": 0.06164358686088347,
+     "positions": 6942
+    },
+    "model_thinking": {
+     "kl": 0.05241701997149402,
+     "positions": 1322
+    },
+    "model_tool_call": {
+     "kl": 0.009052452212611571,
+     "positions": 10566
+    },
+    "user": {
+     "kl": 0.5621555108611583,
+     "positions": 9493
+    },
+    "tools_decl": {
+     "kl": 0.867379056146758,
+     "positions": 24725
+    },
+    "tool_response": {
+     "kl": 0.8561855438909926,
+     "positions": 80055
+    },
+    "system": {
+     "kl": 0.68191357949828,
+     "positions": 769
+    },
+    "special": {
+     "kl": 0.45842129800205506,
+     "positions": 2830
+    }
+   },
+   "agentic_written": 0.0337708020112963,
+   "agentic_read": 0.8275794309883556,
+   "agentic_by_kind": {
+    "existing": 0.7424037726617252,
+    "teacher_generated": 0.6732609841270503
+   }
+  },
+  "experts_20-29": {
+   "kl_macro": 0.11145506765330951,
+   "kl_token": 0.2751619368631637,
+   "by_domain": {
+    "agentic": 0.3533286798547591,
+    "reasoning": 0.1144059758476803,
+    "code": 0.0658658186402638,
+    "math": 0.05210091865207915,
+    "conversation": 0.08267575018982364,
+    "multilingual": 0.09423992010709707,
+    "encyclopedic": 0.06417622079597263,
+    "long": 0.06484725713880037
+   },
+   "agentic_by_segment": {
+    "model_text": {
+     "kl": 0.04877806570166518,
+     "positions": 6942
+    },
+    "model_thinking": {
+     "kl": 0.03740070883579577,
+     "positions": 1322
+    },
+    "model_tool_call": {
+     "kl": 0.008376035722966562,
+     "positions": 10566
+    },
+    "user": {
+     "kl": 0.34044882868792387,
+     "positions": 9493
+    },
+    "tools_decl": {
+     "kl": 0.5143541534947711,
+     "positions": 24725
+    },
+    "tool_response": {
+     "kl": 0.3794581694694566,
+     "positions": 80055
+    },
+    "system": {
+     "kl": 0.538816811804324,
+     "positions": 769
+    },
+    "special": {
+     "kl": 0.3826904133664266,
+     "positions": 2830
+    }
+   },
+   "agentic_written": 0.027437258236337417,
+   "agentic_read": 0.4071971197845424,
+   "agentic_by_kind": {
+    "existing": 0.3588564241771085,
+    "teacher_generated": 0.34492013071036426
+   }
+  },
+  "experts_30-39": {
+   "kl_macro": 0.07113487022980029,
+   "kl_token": 0.120424985530427,
+   "by_domain": {
+    "agentic": 0.14225313644541054,
+    "reasoning": 0.04085491465514863,
+    "code": 0.05899278257757643,
+    "math": 0.033895695650683066,
+    "conversation": 0.05598556401556735,
+    "multilingual": 0.11260165306552637,
+    "encyclopedic": 0.059555217219254566,
+    "long": 0.06493999820923542
+   },
+   "agentic_by_segment": {
+    "model_text": {
+     "kl": 0.02351915925203149,
+     "positions": 6942
+    },
+    "model_thinking": {
+     "kl": 0.018348022300294427,
+     "positions": 1322
+    },
+    "model_tool_call": {
+     "kl": 0.004195902318933309,
+     "positions": 10566
+    },
+    "user": {
+     "kl": 0.14458461005751827,
+     "positions": 9493
+    },
+    "tools_decl": {
+     "kl": 0.23808041931990973,
+     "positions": 24725
+    },
+    "tool_response": {
+     "kl": 0.1374494696440585,
+     "positions": 80055
+    },
+    "system": {
+     "kl": 0.2804965047049089,
+     "positions": 769
+    },
+    "special": {
+     "kl": 0.26011628622477223,
+     "positions": 2830
+    }
+   },
+   "agentic_written": 0.012996944900318016,
+   "agentic_read": 0.16361862485017128,
+   "agentic_by_kind": {
+    "existing": 0.14128435034326323,
+    "teacher_generated": 0.14372680908207305
+   }
+  }
+ },
+ "params": {
+  "embed": 508559360,
+  "petits": 4363392,
+  "deltanet": 1010565120,
+  "routeur": 20971520,
+  "experts": 32212254720,
+  "partage": 125829120,
+  "hc": 339738624,
+  "ple_proj": 21028864,
+  "qsa": 272629760,
+  "indexeur": 13107200,
+  "tete": 508559360
+ },
+ "student": {
+  "kl_macro": 0.3483259772268107,
+  "kl_token": 0.880995841131155,
+  "by_domain": {
+   "agentic": 1.1345363678779923,
+   "reasoning": 0.36610448051207795,
+   "code": 0.1594742188515819,
+   "math": 0.11751684827369582,
+   "conversation": 0.2608987024631669,
+   "multilingual": 0.3126583018143605,
+   "encyclopedic": 0.20041680546317175,
+   "long": 0.2350020925584384
+  },
+  "agentic_by_segment": {
+   "model_text": {
+    "kl": 0.12734736387551907,
+    "positions": 6942
+   },
+   "model_thinking": {
+    "kl": 0.13095057486438086,
+    "positions": 1322
+   },
+   "model_tool_call": {
+    "kl": 0.02447442472733772,
+    "positions": 10566
+   },
+   "user": {
+    "kl": 0.9853582394533844,
+    "positions": 9493
+   },
+   "tools_decl": {
+    "kl": 1.3787478064057745,
+    "positions": 24725
+   },
+   "tool_response": {
+    "kl": 1.3389975438422654,
+    "positions": 80055
+   },
+   "system": {
+    "kl": 1.1935236978216548,
+    "positions": 769
+   },
+   "special": {
+    "kl": 0.7854481814708554,
+    "positions": 2830
+   }
+  },
+  "agentic_written": 0.0744306492853342,
+  "agentic_read": 1.3097672498006616,
+  "agentic_by_kind": {
+   "existing": 1.154596080410918,
+   "teacher_generated": 1.1040224604286966
+  }
+ },
+ "C_rtn_screen": {
+  "indexeur@0.47": {
+   "kl_macro": 0.06570790222123672,
+   "kl_token": 0.36365671475694333,
+   "by_domain": {
+    "agentic": 0.5057482170229206,
+    "reasoning": 0.0,
+    "code": 0.0,
+    "math": 0.0,
+    "conversation": 0.0012996100599120717,
+    "multilingual": 0.0,
+    "encyclopedic": 0.0,
+    "long": 0.01861539068706113
+   },
+   "agentic_by_segment": {
+    "model_text": {
+     "kl": 0.008238512546626484,
+     "positions": 6942
+    },
+    "model_thinking": {
+     "kl": 0.012163990666478991,
+     "positions": 1322
+    },
+    "model_tool_call": {
+     "kl": 0.0019031323604692283,
+     "positions": 10566
+    },
+    "user": {
+     "kl": 0.2945163112969492,
+     "positions": 9493
+    },
+    "tools_decl": {
+     "kl": 0.4845414539823532,
+     "positions": 24725
+    },
+    "tool_response": {
+     "kl": 0.6714449298600846,
+     "positions": 80055
+    },
+    "system": {
+     "kl": 0.26677135688627485,
+     "positions": 769
+    },
+    "special": {
+     "kl": 0.1094027883168111,
+     "positions": 2830
+    }
+   },
+   "agentic_written": 0.0052324141846636675,
+   "agentic_read": 0.5884813105336455,
+   "agentic_by_kind": {
+    "existing": 0.5465985599860923,
+    "teacher_generated": 0.44360856360544443
+   }
+  },
+  "indexeur@0.24": {
+   "kl_macro": 0.06548021490967997,
+   "kl_token": 0.36236086408439666,
+   "by_domain": {
+    "agentic": 0.5039426435093819,
+    "reasoning": 0.0,
+    "code": 0.0,
+    "math": 0.0,
+    "conversation": 0.0012494593368856648,
+    "multilingual": 0.0,
+    "encyclopedic": 0.0,
+    "long": 0.01864961643117214
+   },
+   "agentic_by_segment": {
+    "model_text": {
+     "kl": 0.009113352615965025,
+     "positions": 6942
+    },
+    "model_thinking": {
+     "kl": 0.011420703765055988,
+     "positions": 1322
+    },
+    "model_tool_call": {
+     "kl": 0.001612347378233504,
+     "positions": 10566
+    },
+    "user": {
+     "kl": 0.29504214304879034,
+     "positions": 9493
+    },
+    "tools_decl": {
+     "kl": 0.4802397661175864,
+     "positions": 24725
+    },
+    "tool_response": {
+     "kl": 0.6695846940881011,
+     "positions": 80055
+    },
+    "system": {
+     "kl": 0.24175697329936272,
+     "positions": 769
+    },
+    "special": {
+     "kl": 0.11671061748199396,
+     "positions": 2830
+    }
+   },
+   "agentic_written": 0.005372278075281049,
+   "agentic_read": 0.5863541646466381,
+   "agentic_by_kind": {
+    "existing": 0.5406763064215359,
+    "teacher_generated": 0.44806509349288554
+   }
+  },
+  "hc@0.47": {
+   "kl_macro": 0.22924918326116692,
+   "kl_token": 0.7360260159657924,
+   "by_domain": {
+    "agentic": 0.9804834445536343,
+    "reasoning": 0.2844790145623964,
+    "code": 0.10237178467965821,
+    "math": 0.05349953001289165,
+    "conversation": 0.14596410074684177,
+    "multilingual": 0.10546401149995628,
+    "encyclopedic": 0.07502437283113868,
+    "long": 0.08670720720281794
+   },
+   "agentic_by_segment": {
+    "model_text": {
+     "kl": 0.06947097790013632,
+     "positions": 6942
+    },
+    "model_thinking": {
+     "kl": 0.06422589310000518,
+     "positions": 1322
+    },
+    "model_tool_call": {
+     "kl": 0.010135871654019645,
+     "positions": 10566
+    },
+    "user": {
+     "kl": 0.721275396775592,
+     "positions": 9493
+    },
+    "tools_decl": {
+     "kl": 1.0972324869761145,
+     "positions": 24725
+    },
+    "tool_response": {
+     "kl": 1.220406527012441,
+     "positions": 80055
+    },
+    "system": {
+     "kl": 0.6068623449619855,
+     "positions": 769
+    },
+    "special": {
+     "kl": 0.43014693034690465,
+     "positions": 2830
+    }
+   },
+   "agentic_written": 0.03781788268199806,
+   "agentic_read": 1.1363019774299452,
+   "agentic_by_kind": {
+    "existing": 1.0026272314728,
+    "teacher_generated": 0.9467993394838697
+   }
+  },
+  "hc@0.24": {
+   "kl_macro": 0.16781272455289512,
+   "kl_token": 0.606164373551066,
+   "by_domain": {
+    "agentic": 0.8172273272669428,
+    "reasoning": 0.18136943979758943,
+    "code": 0.06615122519749671,
+    "math": 0.03420545909889727,
+    "conversation": 0.09302192716103681,
+    "multilingual": 0.05657587644057532,
+    "encyclopedic": 0.03823283542780511,
+    "long": 0.05571770603281752
+   },
+   "agentic_by_segment": {
+    "model_text": {
+     "kl": 0.04137915742007998,
+     "positions": 6942
+    },
+    "model_thinking": {
+     "kl": 0.03722249539939466,
+     "positions": 1322
+    },
+    "model_tool_call": {
+     "kl": 0.005896885348671883,
+     "positions": 10566
+    },
+    "user": {
+     "kl": 0.5361131397487997,
+     "positions": 9493
+    },
+    "tools_decl": {
+     "kl": 0.9672825804221291,
+     "positions": 24725
+    },
+    "tool_response": {
+     "kl": 1.0127674437594552,
+     "positions": 80055
+    },
+    "system": {
+     "kl": 0.4849401895866244,
+     "positions": 769
+    },
+    "special": {
+     "kl": 0.30474939900901404,
+     "positions": 2830
+    }
+   },
+   "agentic_written": 0.02227437808305335,
+   "agentic_read": 0.9486296052939375,
+   "agentic_by_kind": {
+    "existing": 0.8444214128580243,
+    "teacher_generated": 0.7758609413064027
+   }
+  }
+ }
+}

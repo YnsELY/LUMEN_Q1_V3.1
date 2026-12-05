@@ -1,0 +1,30 @@
+{
+ "enregistre_utc": "2026-12-04T20:43:00Z",
+ "enregistre_avant": "toute mesure de variante (seuls le chargement du professeur, les générations du professeur et la construction des données ont tourné)",
+ "source": "mandat PROMPT_AGENT_FORMIC_V2_QWEN4.md § 2 bis point 4, recopié",
+ "regle_de_decision": {
+  "critere_principal": "KL agentique sur la sélection (P-Q dev, domaine `agentic`, toutes les positions notées)",
+  "condition_de_retenue": "une variante n'est retenue que si elle baisse la KL agentique au-delà de l'intervalle de confiance ET ne dégrade pas la KL globale au-delà de son intervalle",
+  "departage": "en cas d'égalité sur l'agentique, la KL globale départage",
+  "pour_information": "KL agentique restreinte aux jetons que le modèle écrit (segments marqués `trainable` par le codeur officiel : raisonnement, réponse, appels d'outil, </think>, <|im_end|>)"
+ },
+ "definitions_operationnelles": {
+  "kl": "KL(professeur BF16 || élève) exacte sur les 248 320 entrées, en nats, moyenne par position notée ; position t = prédiction du jeton t+1, segment = celui du jeton prédit",
+  "kl_agentique": "moyenne par position sur toutes les fenêtres agentiques (conversations existantes ET sessions écrites par le professeur), rapportée aussi séparément pour les deux sortes de traces et par segment",
+  "kl_globale": "moyenne simple des KL des 8 domaines texte (agentic, reasoning, code, math, conversation, multilingual, encyclopedic, long) ; la KL moyenne par position sur tout le protocole est rapportée à côté",
+  "intervalle": "bootstrap apparié des fenêtres (2000 tirages, graine 0), stratifié par domaine, sur le rapport KL(variante)/KL(référence) - 1, IC à 95 %",
+  "baisse_au_dela_de_l_intervalle": "borne haute de l'IC 95 % du rapport agentique < 0",
+  "ne_degrade_pas_la_globale": "l'IC 95 % du rapport global ne se situe pas entièrement au-dessus de 0 (borne basse <= 0)",
+  "egalite_agentique": "l'IC 95 % du rapport agentique entre deux variantes contient 0",
+  "reference": "le témoin (F1 + V4 transposée, § 6.1) puis, à chaque étape, la meilleure variante déjà retenue",
+  "budget": "toutes les variantes comparées visent le même total d'octets RÉELS du cœur en VRAM (fichiers FE8 des matrices E8 du texte + petits tenseurs bruts + bloc MTP) ; la table PLE est à débit fixe, identique pour toutes ; l'écart réel est rapporté"
+ },
+ "confirmation": "moitié `conf` de P-Q : évaluée dans des fichiers scellés (/workspace/work_v2/sealed), jamais affichée avant results/selection.lock.json ; lue une fois, sur les finalistes gelés",
+ "verification_de_comportement": "au moins 200 tâches d'appel d'outil, en glouton : taux d'appels valides (appel qui se parse, outil attendu, arguments attendus) de l'élève contre celui du BF16 ; ce n'est pas un pourcentage de capacité",
+ "graines": {
+  "donnees": 2468,
+  "sessions_du_professeur": 4242,
+  "bootstrap": 0
+ },
+ "reponse_operateur_2026-12-05T00:34Z": "Question posée le 04/12 à 21:27 UTC (plancher de 0,55 de la KL agentique tout jeton : faut-il prendre la KL des jetons écrits comme critère principal ?). Réponse : « Fais ce qui te semble le mieux. Le but, ce n'est pas d'aller en dessous de 0,55 de KL si on ne peut pas. Le but, c'est d'avoir la KL la plus basse possible sur l'entièreté du modèle et en particulier sur la partie agentique. » Décision de l'agent : règle de décision INCHANGÉE ; KL des jetons écrits rapportée à côté."
+}

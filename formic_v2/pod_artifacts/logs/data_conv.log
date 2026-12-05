@@ -1,0 +1,9 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+20:26:23 conv chat {'dev_exist': 12, 'conf_exist': 12, 'dev_gen': 8, 'conf_gen': 8}
+20:26:23 conv reasoning {'dev': 12, 'conf': 12}
+20:26:23 conv toolace {'dev_exist': 10, 'conf_exist': 10, 'dev_gen': 12, 'conf_gen': 12} réserve d'outils 1683
+20:26:26 conv glaive {'dev_exist': 6, 'conf_exist': 6, 'dev_gen': 4, 'conf_gen': 4}
+20:26:28 conv swesmith {'dev': 12, 'conf': 12} longues {'dev': 3, 'conf': 3}
+20:26:28 conv openhands {'dev': 12, 'conf': 12} longues {'dev': 3, 'conf': 3}
+20:26:55 réserves code {'dev': 220, 'conf': 220, 'cal': 900} wiki {'dev': 160, 'conf': 160, 'cal': 700}
+20:26:55 CONV [(('exist', 'conf', 'agentic', 'glaive'), 6), (('exist', 'conf', 'agentic', 'openhands'), 9), (('exist', 'conf', 'agentic', 'openhands_long'), 3), (('exist', 'conf', 'agentic', 'swesmith'), 9), (('exist', 'conf', 'agentic', 'swesmith_long'), 3), (('exist', 'conf', 'agentic', 'toolace'), 10), (('exist', 'conf', 'conversation', 'ultrachat'), 12), (('exist', 'dev', 'agentic', 'glaive'), 6), (('exist', 'dev', 'agentic', 'openhands'), 9), (('exist', 'dev', 'agentic', 'openhands_long'), 3), (('exist', 'dev', 'agentic', 'swesmith'), 9), (('exist', 'dev', 'agentic', 'swesmith_long'), 3), (('exist', 'dev', 'agentic', 'toolace'), 10), (('exist', 'dev', 'conversation', 'ultrachat'), 12), (('gen', 'conf', 'agentic', 'glaive_gen'), 4), (('gen', 'conf', 'agentic', 'many_tools'), 4), (('gen', 'conf', 'agentic', 'toolace_gen'), 8), (('gen', 'conf', 'conversation', 'ultrachat_gen'), 8), (('gen', 'conf', 'reasoning', 'openthoughts'), 12), (('gen', 'dev', 'agentic', 'glaive_gen'), 4), (('gen', 'dev', 'agentic', 'many_tools'), 4), (('gen', 'dev', 'agentic', 'toolace_gen'), 8), (('gen', 'dev', 'conversation', 'ultrachat_gen'), 8), (('gen', 'dev', 'reasoning', 'openthoughts'), 12)]

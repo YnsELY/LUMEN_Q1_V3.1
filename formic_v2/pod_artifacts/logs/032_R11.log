@@ -1,0 +1,100 @@
+[q4_model] restauré 971 tenseurs, 70.08 Go en 5.6s
+R11 : cœur visé 11.026 Go ; calibration cal_B (793, 2048) ; multiplicateurs {'experts': 0.915445, 'partage': 0.228861, 'deltanet': 0.228861, 'qsa': 0.228861, 'embed': 0.457723, 'tete': 0.228861, 'hc': 0.057215, 'indexeur': None, 'ple_proj': None}
+[q4_model] restauré 971 tenseurs, 70.08 Go en 5.6s
+[R11] couches déchargées en 17s ; états de calibration (793, 2048, 8192) = 24.8 Gio sur le GPU
+[R11] couche 0 (linear) 18s {'ple': 0.0, 'hc_a+in': 3.5, 'bloc': 3.8, 'hc_m+gate_up': 7.9, 'down+sortie': 2.5} ; bpw idéal cumulé 2.6735 ; experts sous le seuil gate_up/down : 9/0 ; pic 76.1 Gio ; 36s
+[R11] couche 1 (linear) 24s {'ple': 5.8, 'hc_a+in': 3.5, 'bloc': 3.8, 'hc_m+gate_up': 7.8, 'down+sortie': 2.5} ; bpw idéal cumulé 2.5531 ; experts sous le seuil gate_up/down : 8/2 ; pic 76.1 Gio ; 60s
+[R11] couche 3 (indexe) 19s {'ple': 0.0, 'hc_a+in': 3.7, 'bloc': 3.9, 'hc_m+gate_up': 8.0, 'down+sortie': 2.5} ; bpw idéal cumulé 2.4663 ; experts sous le seuil gate_up/down : 7/0 ; pic 76.1 Gio ; 97s
+[R11] couche 7 (indexe) 19s {'ple': 0.0, 'hc_a+in': 3.7, 'bloc': 3.9, 'hc_m+gate_up': 7.9, 'down+sortie': 2.5} ; bpw idéal cumulé 2.4151 ; experts sous le seuil gate_up/down : 5/0 ; pic 76.1 Gio ; 172s
+[R11] couche 11 (indexe) 19s {'ple': 0.0, 'hc_a+in': 3.7, 'bloc': 3.9, 'hc_m+gate_up': 7.9, 'down+sortie': 2.5} ; bpw idéal cumulé 2.3964 ; experts sous le seuil gate_up/down : 14/5 ; pic 76.1 Gio ; 246s
+[R11] couche 15 (indexe) 19s {'ple': 0.0, 'hc_a+in': 3.7, 'bloc': 3.9, 'hc_m+gate_up': 7.9, 'down+sortie': 2.5} ; bpw idéal cumulé 2.3863 ; experts sous le seuil gate_up/down : 4/0 ; pic 76.1 Gio ; 321s
+[R11] couche 19 (indexe) 19s {'ple': 0.0, 'hc_a+in': 3.7, 'bloc': 3.9, 'hc_m+gate_up': 7.9, 'down+sortie': 2.5} ; bpw idéal cumulé 2.3801 ; experts sous le seuil gate_up/down : 6/0 ; pic 76.1 Gio ; 395s
+[R11] couche 23 (indexe) 19s {'ple': 0.0, 'hc_a+in': 3.8, 'bloc': 3.9, 'hc_m+gate_up': 8.0, 'down+sortie': 2.5} ; bpw idéal cumulé 2.3759 ; experts sous le seuil gate_up/down : 4/0 ; pic 76.1 Gio ; 471s
+[R11] couche 27 (indexe) 20s {'ple': 0.0, 'hc_a+in': 3.8, 'bloc': 3.9, 'hc_m+gate_up': 8.2, 'down+sortie': 2.5} ; bpw idéal cumulé 2.3727 ; experts sous le seuil gate_up/down : 6/0 ; pic 76.1 Gio ; 550s
+[R11] couche 31 (indexe) 20s {'ple': 0.0, 'hc_a+in': 3.8, 'bloc': 3.9, 'hc_m+gate_up': 8.1, 'down+sortie': 2.6} ; bpw idéal cumulé 2.3703 ; experts sous le seuil gate_up/down : 15/3 ; pic 76.1 Gio ; 628s
+[R11] couche 35 (indexe) 20s {'ple': 0.0, 'hc_a+in': 3.8, 'bloc': 3.9, 'hc_m+gate_up': 8.1, 'down+sortie': 2.6} ; bpw idéal cumulé 2.3682 ; experts sous le seuil gate_up/down : 24/5 ; pic 76.1 Gio ; 706s
+[R11] couche 39 (indexe) 19s {'ple': 0.0, 'hc_a+in': 3.8, 'bloc': 3.9, 'hc_m+gate_up': 8.2, 'down+sortie': 2.6} ; bpw idéal cumulé 2.3664 ; experts sous le seuil gate_up/down : 17/0 ; pic 76.1 Gio ; 783s
+[R11] passe terminée en 807s (retour des couches sur le GPU 17s) ; bpw idéal E8 2.3965 ; octets réels du texte 10596936366 (E8 10470115817, bruts 126820549) ; pic 76.1 Gio
+[R11] cœur réel 11026271789 octets (11.0263 Go), écart au budget -0.001 %
+[R11] P-Q-dev KL agentique=0.95498 [0.88197 ; 1.02055] | globale (moy. domaines)=0.29623 | par jeton=0.69559 | top1=78.50%
+      domaines : agenti:0.9550 reason:0.3369 code:0.1419 math:0.0994 conver:0.2158 multil:0.2635 encycl:0.1642 long:0.1931
+      agentique par segment : model_text:0.0693(22108) model_thinking:0.0967(2963) model_tool_call:0.0193(18295) user:0.8026(19515) tools_decl:1.1740(50875) tool_response:1.1700(152085) system:0.8490(1502) special:0.6929(5577)
+      écrit par le modèle : 0.05361 (44483) ; lu : 1.13051 (228437) ; existing:0.9449 teacher_generated:0.9686
+[R11] confirmation évaluée et scellée (154 fenêtres), non affichée
+[relecture R11] 20894 matrices E8 décodées, 0 différentes des poids évalués ; 477 petits tenseurs, 0 différents ; 68s
+[R11] appels d'outil : {'n': 246, 'parse': 0.8577, 'outil': 0.752, 'valide': 0.5772, 'comme_bf16': 0.5935}
+[R11] variante terminée en 1449s
+[R11 contre T0] agentic -11.6 % [-12.6 ; -10.7] | macro -13.7 % [-14.6 ; -12.8] | token -12.0 % [-12.8 ; -11.2] | agentic_written -25.3 % [-29.6 ; -20.5] | seg:tool_response -9.7 % [-10.8 ; -8.5]
+      domaines : agenti -11.6% reason -10.5% code -17.6% math -18.0% conver -12.0% multil -15.6% encycl -18.5% long -18.7%
+      règle : baisse agentique au-delà de l'IC = True ; globale non dégradée = True -> retenue = True
+[R11 contre V1b_hc6] agentic -8.6 % [-9.4 ; -7.7] | macro -7.1 % [-8.1 ; -6.2] | token -8.3 % [-9.1 ; -7.5] | agentic_written -18.2 % [-23.1 ; -12.8] | seg:tool_response -7.6 % [-8.6 ; -6.5]
+      domaines : agenti -8.6% reason -8.7% code -2.8% math -7.4% conver -5.5% multil -3.3% encycl -6.1% long -7.9%
+      règle : baisse agentique au-delà de l'IC = True ; globale non dégradée = True -> retenue = True
+[R11 contre V3a_fam] agentic -8.7 % [-9.8 ; -7.7] | macro -10.1 % [-11.0 ; -9.2] | token -8.9 % [-9.9 ; -8.0] | agentic_written -21.3 % [-26.4 ; -15.3] | seg:tool_response -7.1 % [-8.6 ; -5.6]
+      domaines : agenti -8.7% reason -10.4% code -17.1% math -12.7% conver -7.7% multil -10.6% encycl -9.4% long -11.6%
+      règle : baisse agentique au-delà de l'IC = True ; globale non dégradée = True -> retenue = True
+[R11 contre V2b_calB] agentic -7.2 % [-8.1 ; -6.4] | macro -11.4 % [-12.0 ; -10.7] | token -7.9 % [-8.7 ; -7.2] | agentic_written -15.8 % [-20.0 ; -11.1] | seg:tool_response -7.5 % [-8.6 ; -6.3]
+      domaines : agenti -7.2% reason -12.3% code -17.3% math -16.6% conver -10.0% multil -12.6% encycl -15.3% long -17.3%
+      règle : baisse agentique au-delà de l'IC = True ; globale non dégradée = True -> retenue = True
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 71.57it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 192.59it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 72.33it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 195.03it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 73.53it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 197.69it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 73.18it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 197.19it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 71.77it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 193.24it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 72.50it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 195.46it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 72.46it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 194.92it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 72.36it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 195.34it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 73.08it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 195.69it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 70.52it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 190.18it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 72.98it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 195.77it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 72.26it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 195.13it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 71.71it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 192.97it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 72.13it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 194.45it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 72.09it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 194.77it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 72.74it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 196.00it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  32%|###2      | 10/31 [00:00<00:00, 65.79it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 195.04it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 72.92it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 196.37it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 71.64it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 193.16it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 73.02it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 196.08it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 73.03it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 196.79it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  32%|###2      | 10/31 [00:00<00:00, 66.49it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 196.96it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 72.99it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 196.52it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  32%|###2      | 10/31 [00:00<00:00, 64.44it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 188.67it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 72.54it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 195.50it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 72.37it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 195.60it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 72.28it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 194.17it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 71.96it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 194.30it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 72.63it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 195.02it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 72.82it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 196.11it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 72.91it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 196.14it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 71.76it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 193.85it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 72.76it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 195.41it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 71.35it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 192.16it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 73.23it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 197.11it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 72.22it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 195.24it/s]
+  MTP quantifié 4.00 bpw : 3178 jetons en 1742 passes -> 1.824 jetons par passe, acceptation 82.4 % ; {'appel_outil': 91.3, 'conversation': 69.9, 'raisonnement': 82.0} ; 148s
+Vision : élève (tour BF16) KL 0.2808 ; élève + tour à 5 bpw KL 0.2890, top-1 89.2 %
+[R11_ple2] P-Q-dev KL agentique=0.99735 [0.92067 ; 1.06674] | globale (moy. domaines)=0.31510 | par jeton=0.72891 | top1=77.95%
+      domaines : agenti:0.9973 reason:0.3507 code:0.1900 math:0.1063 conver:0.2243 multil:0.2802 encycl:0.1766 long:0.1952
+      agentique par segment : model_text:0.0720(22108) model_thinking:0.0974(2963) model_tool_call:0.0203(18295) user:0.8537(19515) tools_decl:1.2318(50875) tool_response:1.2185(152085) system:0.9646(1502) special:0.6908(5577)
+      écrit par le modèle : 0.05531 (44483) ; lu : 1.18079 (228437) ; existing:0.9866 teacher_generated:1.0119
+[ple.export] global val=0.265137 : 128 fragments, 5117117915 octets réels (1.9988 bpw), 22s
+PLE 2 bits : 5117117915 octets réels (1.9988 bpw), relecture 0 différence(s) ; KL agentique 0.9973, écrits 0.0553, globale 0.3151 ; 132s
+[R11_ple3] P-Q-dev KL agentique=0.96255 [0.88977 ; 1.02976] | globale (moy. domaines)=0.29919 | par jeton=0.70138 | top1=78.41%
+      domaines : agenti:0.9625 reason:0.3356 code:0.1488 math:0.1017 conver:0.2158 multil:0.2669 encycl:0.1690 long:0.1932
+      agentique par segment : model_text:0.0709(22108) model_thinking:0.0981(2963) model_tool_call:0.0194(18295) user:0.8073(19515) tools_decl:1.1905(50875) tool_response:1.1768(152085) system:0.8709(1502) special:0.6957(5577)
+      écrit par le modèle : 0.05427 (44483) ; lu : 1.13942 (228437) ; existing:0.9508 teacher_generated:0.9784
+[ple.export] global val=0.128418 : 128 fragments, 7683185333 octets réels (3.0012 bpw), 20s
+PLE 3 bits : 7683185333 octets réels (3.0012 bpw), relecture 0 différence(s) ; KL agentique 0.9625, écrits 0.0543, globale 0.2992 ; 122s
+[R11_ple4] P-Q-dev KL agentique=0.95498 [0.88197 ; 1.02055] | globale (moy. domaines)=0.29623 | par jeton=0.69559 | top1=78.50%
+      domaines : agenti:0.9550 reason:0.3369 code:0.1419 math:0.0994 conver:0.2158 multil:0.2635 encycl:0.1642 long:0.1931
+      agentique par segment : model_text:0.0693(22108) model_thinking:0.0967(2963) model_tool_call:0.0193(18295) user:0.8026(19515) tools_decl:1.1740(50875) tool_response:1.1700(152085) system:0.8490(1502) special:0.6929(5577)
+      écrit par le modèle : 0.05361 (44483) ; lu : 1.13051 (228437) ; existing:0.9449 teacher_generated:0.9686
+[ple.export] global val=0.0638428 : 128 fragments, 10237681820 octets réels (3.9990 bpw), 19s
+PLE 4 bits : 10237681820 octets réels (3.9990 bpw), relecture 0 différence(s) ; KL agentique 0.9550, écrits 0.0536, globale 0.2962 ; 117s
+[R11_ple6] P-Q-dev KL agentique=0.94980 [0.87691 ; 1.01416] | globale (moy. domaines)=0.29494 | par jeton=0.69186 | top1=78.55%
+      domaines : agenti:0.9498 reason:0.3392 code:0.1398 math:0.0993 conver:0.2118 multil:0.2628 encycl:0.1637 long:0.1930
+      agentique par segment : model_text:0.0703(22108) model_thinking:0.0983(2963) model_tool_call:0.0191(18295) user:0.7857(19515) tools_decl:1.1740(50875) tool_response:1.1626(152085) system:0.8285(1502) special:0.6993(5577)
+      écrit par le modèle : 0.05442 (44483) ; lu : 1.12415 (228437) ; existing:0.9419 teacher_generated:0.9604
+[ple.export] global val=0.0159149 : 128 fragments, 15360442754 octets réels (6.0000 bpw), 21s
+PLE 6 bits : 15360442754 octets réels (6.0000 bpw), relecture 0 différence(s) ; KL agentique 0.9498, écrits 0.0544, globale 0.2949 ; 120s

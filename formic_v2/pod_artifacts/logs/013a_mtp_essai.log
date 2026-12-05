@@ -1,0 +1,15 @@
+[q4_model] restauré 971 tenseurs, 70.08 Go en 6.9s
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  32%|###2      | 10/31 [00:00<00:00, 35.62it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 106.32it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 102.18it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 273.76it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 98.45it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 262.74it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 99.99it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 266.68it/s]
+  MTP BF16 : 192 jetons en 100 passes -> 1.920 jetons par passe, acceptation 92.0 % ; {'appel_outil': 100.0, 'conversation': 71.4, 'raisonnement': 100.0} ; 9s
+{'quant': False, 'params_quantized': 0, 'params': 1875743488} [('appel_outil', 48, 24, [2]), ('appel_outil', 48, 24, [2]), ('conversation', 48, 28, [2]), ('raisonnement', 48, 24, [2])]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 99.53it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 265.95it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 98.44it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 262.92it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 99.41it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 266.10it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 98.62it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 263.87it/s]
+  MTP quantifié 4 bpw : 192 jetons en 99 passes -> 1.939 jetons par passe, acceptation 93.9 % ; {'appel_outil': 100.0, 'conversation': 84.6, 'raisonnement': 92.0} ; 9s
+{'quant': True, 'params_quantized': 857997312, 'params': 1875743488} [('appel_outil', 48, 24, [2]), ('appel_outil', 48, 24, [2]), ('conversation', 48, 26, [2]), ('raisonnement', 48, 25, [2])]
+
+[job 013a_mtp_essai OK in 25.0s]

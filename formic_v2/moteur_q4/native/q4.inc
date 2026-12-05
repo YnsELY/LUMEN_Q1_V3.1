@@ -5,7 +5,7 @@
 //
 // State of the port (5 Dec 2026): this file holds the configuration, the layer structure, the LOADER of the package
 // (fm_q4_load / fm_q4_free / fm_q4_info) and the first native blocks of the text graph (hyper-connections, injection, MoE:
-// fm_q4_hc / fm_q4_inject / fm_q4_moe). The text graph is specified and checked against the PyTorch reference by the NumPy
+// fm_q4_hc / fm_q4_inject / fm_q4_moe, and Gated DeltaNet: fm_q4_gdn). The text graph is specified and checked against the PyTorch reference by the NumPy
 // oracle formic/q4/ref.py; until the native graph is written here (CPU first, then the CUDA kernels in q4_gpu.inc, same order
 // of operations), formic/q4/native.py runs that graph with every E8 linear computed by the fused kernels of this core
 // (fm_matrix_gemv: the package stays compressed, weights are decoded during the product). See docs/PLAN_PORTAGE_QWEN4.md.
@@ -153,9 +153,9 @@ FM_API void fm_q4_free(void* p) {
 
 // ------------------------------------------------------------------------------------------------ native blocks (CPU)
 // First blocks of the native text graph, each the transcription of the oracle formic/q4/ref.py (same operations, same rounding
-// points; exponentials = the portable fm_expf of the core, so that the CUDA kernels to come can be bit-identical). They are
-// stateless: formic/q4/native.py calls them in place of the NumPy blocks. To come here: Gated DeltaNet (from the Qwen3.5 graph,
-// with a sigmoid gate), QSA attention + indexer, PLE layer, states, then fm_q4_forward.
+// points; exponentials = the portable fm_expf of the core, so that the CUDA kernels to come can be bit-identical). The caller
+// holds the states: formic/q4/native.py calls these blocks in place of the NumPy blocks. To come here: QSA attention + indexer,
+// PLE layer, states owned by the core, then fm_q4_forward.
 
 // Y[t * ldy + r] = bf16(W[r] . X[t]) for a small dense bf16 matrix held as fp32 (n % 8 == 0)
 static void q4_dense(Q4Model& m, const float* W, int rows, int n, const float* X, int ldx, int T, float* Y, int ldy) {
@@ -257,6 +257,44 @@ FM_API int fm_q4_moe(void* p, int layer, const float* X, int T, float* Y, int32_
     }
     if (idx_out) memcpy(idx_out, ix.data(), sizeof(int32_t) * ix.size());
     if (wts_out) memcpy(wts_out, wt.data(), sizeof(float) * wt.size());
+    return 0;
+}
+
+// Qwen4MoeTextGatedDeltaNet of one linear_attention layer for T consecutive tokens, with the building blocks of the Qwen3.5
+// graph of this core (gdn_conv_act / gdn_conv_push / gdn_gates / gdn_head: same module family, same 16 key heads and 32 value
+// heads). Differences handled here: in_proj_a / in_proj_b are small dense bf16 tensors (not E8 matrices), and the gate of the
+// output norm is a sigmoid (config `output_gate_type`), where Qwen3.5 has SiLU.
+// State of the layer, updated in place: conv [(K - 1) x C] (the bf16 inputs of the convolution, oldest first, zeros at the
+// start) and ssm [nv x dk x dv] (fp32 recurrent state, zeros at the start).
+FM_API int fm_q4_gdn(void* p, int layer, const float* X, int T, float* conv, float* ssm, float* Y) {
+    Q4Model& m = Q4(p); const fm_q4_config& c = m.c;
+    if (layer < 0 || layer >= c.n_layers || m.L[layer].attn) { set_err("not a linear_attention layer"); return -1; }
+    if (c.lin_dv > 256 || c.lin_dk > 256) { set_err("head dimension > 256"); return -1; }
+    const Q4Layer& Ly = m.L[layer]; const int H = c.hidden, nv = c.lin_nv, vd = c.lin_dv, VD = nv * vd, C = 2 * c.lin_nk * c.lin_dk + VD;
+    fm_config f{}; f.hidden = H; f.lin_nk = c.lin_nk; f.lin_nv = nv; f.lin_dk = c.lin_dk; f.lin_dv = vd; f.conv_k = c.conv_k; f.eps = c.eps;
+    Layer L1; L1.conv_w = Ly.conv_w; L1.A_log = Ly.A_log; L1.dt_bias = Ly.dt_bias;
+    std::vector<float> QKV((size_t)T * C), Z((size_t)T * VD), A((size_t)T * nv), B((size_t)T * nv), core((size_t)T * VD);
+    { LinJob j[2] = { { Ly.qkv, X, H, QKV.data(), C }, { Ly.z, X, H, Z.data(), VD } }; run_linears(m, j, 2, T); }
+    q4_dense(m, Ly.in_b.data(), nv, H, X, H, T, B.data(), nv); q4_dense(m, Ly.in_a.data(), nv, H, X, H, T, A.data(), nv);
+    std::vector<float> act((size_t)C), g(nv), beta(nv);
+    for (int t = 0; t < T; t++) {
+        const float* x = QKV.data() + (size_t)t * C;
+        gdn_conv_act(L1, f, conv, x, act.data()); gdn_conv_push(f, conv, x);
+        gdn_gates(L1, f, A.data() + (size_t)t * nv, B.data() + (size_t)t * nv, g.data(), beta.data());
+        float* co = core.data() + (size_t)t * VD;
+        m.pool->run(nv, [&](int h, int) {
+            float o[256], tmp[256];
+            gdn_head(f, ssm, act.data(), g.data(), beta.data(), h, o);
+            for (int j = 0; j < vd; j++) tmp[j] = bf16r(o[j]);
+            const float r = 1.0f / sqrtf(sumsq32(tmp, vd) / (float)vd + c.eps);
+            const float* zz = Z.data() + (size_t)t * VD + (size_t)h * vd;
+            for (int j = 0; j < vd; j++) {
+                const float wh = bf16r(Ly.gnorm_w[j] * bf16r(tmp[j] * r));
+                co[(size_t)h * vd + j] = bf16r(wh * (c.gate_sigmoid ? sigmoidf_(zz[j]) : siluf_(zz[j])));
+            }
+        });
+    }
+    LinJob jo{ Ly.out, core.data(), VD, Y, H }; run_linears(m, &jo, 1, T);
     return 0;
 }
 

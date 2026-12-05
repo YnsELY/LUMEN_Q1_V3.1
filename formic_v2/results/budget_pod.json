@@ -311,6 +311,13 @@
    "heures_ecoulees": 19.553,
    "depense_estimee_usd": 53.18,
    "credit_restant_estime_usd": 6.82
+  },
+  {
+   "utc": "2026-12-05T15:36:07+00:00",
+   "etape": "portage du moteur : blocs natifs (connexions hyper, MoE, DeltaNet), vues FV2",
+   "heures_ecoulees": 19.732,
+   "depense_estimee_usd": 53.67,
+   "credit_restant_estime_usd": 6.33
   }
  ],
  "note_ecart_solde": "Le 5 décembre à 10:35 UTC l'opérateur a lu 15 $ sur RunPod quand ce suivi donnait ~9,9 $ : le solde réel est environ 5 $ au-dessus de ce suivi (cause non établie ; le solde RunPod fait foi)."

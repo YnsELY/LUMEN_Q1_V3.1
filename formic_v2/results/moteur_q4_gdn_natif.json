@@ -1,0 +1,65 @@
+{
+ "layer0": {
+  "natif_vs_python": {
+   "identiques": 0.99713134765625,
+   "rel": 0.0001178819371463674
+  },
+  "etat_S": {
+   "identiques": 0.33970069885253906,
+   "rel": 2.2717647945173613e-07
+  },
+  "natif_vs_pytorch": {
+   "identiques": 0.364410400390625,
+   "rel": 0.004202140340104891
+  },
+  "python_vs_pytorch": {
+   "identiques": 0.3643697102864583,
+   "rel": 0.004201782388724288
+  },
+  "pas_a_pas_egal_bloc": true,
+  "natif_s": 0.298,
+  "python_s": 0.204
+ },
+ "layer1": {
+  "natif_vs_python": {
+   "identiques": 0.9866129557291666,
+   "rel": 0.00023366401057586914
+  },
+  "etat_S": {
+   "identiques": 0.26998329162597656,
+   "rel": 2.5952117951230636e-07
+  },
+  "natif_vs_pytorch": {
+   "identiques": 0.3450927734375,
+   "rel": 0.004172357350458781
+  },
+  "python_vs_pytorch": {
+   "identiques": 0.3451436360677083,
+   "rel": 0.004173598682010619
+  },
+  "pas_a_pas_egal_bloc": true,
+  "natif_s": 0.3,
+  "python_s": 0.507
+ },
+ "layer38": {
+  "natif_vs_python": {
+   "identiques": 0.994659423828125,
+   "rel": 0.0001222810078423695
+  },
+  "etat_S": {
+   "identiques": 0.2716941833496094,
+   "rel": 3.664233244851956e-07
+  },
+  "natif_vs_pytorch": {
+   "identiques": 0.2789204915364583,
+   "rel": 0.0057313452274822575
+  },
+  "python_vs_pytorch": {
+   "identiques": 0.2789510091145833,
+   "rel": 0.005731958126386369
+  },
+  "pas_a_pas_egal_bloc": true,
+  "natif_s": 0.314,
+  "python_s": 0.277
+ }
+}

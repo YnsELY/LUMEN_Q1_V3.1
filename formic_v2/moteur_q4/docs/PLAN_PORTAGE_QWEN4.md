@@ -25,7 +25,9 @@ puis Metal) reste à écrire : c'est lui qui donnera la vitesse.
 | Génération jeton par jeton (états par couche) | `Q4Ref.start / step / generate` | fait | Q-G1 : bloc = jeton par jeton, logits identiques au bit près (8 jetons) ; Q-G2 : **48 jetons gloutons sur 48 identiques à PyTorch** (invite de code de 96 jetons) |
 | Émulation SIMD portable (référence du Mac ARM64) | `tools/q4_test_portable.py` | voir `results/moteur_q4_emulation_portable.json` | Q-H1 |
 | Premiers blocs natifs du graphe : connexions hyper, réinjection, **MoE** (routeur, 8 experts, expert partagé) | `native/q4.inc` (`fm_q4_hc`, `fm_q4_inject`, `fm_q4_moe`) | fait (CPU) | identiques au bit près aux blocs Python sur linéaires natifs pour le MoE et la réinjection (couches 0, 3, 39) ; mélange des connexions hyper identique à 99,97–100 % ; mêmes écarts à PyTorch |
-| **Reste du graphe natif CPU** : Gated DeltaNet, attention QSA et indexeur, couche PLE, états, `fm_q4_forward` | `native/q4.inc` (à compléter) | **non fait** | — |
+| Bloc natif **Gated DeltaNet** (30 couches sur 40), sur les briques du graphe Qwen3.5 du moteur (`gdn_conv_act`, `gdn_gates`, `gdn_head`), porte sigmoïde | `native/q4.inc` (`fm_q4_gdn`) | fait (CPU) | 98,7–99,7 % des valeurs identiques au bloc de l'oracle, même écart à PyTorch (0,42–0,57 %) ; jeton par jeton = bloc au bit près |
+| Cache FV2 (`formic/q4/prepare.py`) | `<cache>/fv1/` | fait | **20 893 matrices sur 20 893 vérifiées ligne à ligne**, 13,501 Go (+2,30 % sur les 13,197 Go du paquet), aucun échec, 17 min sur le pod |
+| **Reste du graphe natif CPU** : attention QSA et indexeur, couche PLE, états tenus par le cœur, `fm_q4_forward` | `native/q4.inc` (à compléter) | **non fait** | — |
 | **Graphe GPU (CUDA), routage sur le GPU, un graphe CUDA par pas** | `native/q4_gpu.inc`, `q4_gpu_host.inc` | **non fait** | — |
 | **Metal** (traduction `cu2msl` des nouveaux noyaux) | `native/metal/` | **non fait** | — |
 | Bloc MTP (spéculation), Vision | — | **non fait** (références PyTorch du MTP produites) | — |
@@ -67,12 +69,13 @@ Metal du **même** moteur, comme pour F1 et Inkling.
 ## 4. Ordre de travail proposé
 
 1. **Critères** : écrire `docs/CRITERES_QWEN4.md` (identités CPU / GPU / Metal, écarts à l'oracle, critères de vitesse), avant toute mesure.
-2. **Graphe natif CPU** dans `native/q4.inc` (connexions hyper et MoE faits) : Gated DeltaNet, attention QSA, couche PLE, puis
+2. **Graphe natif CPU** dans `native/q4.inc` (connexions hyper, MoE et Gated DeltaNet faits) : attention QSA, couche PLE, puis
    `fm_q4_state_new`, `fm_q4_forward`, `fm_q4_forward_greedy`. Chaque opération suit
    l'oracle, avec `dot_f32`, `sumsq32` et les exponentielles portables de `fm_math.h` (ordre des sommes fixé une fois pour le CPU et le
    GPU). Contrôles : natif = `Q4Engine` à l'écart de bruit près, jeton par jeton = préremplissage au bit près, AVX2 = émulation scalaire.
-3. **Cache** (`formic/q4/prepare.py`) : vues FV2 vérifiées ligne à ligne pour les 20 894 matrices ; comptes d'usage des experts pour le
-   placement hybride (ceux de la passe LUMEN sont déjà dans `formic_v2/results/pass_F14.json`).
+3. **Cache** : les vues FV2 sont faites et vérifiées (`formic/q4/prepare.py`) ; restent l'index FV2-K et les comptes d'usage des
+   experts pour le placement hybride (ceux de la passe LUMEN sont déjà dans `formic_v2/results/pass_F14.json`). En FV2 les poids
+   occupent 13,5 Go : ils tiennent sur une carte de 16 Go, pas de 12 Go (hybride).
 4. **Graphe GPU** (`native/q4_gpu.inc`) : tout le graphe en VRAM, routage sur le GPU, un graphe CUDA par pas, argmax sur le GPU.
    Contrat : logits GPU = logits CPU au bit près. Placements F1X4, FV2, hybride.
 5. **Vitesse** (§ 5), d'abord sur une carte NVIDIA, chaque option exacte et désactivée tant qu'elle n'est pas mesurée.

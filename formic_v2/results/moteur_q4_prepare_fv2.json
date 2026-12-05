@@ -1,0 +1,42 @@
+{
+ "matrices": 20893,
+ "verified": 20893,
+ "failures": [],
+ "src_bytes": 13196518218,
+ "fv_bytes": 13500581144,
+ "overhead_pct": 2.304114774647603,
+ "seconds": 672.8,
+ "par_famille": {
+  "lm_head": {
+   "matrices": 1,
+   "src_bytes": 340270287,
+   "fv_bytes": 345032048
+  },
+  "connexions_hyper": {
+   "matrices": 162,
+   "src_bytes": 290007451,
+   "fv_bytes": 297982040
+  },
+  "deltanet": {
+   "matrices": 90,
+   "src_bytes": 607292622,
+   "fv_bytes": 617934856
+  },
+  "partage": {
+   "matrices": 120,
+   "src_bytes": 76191913,
+   "fv_bytes": 77694416
+  },
+  "experts": {
+   "matrices": 20480,
+   "src_bytes": 11718700856,
+   "fv_bytes": 11995043588
+  },
+  "qsa": {
+   "matrices": 40,
+   "src_bytes": 164055089,
+   "fv_bytes": 166894196
+  }
+ },
+ "runtime": "formic-r0v2-core 0.1.0"
+}

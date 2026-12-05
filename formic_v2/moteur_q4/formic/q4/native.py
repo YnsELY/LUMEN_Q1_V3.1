@@ -31,14 +31,18 @@ def lib():
     L = qn.lib()
     if not _sig_done:
         vp = ctypes.c_void_p
-        L.fm_q4_load.argtypes = [ctypes.c_char_p, ctypes.c_char_p, ctypes.POINTER(FmQ4Config), i32, i32, i32]; L.fm_q4_load.restype = vp
-        L.fm_q4_free.argtypes = [vp]; L.fm_q4_free.restype = None
-        L.fm_q4_info.argtypes = [vp, ctypes.POINTER(ctypes.c_double), i32]; L.fm_q4_info.restype = i32
-        L.fm_q4_api_version.argtypes = []; L.fm_q4_api_version.restype = i32
-        L.fm_q4_hc.argtypes = [vp, i32, i32, vp, i32, vp, vp]; L.fm_q4_hc.restype = i32
-        L.fm_q4_inject.argtypes = [vp, vp, vp, vp, i32, vp]; L.fm_q4_inject.restype = i32
-        L.fm_q4_moe.argtypes = [vp, i32, vp, i32, vp, vp, vp]; L.fm_q4_moe.restype = i32
-        L.fm_q4_expert_counts.argtypes = [vp, vp, i32]; L.fm_q4_expert_counts.restype = i32
+        for name, (args, res) in {
+            "fm_q4_load": ([ctypes.c_char_p, ctypes.c_char_p, ctypes.POINTER(FmQ4Config), i32, i32, i32], vp), "fm_q4_free": ([vp], None),
+            "fm_q4_info": ([vp, ctypes.POINTER(ctypes.c_double), i32], i32), "fm_q4_api_version": ([], i32),
+            # native blocks of the text graph (optional: a core built before they were written does not have them)
+            "fm_q4_hc": ([vp, i32, i32, vp, i32, vp, vp], i32), "fm_q4_inject": ([vp, vp, vp, vp, i32, vp], i32),
+            "fm_q4_moe": ([vp, i32, vp, i32, vp, vp, vp], i32), "fm_q4_expert_counts": ([vp, vp, i32], i32),
+            "fm_q4_gdn": ([vp, i32, vp, i32, vp, vp, vp], i32),
+        }.items():
+            fn = getattr(L, name, None)
+            if fn is None:
+                continue
+            fn.argtypes = args; fn.restype = res
         _sig_done = True
     return L
 
@@ -107,7 +111,8 @@ class Q4Engine(Q4Ref):
     (norms, routers, in_proj_a / b, convolutions, PLE projections) are read by the Python package reader as in the oracle."""
 
     def __init__(self, model, native_blocks=True):
-        super().__init__(model.package); self.model = model; self.native_blocks = native_blocks
+        super().__init__(model.package); self.model = model
+        self.native_blocks = native_blocks and all(hasattr(lib(), f) for f in ("fm_q4_hc", "fm_q4_inject", "fm_q4_moe", "fm_q4_gdn"))
 
     # ---- blocks computed entirely by the core (native/q4.inc): hyper-connections, injection, MoE
     def gated_residual(self, prefix, x, combine=True):
@@ -130,6 +135,14 @@ class Q4Engine(Q4Ref):
         idx = np.empty((T, c["top_k"]), np.int32); w = np.empty((T, c["top_k"]), F32)
         if lib().fm_q4_moe(self.model.h, int(i), _p(x), T, _p(y), _p(idx), _p(w)) != 0: raise RuntimeError(qn._err())
         return y, dict(logits=None, weights=w, indices=idx.astype(np.int64))
+
+    def delta_net(self, i, x, state=None):
+        if not self.native_blocks: return super().delta_net(i, x, state)
+        c = self.c; x = np.ascontiguousarray(x, F32); T = x.shape[0]; C = 2 * c["lin_nk"] * c["lin_dk"] + c["lin_nv"] * c["lin_dv"]
+        if state is None: state = dict(conv=np.zeros((c["conv_k"] - 1, C), F32), S=np.zeros((c["lin_nv"], c["lin_dk"], c["lin_dv"]), F32))
+        state["conv"] = np.ascontiguousarray(state["conv"], F32); state["S"] = np.ascontiguousarray(state["S"], F32); y = np.empty((T, c["hidden"]), F32)
+        if lib().fm_q4_gdn(self.model.h, int(i), _p(x), T, _p(state["conv"]), _p(state["S"]), _p(y)) != 0: raise RuntimeError(qn._err())
+        return y, state
 
     def expert_counts(self, reset=False):
         c = self.c; out = np.zeros((c["n_layers"], c["n_exp"]), np.int64); lib().fm_q4_expert_counts(self.model.h, _p(out), 1 if reset else 0); return out

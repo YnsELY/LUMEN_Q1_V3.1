@@ -360,6 +360,27 @@
    "heures_ecoulees": 20.033,
    "depense_estimee_usd": 54.49,
    "credit_restant_estime_usd": 5.51
+  },
+  {
+   "utc": "2026-12-05T15:55:21+00:00",
+   "etape": "thumbnail",
+   "heures_ecoulees": 20.053,
+   "depense_estimee_usd": 54.54,
+   "credit_restant_estime_usd": 5.46
+  },
+  {
+   "utc": "2026-12-05T16:19:23+00:00",
+   "etape": "surveillance du téléchargement de coeur.tar par l'opérateur",
+   "heures_ecoulees": 20.453,
+   "depense_estimee_usd": 55.63,
+   "credit_restant_estime_usd": 4.37
+  },
+  {
+   "utc": "2026-12-05T16:25:02+00:00",
+   "etape": "fin du téléchargement de coeur.tar par l'opérateur",
+   "heures_ecoulees": 20.547,
+   "depense_estimee_usd": 55.89,
+   "credit_restant_estime_usd": 4.11
   }
  ],
  "note_ecart_solde": "Le 5 décembre à 10:35 UTC l'opérateur a lu 15 $ sur RunPod quand ce suivi donnait ~9,9 $ : le solde réel est environ 5 $ au-dessus de ce suivi (cause non établie ; le solde RunPod fait foi)."

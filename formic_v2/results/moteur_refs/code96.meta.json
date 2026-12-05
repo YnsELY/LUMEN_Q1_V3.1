@@ -14,7 +14,7 @@
 39
 ],
 "taps": 451,
-"prefill_seconds": 0.18721628189086914,
+"prefill_seconds": 0.19386816024780273,
 "decode_tokens": 48,
 "decode_text": " v, w in graph.get(u, []):\n            nd = d + w\n            if nd < dist.get(v, float(\"inf\")):\n                dist[v] = nd\n                heapq.heappush(heap, (nd",
 "bloc_argmax_egal_cache": 48,

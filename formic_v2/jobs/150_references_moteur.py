@@ -39,11 +39,17 @@ def bf16(t):
 
 class Taps:
     """Crochets : entrée de chaque couche, sortie de la dernière, routeurs de toutes les couches, feuilles des couches détaillées."""
-    def __init__(self, T, sel):
-        self.T = T; self.sel = sel; self.d = {}; self.h = []; self.meta = {}
+    def __init__(self, T, sel, full=()):
+        self.T = T; self.sel = sel; self.d = {}; self.h = []; self.meta = {}; self.full = tuple(full)      # full : préfixes de noms gardés à toutes les positions
     def put(self, name, t):
         if not torch.is_tensor(t) or t.numel() == 0: return
         shape0 = tuple(t.shape); x = t
+        if any(name.startswith(f) for f in self.full):
+            x = x[0] if (x.dim() >= 2 and x.shape[0] == 1) else x
+            if x.numel() > 40_000_000: self.meta[name] = dict(shape=list(shape0), skipped="trop gros"); return
+            kind, a = bf16(x); k = name; n = 1
+            while f"{k}|{kind}" in self.d: n += 1; k = f"{name}#{n}"
+            self.d[f"{k}|{kind}"] = a; self.meta[k] = dict(shape_full=list(shape0), shape_saved=list(a.shape), dtype=kind, toutes_positions=True); return
         if x.dim() >= 2 and x.shape[0] == 1 and x.shape[1] == self.T: x = x[0, self.sel]                    # [1, T, …] -> positions retenues
         elif x.dim() >= 1 and x.shape[0] == self.T: x = x[self.sel]                                             # [T, …]
         elif x.dim() >= 3 and x.shape[-1] == self.T and x.shape[-2] == self.T: x = x[..., self.sel, :]          # [..., T, T] -> lignes retenues
@@ -64,7 +70,12 @@ class Taps:
                     if torch.is_tensor(o): self.put(f"{name}|out{i}", o)
         if inputs: self.h.append(mod.register_forward_pre_hook(pre, with_kwargs=True))
         self.h.append(mod.register_forward_hook(post, with_kwargs=True))
-    def install(self, detail=True):
+    def install(self, detail=True, qsa_full=()):
+        for i in qsa_full:                                   # contexte long : attention QSA et indexeur de ces couches, toutes positions
+            L = lm.layers[i]
+            self.add(L.self_attn, f"layers.{i}.self_attn", inputs=True)
+            for n, m in L.self_attn.indexer.named_modules():
+                self.add(m, f"layers.{i}.self_attn.indexer" + ("." + n if n else ""), inputs=True)
         for i, L in enumerate(lm.layers):
             def pre(m, args, kwargs, i=i):
                 x = args[0] if args else kwargs["hidden_states"]; self.put(f"layers.{i}|in", x)
@@ -93,11 +104,14 @@ def topk(logits, k=64):
 
 
 @torch.no_grad()
-def run(name, ids, sel, detail, new_tokens, full_rows=4):
-    T = len(ids); x = torch.tensor([ids], device="cuda"); tp = Taps(T, sel); tp.install(detail=detail); t = time.time()
+def run(name, ids, sel, detail, new_tokens, full_rows=4, qsa_full=()):
+    T = len(ids); x = torch.tensor([ids], device="cuda"); tp = Taps(T, sel, full=[f"layers.{i}.self_attn" for i in qsa_full]); tp.install(detail=detail, qsa_full=qsa_full); t = time.time()
     try: out = model(input_ids=x, attention_mask=torch.ones_like(x), use_cache=False)
     finally: tp.remove()
     lg = out.logits[0]; d = tp.d; v, i = topk(lg[sel]); d["logits.top64.values|f32"] = v; d["logits.top64.ids|i32"] = i
+    d["logits.logsumexp|f32"] = torch.logsumexp(lg[sel].float(), -1).cpu().numpy().astype(np.float32)      # log-partition : KL exacte sur le support des 64 meilleurs
+    full = {}
+    kf, ff = bf16(lg[sel] if T <= 128 else lg[-16:]); full[f"logits.full|{kf}"] = ff                          # lignes complètes (jeu complet seulement)
     kd, fl = bf16(lg[-full_rows:]); d[f"logits.full_last|{kd}"] = fl; d["tokens|i32"] = np.array(ids, dtype=np.int32)
     pos = np.arange(T)[sel]; d["positions|i32"] = pos.astype(np.int32); d["argmax|i32"] = lg.float().argmax(-1).cpu().numpy().astype(np.int32)
     info = dict(name=name, tokens=T, positions_saved=[int(pos[0]), int(pos[-1])], detail_layers=list(DETAIL) if detail else [], taps=len(tp.meta), prefill_seconds=time.time() - t)
@@ -106,13 +120,15 @@ def run(name, ids, sel, detail, new_tokens, full_rows=4):
                            output_logits=True, return_dict_in_generate=True)
         new = g.sequences[0, T:].tolist(); sl = torch.cat([s[:1] for s in g.logits], 0); v, i = topk(sl)
         d["decode.tokens|i32"] = np.array(new, dtype=np.int32); d["decode.top64.values|f32"] = v; d["decode.top64.ids|i32"] = i
+        d["decode.logsumexp|f32"] = torch.logsumexp(sl.float(), -1).cpu().numpy().astype(np.float32)
+        kf, ff = bf16(sl); full[f"decode.logits.full|{kf}"] = ff
         kd, fl = bf16(sl[:2]); d[f"decode.full_first|{kd}"] = fl
         # même suite repassée d'un bloc (sans cache) : écart numérique cache / bloc dans le graphe de référence lui-même
         y = g.sequences[:, :-1] if len(new) else x
         o2 = model(input_ids=y, attention_mask=torch.ones_like(y), use_cache=False).logits[0, T - 1:].float(); a2 = o2.argmax(-1).tolist()
         info.update(decode_tokens=len(new), decode_text=tok.decode(new)[:400], bloc_argmax_egal_cache=int(sum(int(p == q) for p, q in zip(a2, new))),
                     bloc_vs_cache_max_abs=float((o2[:len(new)] - sl.float()[:len(a2)]).abs().max()))
-    np.savez(f"{OUT}/{name}.npz", **d); json.dump(dict(info=info, taps=tp.meta), open(f"{OUT}/{name}.meta.json", "w"), indent=0)
+    np.savez(f"{OUT}/{name}.npz", **d, **full); json.dump(dict(info=info, taps=tp.meta), open(f"{OUT}/{name}.meta.json", "w"), indent=0)
     # extrait pour le dépôt : jetons, logits, décodage, états d'entrée des couches (16 dernières positions retenues), routeurs
     keep = {k: a for k, a in d.items() if k.split("|")[0].startswith(("logits.", "tokens", "positions", "argmax", "decode.")) and "full" not in k}
     for k, a in d.items():
@@ -137,7 +153,7 @@ try:
     infos.append(run("prose96", p_prose, slice(0, 96), True, 48))
     infos.append(run("code96", p_code, slice(0, 96), True, 48))
     infos.append(run("agent_outils", p_agent, slice(len(p_agent) - 32, len(p_agent)), True, 96))
-    infos.append(run("long2600", p_long, slice(len(p_long) - 16, len(p_long)), False, 16))
+    infos.append(run("long2600", p_long, slice(len(p_long) - 16, len(p_long)), False, 16, qsa_full=(3, 39)))
     man = dict(tag=TAG, cree_utc=time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()), graphe="transformers 5.26.0, Qwen4MoeForConditionalGeneration, BF16, GPU, sans noyaux du Hub",
                poids="paquet F14 relu depuis coeur.tar (lab/q4_load_pkg.py) ; table PLE E8 4 bits, pas global %r" % (ple[1],), chargement=load, sequences=infos,
                format="npz ; clé = « nom|type » ; bf16 = bits BF16 en uint16 (numpy : a.view) ; « |in » entrée, « |out » sortie du module ; « #n » = n-ième appel du module",

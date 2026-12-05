@@ -1,0 +1,44 @@
+couche 0 (linear_attention) : couche 1.34e-02 (57 % id.) ; attn_hyper_connection|out0 1.11e-03 (94 % id.) ; attn_hyper_connection|out2 1.75e-13 (92 % id.) ; linear_attn|out 4.34e-03 (35 % id.) ; mlp_hyper_connection|out0 5.97e-03 (36 % id.) ; mlp|out 1.53e-02 (26 % id.) ; gdn_seul 4.18e-03 (36 % id.) ; moe_seul 7.59e-03 (39 % id.) ; moe_seul_experts_identiques 0.9583333333333334 ; experts_identiques 0.9166666666666666 ; routeur_logits 1.89e-03 (89 % id.) ; s 2.3
+couche 1 (linear_attention) : ple_indices_egaux True ; couche 7.21e-03 (68 % id.) ; attn_hyper_connection|out0 2.15e-03 (75 % id.) ; attn_hyper_connection|out2 4.14e-03 (94 % id.) ; linear_attn|out 4.56e-03 (33 % id.) ; mlp_hyper_connection|out0 4.80e-03 (54 % id.) ; mlp|out 7.36e-02 (20 % id.) ; gdn_seul 4.29e-03 (35 % id.) ; moe_seul 6.13e-03 (33 % id.) ; moe_seul_experts_identiques 1.0 ; ple_seul 1.56e-03 (98 % id.) ; experts_identiques 0.875 ; routeur_logits 1.88e-03 (90 % id.) ; s 2.7
+couche 2 (linear_attention) : couche 1.61e-02 (61 % id.) ; experts_identiques 0.9583333333333334 ; routeur_logits 1.86e-03 (90 % id.) ; s 1.6
+couche 3 (full_attention) : couche 5.83e-03 (58 % id.) ; attn_hyper_connection|out0 1.81e-03 (83 % id.) ; attn_hyper_connection|out2 5.57e-03 (95 % id.) ; self_attn|out0 6.20e-03 (25 % id.) ; mlp_hyper_connection|out0 4.10e-03 (54 % id.) ; mlp|out 4.12e-02 (21 % id.) ; qsa_seul 6.07e-03 (26 % id.) ; moe_seul 4.95e-02 (29 % id.) ; moe_seul_experts_identiques 0.9166666666666666 ; experts_identiques 0.9583333333333334 ; routeur_logits 1.94e-03 (89 % id.) ; s 2.0
+couche 4 (linear_attention) : couche 3.28e-03 (54 % id.) ; experts_identiques 1.0 ; routeur_logits 1.86e-03 (89 % id.) ; s 1.6
+couche 5 (linear_attention) : couche 1.12e-02 (51 % id.) ; experts_identiques 0.9583333333333334 ; routeur_logits 1.90e-03 (89 % id.) ; s 1.5
+couche 6 (linear_attention) : couche 5.43e-03 (58 % id.) ; experts_identiques 0.9583333333333334 ; routeur_logits 1.90e-03 (89 % id.) ; s 1.6
+couche 7 (full_attention) : couche 3.99e-03 (58 % id.) ; experts_identiques 0.9166666666666666 ; routeur_logits 1.76e-03 (91 % id.) ; s 1.3
+couche 8 (linear_attention) : couche 9.40e-03 (56 % id.) ; experts_identiques 0.875 ; routeur_logits 1.84e-03 (90 % id.) ; s 1.5
+couche 9 (linear_attention) : couche 2.47e-03 (63 % id.) ; experts_identiques 1.0 ; routeur_logits 1.74e-03 (91 % id.) ; s 1.4
+couche 10 (linear_attention) : couche 1.32e-02 (59 % id.) ; experts_identiques 0.7916666666666666 ; routeur_logits 1.87e-03 (89 % id.) ; s 1.4
+couche 11 (full_attention) : couche 5.59e-03 (68 % id.) ; experts_identiques 0.9583333333333334 ; routeur_logits 1.85e-03 (90 % id.) ; s 1.4
+couche 12 (linear_attention) : couche 2.23e-03 (73 % id.) ; experts_identiques 1.0 ; routeur_logits 1.79e-03 (90 % id.) ; s 1.5
+couche 13 (linear_attention) : couche 1.35e-02 (69 % id.) ; experts_identiques 0.875 ; routeur_logits 1.87e-03 (89 % id.) ; s 1.5
+/workspace/moteur_formic/formic_runtime_mac_20261129/formic_runtime/formic/q4/ref.py:29: RuntimeWarning: overflow encountered in exp
+  return (F32(1) / (F32(1) + np.exp(-x))).astype(F32)
+couche 14 (linear_attention) : couche 2.94e-03 (58 % id.) ; experts_identiques 1.0 ; routeur_logits 1.87e-03 (89 % id.) ; s 1.7
+couche 15 (full_attention) : couche 7.49e-03 (62 % id.) ; experts_identiques 0.9166666666666666 ; routeur_logits 1.88e-03 (88 % id.) ; s 1.3
+couche 16 (linear_attention) : couche 2.29e-03 (69 % id.) ; experts_identiques 1.0 ; routeur_logits 1.89e-03 (89 % id.) ; s 1.6
+couche 17 (linear_attention) : couche 1.10e-02 (70 % id.) ; experts_identiques 0.9583333333333334 ; routeur_logits 1.97e-03 (88 % id.) ; s 1.5
+couche 18 (linear_attention) : couche 7.80e-03 (59 % id.) ; experts_identiques 0.9583333333333334 ; routeur_logits 1.94e-03 (88 % id.) ; s 2.1
+couche 19 (full_attention) : couche 1.61e-03 (81 % id.) ; experts_identiques 1.0 ; routeur_logits 2.05e-03 (87 % id.) ; s 1.6
+couche 20 (linear_attention) : couche 8.35e-03 (75 % id.) ; experts_identiques 0.9166666666666666 ; routeur_logits 2.03e-03 (87 % id.) ; s 1.8
+couche 21 (linear_attention) : couche 1.09e-02 (63 % id.) ; experts_identiques 0.9583333333333334 ; routeur_logits 1.95e-03 (88 % id.) ; s 1.8
+couche 22 (linear_attention) : couche 3.14e-02 (66 % id.) ; experts_identiques 0.7916666666666666 ; routeur_logits 1.89e-03 (88 % id.) ; s 2.0
+couche 23 (full_attention) : couche 4.28e-03 (64 % id.) ; experts_identiques 1.0 ; routeur_logits 1.91e-03 (88 % id.) ; s 1.7
+couche 24 (linear_attention) : couche 2.12e-03 (80 % id.) ; experts_identiques 1.0 ; routeur_logits 1.80e-03 (90 % id.) ; s 2.4
+couche 25 (linear_attention) : couche 6.62e-03 (59 % id.) ; experts_identiques 0.9583333333333334 ; routeur_logits 1.81e-03 (89 % id.) ; s 2.2
+couche 26 (linear_attention) : couche 1.28e-02 (56 % id.) ; experts_identiques 0.9583333333333334 ; routeur_logits 1.91e-03 (88 % id.) ; s 3.0
+couche 27 (full_attention) : couche 6.18e-03 (69 % id.) ; experts_identiques 0.9166666666666666 ; routeur_logits 1.85e-03 (89 % id.) ; s 4.0
+couche 28 (linear_attention) : couche 7.84e-03 (57 % id.) ; experts_identiques 0.9166666666666666 ; routeur_logits 1.82e-03 (89 % id.) ; s 2.0
+couche 29 (linear_attention) : couche 5.41e-03 (57 % id.) ; experts_identiques 0.9583333333333334 ; routeur_logits 1.89e-03 (88 % id.) ; s 2.0
+couche 30 (linear_attention) : couche 3.33e-03 (66 % id.) ; experts_identiques 0.9583333333333334 ; routeur_logits 1.84e-03 (88 % id.) ; s 1.8
+couche 31 (full_attention) : couche 5.39e-03 (71 % id.) ; experts_identiques 0.9583333333333334 ; routeur_logits 1.90e-03 (89 % id.) ; s 1.8
+couche 32 (linear_attention) : couche 2.01e-03 (63 % id.) ; experts_identiques 1.0 ; routeur_logits 1.84e-03 (89 % id.) ; s 2.6
+couche 33 (linear_attention) : couche 4.30e-03 (60 % id.) ; experts_identiques 1.0 ; routeur_logits 1.85e-03 (88 % id.) ; s 4.5
+couche 34 (linear_attention) : couche 2.04e-03 (59 % id.) ; experts_identiques 1.0 ; routeur_logits 1.87e-03 (88 % id.) ; s 2.0
+couche 35 (full_attention) : couche 3.73e-03 (58 % id.) ; experts_identiques 0.9583333333333334 ; routeur_logits 1.85e-03 (89 % id.) ; s 1.7
+couche 36 (linear_attention) : couche 1.01e-02 (49 % id.) ; experts_identiques 0.9583333333333334 ; routeur_logits 1.89e-03 (89 % id.) ; s 2.3
+couche 37 (linear_attention) : couche 3.24e-03 (46 % id.) ; experts_identiques 1.0 ; routeur_logits 1.87e-03 (88 % id.) ; s 3.6
+couche 38 (linear_attention) : couche 7.19e-03 (51 % id.) ; attn_hyper_connection|out0 1.96e-03 (82 % id.) ; attn_hyper_connection|out2 9.44e-04 (93 % id.) ; linear_attn|out 6.56e-03 (25 % id.) ; mlp_hyper_connection|out0 2.69e-03 (65 % id.) ; mlp|out 3.93e-02 (23 % id.) ; gdn_seul 5.76e-03 (28 % id.) ; moe_seul 3.51e-02 (29 % id.) ; moe_seul_experts_identiques 0.9166666666666666 ; experts_identiques 0.875 ; routeur_logits 1.83e-03 (89 % id.) ; s 4.3
+couche 39 (full_attention) : couche 7.05e-03 (41 % id.) ; attn_hyper_connection|out0 2.05e-03 (83 % id.) ; attn_hyper_connection|out2 1.43e-03 (91 % id.) ; self_attn|out0 7.73e-03 (20 % id.) ; mlp_hyper_connection|out0 3.36e-03 (54 % id.) ; mlp|out 1.55e-02 (23 % id.) ; qsa_seul 7.44e-03 (21 % id.) ; moe_seul 1.51e-02 (30 % id.) ; moe_seul_experts_identiques 0.9166666666666666 ; experts_identiques 0.9166666666666666 ; routeur_logits 1.88e-03 (88 % id.) ; s 2.5
+mélangeur final : {'rel': 0.0005864396064234711, 'same': 0.9582112630208334, 'max_abs': 0.0625}
+logits : {'rel': 0.0017338569497347466, 'same': 0.0, 'max_abs': 0.06036949157714844, 'argmax_egal': 1.0}

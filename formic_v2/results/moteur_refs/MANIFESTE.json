@@ -1,6 +1,6 @@
 {
  "tag": "F14",
- "cree_utc": "2026-12-05T14:43:15Z",
+ "cree_utc": "2026-12-05T15:00:08Z",
  "graphe": "transformers 5.26.0, Qwen4MoeForConditionalGeneration, BF16, GPU, sans noyaux du Hub",
  "poids": "paquet F14 relu depuis coeur.tar (lab/q4_load_pkg.py) ; table PLE E8 4 bits, pas global 0.0638427734375",
  "chargement": {
@@ -8,7 +8,7 @@
   "groups_changed": 494,
   "raw_tensors": 477,
   "raw_changed": 0,
-  "seconds": 87.71984362602234
+  "seconds": 99.28995490074158
  },
  "sequences": [
   {
@@ -26,13 +26,13 @@
     39
    ],
    "taps": 451,
-   "prefill_seconds": 0.23448443412780762,
+   "prefill_seconds": 0.1912078857421875,
    "decode_tokens": 48,
    "decode_text": " carry away its arches. The river was shallow here, and children waded across it in summer, holding their trousers above their knees.\n\nThe road from the north entered the village through a gap in the wall, between two houses whose",
    "bloc_argmax_egal_cache": 43,
    "bloc_vs_cache_max_abs": 4.96875,
-   "bytes_complet": 268879970,
-   "bytes_extrait": 9125906
+   "bytes_complet": 364236510,
+   "bytes_extrait": 9126916
   },
   {
    "name": "code96",
@@ -49,13 +49,13 @@
     39
    ],
    "taps": 451,
-   "prefill_seconds": 0.18721628189086914,
+   "prefill_seconds": 0.19386816024780273,
    "decode_tokens": 48,
    "decode_text": " v, w in graph.get(u, []):\n            nd = d + w\n            if nd < dist.get(v, float(\"inf\")):\n                dist[v] = nd\n                heapq.heappush(heap, (nd",
    "bloc_argmax_egal_cache": 48,
    "bloc_vs_cache_max_abs": 5.4140625,
-   "bytes_complet": 268879970,
-   "bytes_extrait": 597084
+   "bytes_complet": 364236510,
+   "bytes_extrait": 598077
   },
   {
    "name": "agent_outils",
@@ -72,13 +72,13 @@
     39
    ],
    "taps": 451,
-   "prefill_seconds": 0.2600119113922119,
+   "prefill_seconds": 0.2572932243347168,
    "decode_tokens": 52,
    "decode_text": "<tool_call>\n<function=read_file>\n<parameter=path>\ntests/test_parser.py\n</parameter>\n</function>\n</tool_call><tool_call>\n<function=list_directory>\n<parameter=path>\n.\n</parameter>\n</function>\n</tool_call><|im_end|>",
    "bloc_argmax_egal_cache": 52,
    "bloc_vs_cache_max_abs": 11.5,
-   "bytes_complet": 120208522,
-   "bytes_extrait": 9087058
+   "bytes_complet": 179806742,
+   "bytes_extrait": 9087777
   },
   {
    "name": "long2600",
@@ -88,79 +88,24 @@
     2599
    ],
    "detail_layers": [],
-   "taps": 172,
-   "prefill_seconds": 0.45035481452941895,
+   "taps": 192,
+   "prefill_seconds": 0.45572853088378906,
    "decode_tokens": 16,
    "decode_text": "://qianwen-res.oss-cn-beijing.aliyuncs.com/Q",
    "bloc_argmax_egal_cache": 16,
    "bloc_vs_cache_max_abs": 4.29296875,
-   "bytes_complet": 24658518,
-   "bytes_extrait": 15217817
+   "bytes_complet": 236994330,
+   "bytes_extrait": 15218373
   }
  ],
  "format": "npz ; clé = « nom|type » ; bf16 = bits BF16 en uint16 (numpy : a.view) ; « |in » entrée, « |out » sortie du module ; « #n » = n-ième appel du module",
  "fichiers": {
-  "agent_outils.npz": "df2b90c9084be99771258e405baa3f69b73a13a61d9595c2d1f5a0e3ecb21068",
-  "code96.npz": "22d26e7c653cdd1128f07fa946ecd4078a22fcec487012b28412f9ca5e0e0c1f",
-  "long2600.npz": "82a1bd98ab0075969fd64553a60aca10f729990b29a3dcc4735ff3215253b29f",
-  "prose96.npz": "0db4d0cb0f576ef95b7b568248bbd2c2d7e5c24b389ac820127f790f1282938e"
- },
- "mtp": {
-  "sequences": [
-   {
-    "name": "prose96",
-    "tokens": 96,
-    "new_tokens": 48,
-    "main_passes_after_prefill": 32,
-    "mtp_calls": 32,
-    "tokens_per_pass": 1.5,
-    "text": " carry away its arches.\n\nThe boy walked slowly, thinking of the letter in his pocket. It was from his uncle in the city, who had offered him a place in a counting-house if he would come and live there. He",
-    "mtp": {
-     "quant": true,
-     "multiplier": 0.25822001070126055,
-     "params_quantized": 857997312,
-     "ideal_bpw": 3.999117472200965,
-     "params": 1875743488
-    }
-   },
-   {
-    "name": "code96",
-    "tokens": 96,
-    "new_tokens": 48,
-    "main_passes_after_prefill": 24,
-    "mtp_calls": 24,
-    "tokens_per_pass": 2.0,
-    "text": " v, w in graph.get(u, []):\n            nd = d + w\n            if nd < dist.get(v, float(\"inf\")):\n                dist[v] = nd\n                heapq.heappush(heap, (nd",
-    "mtp": {
-     "quant": true,
-     "multiplier": 0.25822001070126055,
-     "params_quantized": 857997312,
-     "ideal_bpw": 3.999117472200965,
-     "params": 1875743488
-    }
-   },
-   {
-    "name": "agent_outils",
-    "tokens": 595,
-    "new_tokens": 54,
-    "main_passes_after_prefill": 27,
-    "mtp_calls": 27,
-    "tokens_per_pass": 2.0,
-    "text": "<tool_call>\n<function=search_code>\n<parameter=pattern>\ntest_empty_input\n</parameter>\n</function>\n</tool_call><tool_call>\n<function=search_code>\n<parameter=pattern>\nIndexError\n</parameter>\n</function>\n</tool_call><|im_end|>",
-    "mtp": {
-     "quant": true,
-     "multiplier": 0.25822001070126055,
-     "params_quantized": 857997312,
-     "ideal_bpw": 3.999117472200965,
-     "params": 1875743488
-    }
-   }
-  ],
-  "note": "bloc MTP quantifié E8 au plus proche (4 bpw visés), generate(use_mtp=True) ; un appel = une proposition",
-  "fichiers": {
-   "mtp_agent_outils.npz": "03f8f81e59af8cb30196d08bb27ad38e91c249355a56f281f972f198a7d69a30",
-   "mtp_code96.npz": "b30384852a686024e3f4330ac719b750efd4579a23d1ce3877e35471d9445787",
-   "mtp_prose96.npz": "f47518fdefa3a07f07d38639012ec8c651e3ac0b69861895c545561ea334dc57"
-  }
+  "agent_outils.npz": "818836e3f19c2b9afa597f2cc7fda36846a050706ed9ef04353161d9c65aad65",
+  "code96.npz": "b0687ac0876b81093fe19bf77a89ed9c35c7d8cfabfbd4e10395336f26a3e74e",
+  "long2600.npz": "a5eed8e4bf9309f8d04f250f73fc5b3d0c5593d0476f6f689f9594fb9a4bac14",
+  "mtp_agent_outils.npz": "03f8f81e59af8cb30196d08bb27ad38e91c249355a56f281f972f198a7d69a30",
+  "mtp_code96.npz": "b30384852a686024e3f4330ac719b750efd4579a23d1ce3877e35471d9445787",
+  "mtp_prose96.npz": "f47518fdefa3a07f07d38639012ec8c651e3ac0b69861895c545561ea334dc57",
+  "prose96.npz": "c06e572b9a672ec0e4da246e6a3591bda4e61f8c08c347062f0d40914ca57b96"
  }
 }

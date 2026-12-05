@@ -1,0 +1,26 @@
+{
+ "layer3": {
+  "tokens": 2600,
+  "requetes_selection_identique": 0.9988461538461538,
+  "requetes_au_dela_du_budget": 549,
+  "selection_identique_au_dela": 0.9945652173913043,
+  "cles_differentes": 24,
+  "cles_visibles_ref": 3229500,
+  "sortie_rel": 0.0032290762813765783,
+  "sortie_rel_au_dela": 0.0032023308073361578,
+  "sortie_rel_avant": 0.003236066220535052,
+  "s": 4.1
+ },
+ "layer39": {
+  "tokens": 2600,
+  "requetes_selection_identique": 0.9988461538461538,
+  "requetes_au_dela_du_budget": 549,
+  "selection_identique_au_dela": 0.9945652173913043,
+  "cles_differentes": 24,
+  "cles_visibles_ref": 3229500,
+  "sortie_rel": 0.004057216388062926,
+  "sortie_rel_au_dela": 0.0039891725565844634,
+  "sortie_rel_avant": 0.00407530223850141,
+  "s": 3.1
+ }
+}

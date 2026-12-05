@@ -14,7 +14,7 @@
 39
 ],
 "taps": 451,
-"prefill_seconds": 0.2600119113922119,
+"prefill_seconds": 0.2572932243347168,
 "decode_tokens": 52,
 "decode_text": "<tool_call>\n<function=read_file>\n<parameter=path>\ntests/test_parser.py\n</parameter>\n</function>\n</tool_call><tool_call>\n<function=list_directory>\n<parameter=path>\n.\n</parameter>\n</function>\n</tool_call><|im_end|>",
 "bloc_argmax_egal_cache": 52,

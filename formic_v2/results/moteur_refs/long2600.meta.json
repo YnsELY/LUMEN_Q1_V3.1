@@ -7,8 +7,8 @@
 2599
 ],
 "detail_layers": [],
-"taps": 172,
-"prefill_seconds": 0.45035481452941895,
+"taps": 192,
+"prefill_seconds": 0.45572853088378906,
 "decode_tokens": 16,
 "decode_text": "://qianwen-res.oss-cn-beijing.aliyuncs.com/Q",
 "bloc_argmax_egal_cache": 16,

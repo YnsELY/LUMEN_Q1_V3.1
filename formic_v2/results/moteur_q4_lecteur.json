@@ -1,0 +1,106 @@
+{
+ "layers.0.linear_attn.in_proj_qkv": {
+  "shape": [
+   8192,
+   2048
+  ],
+  "codes_egaux": true,
+  "pas_egaux": true,
+  "poids_egaux": true
+ },
+ "layers.0.mlp.experts.gate_up_proj.7": {
+  "shape": [
+   1024,
+   2048
+  ],
+  "codes_egaux": true,
+  "pas_egaux": true,
+  "poids_egaux": true
+ },
+ "layers.39.mlp.experts.down_proj.200": {
+  "shape": [
+   2048,
+   512
+  ],
+  "codes_egaux": true,
+  "pas_egaux": true,
+  "poids_egaux": true
+ },
+ "layers.3.self_attn.q_proj": {
+  "shape": [
+   8192,
+   2048
+  ],
+  "codes_egaux": true,
+  "pas_egaux": true,
+  "poids_egaux": true
+ },
+ "layers.0.attn_hyper_connection.input_mix_weight_down": {
+  "shape": [
+   256,
+   8192
+  ],
+  "codes_egaux": true,
+  "pas_egaux": true,
+  "poids_egaux": true
+ },
+ "hyper_connection_mixer.input_mix_weight_up": {
+  "shape": [
+   8192,
+   256
+  ],
+  "codes_egaux": true,
+  "pas_egaux": true,
+  "poids_egaux": true
+ },
+ "layers.17.mlp.shared_expert.down_proj": {
+  "shape": [
+   2048,
+   512
+  ],
+  "codes_egaux": true,
+  "pas_egaux": true,
+  "poids_egaux": true
+ },
+ "raw:layers.0.mlp.gate.weight": {
+  "shape": [
+   256,
+   2048
+  ],
+  "egal": true
+ },
+ "raw:layers.0.linear_attn.A_log": {
+  "shape": [
+   32
+  ],
+  "egal": true
+ },
+ "raw:layers.0.linear_attn.conv1d.weight": {
+  "shape": [
+   8192,
+   1,
+   4
+  ],
+  "egal": true
+ },
+ "raw:layers.3.self_attn.indexer.index_qk_proj.weight": {
+  "shape": [
+   640,
+   2048
+  ],
+  "egal": true
+ },
+ "raw:layers.1.ple.key_proj.weight": {
+  "shape": [
+   8192,
+   2048
+  ],
+  "egal": true
+ },
+ "raw:hyper_connection_mixer.hc_norm.weight": {
+  "shape": [
+   8192
+  ],
+  "egal": true
+ }
+}

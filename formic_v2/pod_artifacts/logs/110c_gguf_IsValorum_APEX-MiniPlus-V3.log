@@ -1,0 +1,21 @@
+[q4_model] restauré 971 tenseurs, 70.08 Go en 5.6s
+[gguf IsValorum_APEX-MiniPlus-V3] groupe -1 : 4 tenseurs déquantifiés en 5s, chargés ; 11s
+[gguf IsValorum_APEX-MiniPlus-V3] groupe 0 : 100 tenseurs déquantifiés en 32s, chargés ; 71s
+[gguf IsValorum_APEX-MiniPlus-V3] groupe 1 : 100 tenseurs déquantifiés en 33s, chargés ; 122s
+[gguf IsValorum_APEX-MiniPlus-V3] groupe 2 : 100 tenseurs déquantifiés en 27s, chargés ; 172s
+[gguf IsValorum_APEX-MiniPlus-V3] groupe 3 : 100 tenseurs déquantifiés en 29s, chargés ; 218s
+[gguf IsValorum_APEX-MiniPlus-V3] groupe 4 : 100 tenseurs déquantifiés en 18s, chargés ; 241s
+[gguf IsValorum_APEX-MiniPlus-V3] table PLE IQ4_NL : 11.52 Go, erreur relative 0.0761 ; 116s
+[gguf IsValorum_APEX-MiniPlus-V3] 504 tenseurs quantifiés chargés, 183 sans perte vérifiés égaux au professeur, 194 petits non vérifiés ; texte 15.203 Go, MTP 0.000 Go, table PLE 11.520 Go ; 357s
+      bpw par famille : deltanet=4.75 embed=4.50 experts=3.25 hc=8.50 indexeur=16.00 partage=5.50 petits=20.93 ple=4.50 ple_proj=16.00 qsa=5.83 routeur=32.00 tete=6.56
+[IsValorum_APEX-MiniPlus-V3] P-Q-dev KL agentique=0.95782 [0.88529 ; 1.02284] | globale (moy. domaines)=0.26125 | par jeton=0.68253 | top1=78.88%
+      domaines : agenti:0.9578 reason:0.3211 code:0.1091 math:0.0920 conver:0.1809 multil:0.1797 encycl:0.1180 long:0.1313
+      agentique par segment : model_text:0.0668(22108) model_thinking:0.0879(2963) model_tool_call:0.0170(18295) user:0.7592(19515) tools_decl:1.2599(50875) tool_response:1.1532(152085) system:0.9270(1502) special:0.6575(5577)
+      écrit par le modèle : 0.05114 (44483) ; lu : 1.13437 (228437) ; existing:0.9521 teacher_generated:0.9656
+      domaines (sélection) : agenti:0.9578 reason:0.3211 code:0.1091 math:0.0920 conver:0.1809 multil:0.1797 encycl:0.1180 long:0.1313
+[IsValorum_APEX-MiniPlus-V3] confirmation évaluée et scellée (154 fenêtres), non affichée
+[IsValorum_APEX-MiniPlus-V3] appels d'outil : {'n': 246, 'parse': 0.8537, 'outil': 0.7398, 'valide': 0.561, 'comme_bf16': 0.6179}
+[q4_model] restauré 971 tenseurs, 70.08 Go en 6.2s
+[IsValorum_APEX-MiniPlus-V3] GGUF mesuré en 938s
+
+[job 110c_gguf_IsValorum_APEX-MiniPlus-V3 OK in 943.9s]

@@ -2146,5 +2146,363 @@
     ]
    }
   ]
+ },
+ "F14": {
+  "prompts": 36,
+  "new_tokens": 3148,
+  "main_passes": 1699,
+  "tokens_per_pass": 1.8528546203649205,
+  "acceptance": 0.8528546203649205,
+  "mtp": {
+   "quant": true,
+   "multiplier": 0.25822001070126055,
+   "params_quantized": 857997312,
+   "ideal_bpw": 3.999117472200965,
+   "params": 1875743488
+  },
+  "by_kind": {
+   "appel_outil": {
+    "tokens_per_pass": 1.9437689969604863,
+    "acceptance": 0.9437689969604863,
+    "new_tokens": 1279
+   },
+   "conversation": {
+    "tokens_per_pass": 1.7360774818401936,
+    "acceptance": 0.7360774818401936,
+    "new_tokens": 717
+   },
+   "raisonnement": {
+    "tokens_per_pass": 1.8343949044585988,
+    "acceptance": 0.8343949044585988,
+    "new_tokens": 1152
+   }
+  },
+  "seconds": 140.39173698425293,
+  "per_prompt": [
+   {
+    "kind": "appel_outil",
+    "new": 89,
+    "passes": 45,
+    "tokens_per_pass": 1.9777777777777779,
+    "widths": [
+     2
+    ]
+   },
+   {
+    "kind": "appel_outil",
+    "new": 96,
+    "passes": 50,
+    "tokens_per_pass": 1.92,
+    "widths": [
+     2
+    ]
+   },
+   {
+    "kind": "appel_outil",
+    "new": 17,
+    "passes": 8,
+    "tokens_per_pass": 2.125,
+    "widths": [
+     2
+    ]
+   },
+   {
+    "kind": "appel_outil",
+    "new": 96,
+    "passes": 50,
+    "tokens_per_pass": 1.92,
+    "widths": [
+     2
+    ]
+   },
+   {
+    "kind": "appel_outil",
+    "new": 44,
+    "passes": 22,
+    "tokens_per_pass": 2.0,
+    "widths": [
+     2
+    ]
+   },
+   {
+    "kind": "appel_outil",
+    "new": 96,
+    "passes": 54,
+    "tokens_per_pass": 1.7777777777777777,
+    "widths": [
+     2
+    ]
+   },
+   {
+    "kind": "appel_outil",
+    "new": 96,
+    "passes": 52,
+    "tokens_per_pass": 1.8461538461538463,
+    "widths": [
+     2
+    ]
+   },
+   {
+    "kind": "appel_outil",
+    "new": 32,
+    "passes": 16,
+    "tokens_per_pass": 2.0,
+    "widths": [
+     2
+    ]
+   },
+   {
+    "kind": "appel_outil",
+    "new": 96,
+    "passes": 48,
+    "tokens_per_pass": 2.0,
+    "widths": [
+     2
+    ]
+   },
+   {
+    "kind": "appel_outil",
+    "new": 96,
+    "passes": 48,
+    "tokens_per_pass": 2.0,
+    "widths": [
+     2
+    ]
+   },
+   {
+    "kind": "appel_outil",
+    "new": 54,
+    "passes": 27,
+    "tokens_per_pass": 2.0,
+    "widths": [
+     2
+    ]
+   },
+   {
+    "kind": "appel_outil",
+    "new": 83,
+    "passes": 42,
+    "tokens_per_pass": 1.9761904761904763,
+    "widths": [
+     2
+    ]
+   },
+   {
+    "kind": "appel_outil",
+    "new": 96,
+    "passes": 49,
+    "tokens_per_pass": 1.9591836734693877,
+    "widths": [
+     2
+    ]
+   },
+   {
+    "kind": "appel_outil",
+    "new": 96,
+    "passes": 50,
+    "tokens_per_pass": 1.92,
+    "widths": [
+     2
+    ]
+   },
+   {
+    "kind": "appel_outil",
+    "new": 96,
+    "passes": 48,
+    "tokens_per_pass": 2.0,
+    "widths": [
+     2
+    ]
+   },
+   {
+    "kind": "appel_outil",
+    "new": 96,
+    "passes": 49,
+    "tokens_per_pass": 1.9591836734693877,
+    "widths": [
+     2
+    ]
+   },
+   {
+    "kind": "conversation",
+    "new": 96,
+    "passes": 63,
+    "tokens_per_pass": 1.5238095238095237,
+    "widths": [
+     2
+    ]
+   },
+   {
+    "kind": "conversation",
+    "new": 96,
+    "passes": 55,
+    "tokens_per_pass": 1.7454545454545454,
+    "widths": [
+     2
+    ]
+   },
+   {
+    "kind": "conversation",
+    "new": 60,
+    "passes": 31,
+    "tokens_per_pass": 1.935483870967742,
+    "widths": [
+     2
+    ]
+   },
+   {
+    "kind": "conversation",
+    "new": 96,
+    "passes": 51,
+    "tokens_per_pass": 1.8823529411764706,
+    "widths": [
+     2
+    ]
+   },
+   {
+    "kind": "conversation",
+    "new": 96,
+    "passes": 55,
+    "tokens_per_pass": 1.7454545454545454,
+    "widths": [
+     2
+    ]
+   },
+   {
+    "kind": "conversation",
+    "new": 96,
+    "passes": 52,
+    "tokens_per_pass": 1.8461538461538463,
+    "widths": [
+     2
+    ]
+   },
+   {
+    "kind": "conversation",
+    "new": 96,
+    "passes": 62,
+    "tokens_per_pass": 1.5483870967741935,
+    "widths": [
+     2
+    ]
+   },
+   {
+    "kind": "conversation",
+    "new": 81,
+    "passes": 44,
+    "tokens_per_pass": 1.8409090909090908,
+    "widths": [
+     2
+    ]
+   },
+   {
+    "kind": "raisonnement",
+    "new": 96,
+    "passes": 56,
+    "tokens_per_pass": 1.7142857142857142,
+    "widths": [
+     2
+    ]
+   },
+   {
+    "kind": "raisonnement",
+    "new": 96,
+    "passes": 54,
+    "tokens_per_pass": 1.7777777777777777,
+    "widths": [
+     2
+    ]
+   },
+   {
+    "kind": "raisonnement",
+    "new": 96,
+    "passes": 48,
+    "tokens_per_pass": 2.0,
+    "widths": [
+     2
+    ]
+   },
+   {
+    "kind": "raisonnement",
+    "new": 96,
+    "passes": 54,
+    "tokens_per_pass": 1.7777777777777777,
+    "widths": [
+     2
+    ]
+   },
+   {
+    "kind": "raisonnement",
+    "new": 96,
+    "passes": 53,
+    "tokens_per_pass": 1.8113207547169812,
+    "widths": [
+     2
+    ]
+   },
+   {
+    "kind": "raisonnement",
+    "new": 96,
+    "passes": 55,
+    "tokens_per_pass": 1.7454545454545454,
+    "widths": [
+     2
+    ]
+   },
+   {
+    "kind": "raisonnement",
+    "new": 96,
+    "passes": 53,
+    "tokens_per_pass": 1.8113207547169812,
+    "widths": [
+     2
+    ]
+   },
+   {
+    "kind": "raisonnement",
+    "new": 96,
+    "passes": 53,
+    "tokens_per_pass": 1.8113207547169812,
+    "widths": [
+     2
+    ]
+   },
+   {
+    "kind": "raisonnement",
+    "new": 96,
+    "passes": 51,
+    "tokens_per_pass": 1.8823529411764706,
+    "widths": [
+     2
+    ]
+   },
+   {
+    "kind": "raisonnement",
+    "new": 96,
+    "passes": 49,
+    "tokens_per_pass": 1.9591836734693877,
+    "widths": [
+     2
+    ]
+   },
+   {
+    "kind": "raisonnement",
+    "new": 96,
+    "passes": 52,
+    "tokens_per_pass": 1.8461538461538463,
+    "widths": [
+     2
+    ]
+   },
+   {
+    "kind": "raisonnement",
+    "new": 96,
+    "passes": 50,
+    "tokens_per_pass": 1.92,
+    "widths": [
+     2
+    ]
+   }
+  ]
  }
 }

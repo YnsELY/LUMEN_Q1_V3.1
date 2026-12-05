@@ -1,0 +1,81 @@
+{
+ "vid": "F14",
+ "core_bytes_real": 13999918301,
+ "text_bytes_real": 13570582878,
+ "reread": {
+  "e8_matrices": 20894,
+  "e8_mismatch": 0,
+  "raw_tensors": 477,
+  "raw_mismatch": 0,
+  "seconds": 67.46827936172485
+ },
+ "erreurs": {},
+ "identite_R14": {
+  "fichiers_R14": 21371,
+  "fichiers": 21371,
+  "differents": 0,
+  "exemples": [],
+  "octets_R14": 13570582878,
+  "octets": 13570582878
+ },
+ "mtp_acceptance": {
+  "prompts": 36,
+  "new_tokens": 3148,
+  "main_passes": 1699,
+  "tokens_per_pass": 1.8528546203649205,
+  "acceptance": 0.8528546203649205,
+  "seconds": 140.39173698425293
+ },
+ "ple": {
+  "mode": "global",
+  "val": 0.0638427734375,
+  "real_bytes": 10237681820,
+  "real_bpw": 3.9990048832281158,
+  "fragments_relus": 17,
+  "reread_mismatch": 0,
+  "seconds": 55.3562650680542,
+  "dir": "/workspace/work_v2/packages/F14_ple4b"
+ },
+ "mtp": {
+  "vid": "F14_mtp",
+  "multiplier": 0.2580819217873353,
+  "target_bpw": 4.0,
+  "e8_params": 857997312,
+  "ideal_bpw": 3.999883930799531,
+  "e8_bytes_real": 428162455,
+  "real_bpw": 3.9922032296530086,
+  "small_params": 627456,
+  "small_bytes": 1255269,
+  "total_bytes": 429417724,
+  "files": 541,
+  "reread_mismatch": 0,
+  "seconds": 7.176143169403076,
+  "e8_tensors": 18,
+  "raw_tensors": 13,
+  "dir": "/workspace/work_v2/packages/F14_mtp"
+ },
+ "vision": {
+  "vid": "F14_vision",
+  "multiplier": 0.12923487683607643,
+  "target_bpw": 5.0,
+  "e8_params": 446164992,
+  "ideal_bpw": 5.003546097595265,
+  "e8_bytes_real": 278863864,
+  "real_bpw": 5.000192646221781,
+  "small_params": 406256,
+  "small_bytes": 818037,
+  "total_bytes": 279681901,
+  "files": 333,
+  "reread_mismatch": 0,
+  "seconds": 6.348017930984497,
+  "e8_tensors": 112,
+  "raw_tensors": 221,
+  "dir": "/workspace/work_v2/packages/F14_vision"
+ },
+ "blocs_identiques_a_005": {
+  "mtp": false,
+  "vision": false
+ },
+ "core_dir": "/workspace/work_v2/packages/F14",
+ "fin_utc": "2026-12-05T09:27:01Z"
+}

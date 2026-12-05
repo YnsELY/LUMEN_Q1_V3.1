@@ -14,6 +14,18 @@ Modèle : `Qwen/Qwen4-35B-A3B`, BF16, révision `849378c8db0d4537b7c673173814737
 | `PLAN_ADAPTATION_LUMEN_V2.md` | le plan écrit avant toute variante |
 | `results/decisions_log.md` | journal des décisions, des écarts et des erreurs corrigées, heure par heure |
 
+## Suite du 5 décembre : paquet final (cœur 14 Go) et classement contre les GGUF publics
+
+| Document | Contenu |
+|---|---|
+| **`COMPARAISON_GGUF_FORMIC_V2.md`** | le paquet final retenu par l'opérateur (cœur de 14 Go), sa KL sur le corpus (globale, prose, code, agentique) et le classement contre quatre GGUF publics mesurés sur le même corpus ; méthode et limites |
+| `results/paquet_final_F14.json`, `results/paquet_final_F14_export.json` | octets réels, relectures, identité avec le point « 14 Go » de la grille, archives et SHA-256 |
+| `results/classement_gguf.json`, `results/gguf_<nom>.json` | classement chiffré ; pour chaque GGUF : provenance, tailles, bits par famille, erreur relative par tenseur |
+
+Code : `jobs/100_F14_paquet_final.py` (paquet), `jobs/101_assemble_paquet.py` (archives), `lab/gguf_fetch.py`, `lab/gguf_deq.py`,
+`lab/gguf_load.py` (GGUF dans le graphe du professeur), `jobs/110_gguf_template.py` et `jobs/111_make_gguf_jobs.py` (un job par GGUF),
+`jobs/120_classement_gguf.py` (tableaux). Les poids (paquet final, GGUF) ne sont pas dans le dépôt.
+
 ## Dossiers
 
 * `lab/` : chargement du professeur, passe E8-LDLQ couche par couche (`q4_quant.py`), table PLE (`q4_ple.py`), évaluation P-Q

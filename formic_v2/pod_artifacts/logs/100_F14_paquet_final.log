@@ -1,0 +1,72 @@
+[q4_model] restauré 971 tenseurs, 70.08 Go en 6.8s
+F14 : cœur visé 14.000 Go ; calibration cal_B (793, 2048) ; multiplicateurs {'experts': 0.562016, 'partage': 0.140504, 'deltanet': 0.140504, 'qsa': 0.140504, 'embed': 0.281008, 'tete': 0.140504, 'hc': 0.035126, 'indexeur': None, 'ple_proj': None}
+[q4_model] restauré 971 tenseurs, 70.08 Go en 5.5s
+[F14] couches déchargées en 17s ; états de calibration (793, 2048, 8192) = 24.8 Gio sur le GPU
+[F14] couche 0 (linear) 19s {'ple': 0.0, 'hc_a+in': 3.6, 'bloc': 3.8, 'hc_m+gate_up': 8.1, 'down+sortie': 2.6} ; bpw idéal cumulé 3.3554 ; experts sous le seuil gate_up/down : 9/1 ; pic 76.7 Gio ; 36s
+[F14] couche 1 (linear) 25s {'ple': 6.2, 'hc_a+in': 3.6, 'bloc': 3.8, 'hc_m+gate_up': 8.1, 'down+sortie': 2.5} ; bpw idéal cumulé 3.2326 ; experts sous le seuil gate_up/down : 8/2 ; pic 76.7 Gio ; 62s
+[F14] couche 3 (indexe) 19s {'ple': 0.0, 'hc_a+in': 3.7, 'bloc': 3.9, 'hc_m+gate_up': 8.2, 'down+sortie': 2.5} ; bpw idéal cumulé 3.1441 ; experts sous le seuil gate_up/down : 7/0 ; pic 76.7 Gio ; 99s
+[F14] couche 7 (indexe) 19s {'ple': 0.0, 'hc_a+in': 3.7, 'bloc': 3.9, 'hc_m+gate_up': 7.9, 'down+sortie': 2.5} ; bpw idéal cumulé 3.0920 ; experts sous le seuil gate_up/down : 5/0 ; pic 76.7 Gio ; 174s
+[F14] couche 11 (indexe) 19s {'ple': 0.0, 'hc_a+in': 3.7, 'bloc': 3.9, 'hc_m+gate_up': 8.0, 'down+sortie': 2.5} ; bpw idéal cumulé 3.0731 ; experts sous le seuil gate_up/down : 15/5 ; pic 76.7 Gio ; 248s
+[F14] couche 15 (indexe) 19s {'ple': 0.0, 'hc_a+in': 3.7, 'bloc': 3.9, 'hc_m+gate_up': 8.0, 'down+sortie': 2.5} ; bpw idéal cumulé 3.0630 ; experts sous le seuil gate_up/down : 4/0 ; pic 76.7 Gio ; 323s
+[F14] couche 19 (indexe) 19s {'ple': 0.0, 'hc_a+in': 3.7, 'bloc': 3.9, 'hc_m+gate_up': 7.9, 'down+sortie': 2.5} ; bpw idéal cumulé 3.0569 ; experts sous le seuil gate_up/down : 6/0 ; pic 76.7 Gio ; 398s
+[F14] couche 23 (indexe) 19s {'ple': 0.0, 'hc_a+in': 3.7, 'bloc': 3.9, 'hc_m+gate_up': 8.2, 'down+sortie': 2.5} ; bpw idéal cumulé 3.0528 ; experts sous le seuil gate_up/down : 4/0 ; pic 76.7 Gio ; 473s
+[F14] couche 27 (indexe) 20s {'ple': 0.0, 'hc_a+in': 3.8, 'bloc': 4.1, 'hc_m+gate_up': 8.5, 'down+sortie': 2.5} ; bpw idéal cumulé 3.0498 ; experts sous le seuil gate_up/down : 6/0 ; pic 76.7 Gio ; 549s
+[F14] couche 31 (indexe) 19s {'ple': 0.0, 'hc_a+in': 3.8, 'bloc': 3.9, 'hc_m+gate_up': 8.3, 'down+sortie': 2.5} ; bpw idéal cumulé 3.0475 ; experts sous le seuil gate_up/down : 15/2 ; pic 76.7 Gio ; 626s
+[F14] couche 35 (indexe) 20s {'ple': 0.0, 'hc_a+in': 3.8, 'bloc': 3.9, 'hc_m+gate_up': 8.3, 'down+sortie': 2.5} ; bpw idéal cumulé 3.0456 ; experts sous le seuil gate_up/down : 24/5 ; pic 76.7 Gio ; 703s
+[F14] couche 39 (indexe) 19s {'ple': 0.0, 'hc_a+in': 3.7, 'bloc': 3.9, 'hc_m+gate_up': 7.9, 'down+sortie': 2.5} ; bpw idéal cumulé 3.0439 ; experts sous le seuil gate_up/down : 17/0 ; pic 76.7 Gio ; 827s
+[F14] passe terminée en 844s (retour des couches sur le GPU 10s) ; bpw idéal E8 3.0779 ; octets réels du texte 13570582878 (E8 13443762329, bruts 126820549) ; pic 76.7 Gio
+[F14] cœur réel 13999918301 octets (13.9999 Go), écart au budget -0.001 %
+[F14] P-Q-dev KL agentique=0.77449 [0.70848 ; 0.83388] | globale (moy. domaines)=0.19643 | par jeton=0.54580 | top1=82.08%
+      domaines : agenti:0.7745 reason:0.2444 code:0.0746 math:0.0580 conver:0.1206 multil:0.1247 encycl:0.0796 long:0.0951
+      agentique par segment : model_text:0.0407(22108) model_thinking:0.0558(2963) model_tool_call:0.0106(18295) user:0.5943(19515) tools_decl:0.9473(50875) tool_response:0.9658(152085) system:0.5423(1502) special:0.4703(5577)
+      écrit par le modèle : 0.03195 (44483) ; lu : 0.91908 (228437) ; existing:0.7794 teacher_generated:0.7678
+[F14] confirmation évaluée et scellée (154 fenêtres), non affichée
+[relecture F14] 20894 matrices E8 décodées, 0 différentes des poids évalués ; 477 petits tenseurs, 0 différents ; 67s
+[F14] appels d'outil : {'n': 246, 'parse': 0.8862, 'outil': 0.7602, 'valide': 0.5976, 'comme_bf16': 0.6382}
+[F14] variante terminée en 1554s
+[F14] identité avec R14 : 21371 fichiers, 0 SHA-256 différents ; octets 13570582878 contre 13570582878
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 81.30it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 218.21it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 82.55it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 221.81it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 83.32it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 223.45it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 77.51it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 207.65it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 82.47it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 221.34it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 80.56it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 215.99it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 82.40it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 221.39it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 79.87it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 214.66it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 81.98it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 220.32it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 81.84it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 219.83it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 80.43it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 215.69it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 82.89it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 222.85it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 82.98it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 222.42it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 82.10it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 220.85it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 78.49it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 211.92it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 81.98it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 219.92it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 80.12it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 215.16it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 82.15it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 220.81it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 79.90it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 214.46it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 82.25it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 220.68it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 80.01it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 215.22it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 82.96it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 222.60it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 82.55it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 221.77it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 80.24it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 215.93it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 82.12it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 220.48it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 83.20it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 223.82it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 80.02it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 215.32it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 82.78it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 221.64it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 82.01it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 220.57it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 80.88it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 217.02it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 81.16it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 218.01it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 81.37it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 218.59it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 76.92it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 207.99it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 82.04it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 220.28it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  32%|###2      | 10/31 [00:00<00:00, 73.67it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 217.57it/s]
+Loading weights:   0%|          | 0/31 [00:00<?, ?it/s]Loading weights:  35%|###5      | 11/31 [00:00<00:00, 83.12it/s]Loading weights: 100%|##########| 31/31 [00:00<00:00, 223.23it/s]
+  MTP quantifié 4.00 bpw : 3148 jetons en 1699 passes -> 1.853 jetons par passe, acceptation 85.3 % ; {'appel_outil': 94.4, 'conversation': 73.6, 'raisonnement': 83.4} ; 140s
+[F14] acceptation MTP : {'prompts': 36, 'new_tokens': 3148, 'main_passes': 1699, 'tokens_per_pass': 1.8528546203649205, 'acceptance': 0.8528546203649205, 'seconds': 140.39173698425293}
+[ple.export] global val=0.0638428 : 128 fragments, 10237681820 octets réels (3.9990 bpw), 22s
+[F14] table PLE : 10237681820 octets réels (3.9990 bpw), 17 fragments relus, 0 différence(s) ; 55s
+F14_mtp {'vid': 'F14_mtp', 'multiplier': 0.25808, 'target_bpw': 4.0, 'e8_params': 857997312, 'ideal_bpw': 3.99988, 'e8_bytes_real': 428162455, 'real_bpw': 3.9922, 'small_params': 627456, 'small_bytes': 1255269, 'total_bytes': 429417724, 'files': 541, 'reread_mismatch': 0, 'seconds': 7.17614, 'e8_tensors': 18, 'raw_tensors': 13, 'dir': '/workspace/work_v2/packages/F14_mtp'}
+F14_vision {'vid': 'F14_vision', 'multiplier': 0.12923, 'target_bpw': 5.0, 'e8_params': 446164992, 'ideal_bpw': 5.00355, 'e8_bytes_real': 278863864, 'real_bpw': 5.00019, 'small_params': 406256, 'small_bytes': 818037, 'total_bytes': 279681901, 'files': 333, 'reread_mismatch': 0, 'seconds': 6.34802, 'e8_tensors': 112, 'raw_tensors': 221, 'dir': '/workspace/work_v2/packages/F14_vision'}
+[F14] paquet final : résumé dans /workspace/LUMEN_Q1_V3.1/formic_v2/results/paquet_final_F14.json ; erreurs : aucune
+
+[job 100_F14_paquet_final OK in 1776.2s]

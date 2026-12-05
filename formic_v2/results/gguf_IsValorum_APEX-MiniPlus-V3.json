@@ -1,0 +1,2254 @@
+{
+ "tag": "IsValorum_APEX-MiniPlus-V3",
+ "files": [
+  {
+   "path": "/workspace/work_v2/gguf/IsValorum/Qwen4-35B-A3B-VAL-APEX-MiniPlus-V3-00001-of-00002.gguf",
+   "bytes": 15214042784,
+   "prov": {
+    "repo": "IsValorum/Qwen4-35B-A3B-VAL-APEX-MiniPlus-V3-GGUF",
+    "revision": "2cc27815aeeb477af8daead81063e6979d1ab908",
+    "file": "Qwen4-35B-A3B-VAL-APEX-MiniPlus-V3-00001-of-00002.gguf",
+    "bytes": 15214042784,
+    "sha256": "2d01b15fc541a875fea5d6be6cb5e9a536cee99f39d1f8996a601485d75e358f",
+    "sha256_hub": "2d01b15fc541a875fea5d6be6cb5e9a536cee99f39d1f8996a601485d75e358f",
+    "ok": true,
+    "seconds_download": 8.75343918800354,
+    "utc": "2026-12-05T09:31:21Z"
+   }
+  },
+  {
+   "path": "/workspace/work_v2/gguf/IsValorum/Qwen4-35B-A3B-VAL-APEX-MiniPlus-V3-00002-of-00002.gguf",
+   "bytes": 11520258240,
+   "prov": {
+    "repo": "IsValorum/Qwen4-35B-A3B-VAL-APEX-MiniPlus-V3-GGUF",
+    "revision": "2cc27815aeeb477af8daead81063e6979d1ab908",
+    "file": "Qwen4-35B-A3B-VAL-APEX-MiniPlus-V3-00002-of-00002.gguf",
+    "bytes": 11520258240,
+    "sha256": "ba7b81e4ee53e260f81c2d85a48acc4ee0c27c92d7cdd7df4e256eca2598f691",
+    "sha256_hub": "ba7b81e4ee53e260f81c2d85a48acc4ee0c27c92d7cdd7df4e256eca2598f691",
+    "ok": true,
+    "seconds_download": 4.35553765296936,
+    "utc": "2026-12-05T09:31:34Z"
+   }
+  }
+ ],
+ "arch": "qwen4exp",
+ "quantized_by": null,
+ "file_type": 2,
+ "imatrix": "unsloth_calibration_Qwen4-35B-A3B.txt",
+ "file_bytes": 26734301024,
+ "header_bytes": 11005280,
+ "text_bytes": 15203037696,
+ "mtp_bytes": 0,
+ "ple_bytes": 11520258048,
+ "core_bytes": 15214042976,
+ "families": {
+  "tete": {
+   "bytes": 417177600,
+   "params": 508559360,
+   "tensors": 1,
+   "loaded": 1,
+   "types": {
+    "Q6_K": 417177600
+   },
+   "bpw": 6.5625
+  },
+  "hc": {
+   "bytes": 363757568,
+   "params": 342360064,
+   "tensors": 162,
+   "loaded": 162,
+   "types": {
+    "Q8_0": 363757568
+   },
+   "bpw": 8.5
+  },
+  "petits": {
+   "bytes": 14995968,
+   "params": 5731456,
+   "tensors": 315,
+   "loaded": 0,
+   "types": {
+    "F32": 7066112,
+    "BF16": 7929856
+   },
+   "bpw": 20.93146034794649
+  },
+  "embed": {
+   "bytes": 286064640,
+   "params": 508559360,
+   "tensors": 1,
+   "loaded": 1,
+   "types": {
+    "Q4_K": 286064640
+   },
+   "bpw": 4.5
+  },
+  "deltanet": {
+   "bytes": 597688320,
+   "params": 1006632960,
+   "tensors": 60,
+   "loaded": 60,
+   "types": {
+    "Q4_K": 424673280,
+    "Q5_K": 173015040
+   },
+   "bpw": 4.75
+  },
+  "experts": {
+   "bytes": 13086228480,
+   "params": 32212254720,
+   "tensors": 120,
+   "loaded": 120,
+   "types": {
+    "IQ3_S": 6920601600,
+    "IQ3_XXS": 6165626880
+   },
+   "bpw": 3.25
+  },
+  "partage": {
+   "bytes": 86507520,
+   "params": 125829120,
+   "tensors": 120,
+   "loaded": 120,
+   "types": {
+    "Q5_K": 86507520
+   },
+   "bpw": 5.5
+  },
+  "routeur": {
+   "bytes": 83886080,
+   "params": 20971520,
+   "tensors": 40,
+   "loaded": 0,
+   "types": {
+    "F32": 83886080
+   },
+   "bpw": 32.0
+  },
+  "ple_proj": {
+   "bytes": 41943040,
+   "params": 20971520,
+   "tensors": 2,
+   "loaded": 0,
+   "types": {
+    "BF16": 41943040
+   },
+   "bpw": 16.0
+  },
+  "qsa": {
+   "bytes": 198574080,
+   "params": 272629760,
+   "tensors": 40,
+   "loaded": 40,
+   "types": {
+    "Q5_K": 129761280,
+    "Q6_K": 68812800
+   },
+   "bpw": 5.826923076923077
+  },
+  "indexeur": {
+   "bytes": 26214400,
+   "params": 13107200,
+   "tensors": 20,
+   "loaded": 0,
+   "types": {
+    "BF16": 26214400
+   },
+   "bpw": 16.0
+  },
+  "ple": {
+   "bytes": 11520258048,
+   "params": 20480458752,
+   "tensors": 1,
+   "loaded": 0,
+   "types": {
+    "IQ4_NL": 11520258048
+   },
+   "bpw": 4.5
+  }
+ },
+ "rel_err": {
+  "deltanet:Q4_K": {
+   "n": 30,
+   "mean": 0.08291283249855042,
+   "max": 0.08881156891584396
+  },
+  "deltanet:Q5_K": {
+   "n": 30,
+   "mean": 0.0395559466133515,
+   "max": 0.04311254248023033
+  },
+  "embed:Q4_K": {
+   "n": 1,
+   "mean": 0.07260419428348541,
+   "max": 0.07260419428348541
+  },
+  "experts:IQ3_S": {
+   "n": 60,
+   "mean": 0.14328289280335108,
+   "max": 0.15138518810272217
+  },
+  "experts:IQ3_XXS": {
+   "n": 60,
+   "mean": 0.18688631430268288,
+   "max": 0.1928579956293106
+  },
+  "hc:Q8_0": {
+   "n": 162,
+   "mean": 0.00673352003407975,
+   "max": 0.007846029475331306
+  },
+  "partage:Q5_K": {
+   "n": 120,
+   "mean": 0.04140724930912256,
+   "max": 0.048637401312589645
+  },
+  "qsa:Q5_K": {
+   "n": 30,
+   "mean": 0.044622180486718815,
+   "max": 0.05103897675871849
+  },
+  "qsa:Q6_K": {
+   "n": 10,
+   "mean": 0.020447651110589504,
+   "max": 0.0221344456076622
+  },
+  "tete:Q6_K": {
+   "n": 1,
+   "mean": 0.01840406097471714,
+   "max": 0.01840406097471714
+  }
+ },
+ "tensors_loaded": 504,
+ "lossless_checked": 183,
+ "lossless_unverified_small": 194,
+ "ple": {
+  "qtype": "IQ4_NL",
+  "bytes": 11520258048,
+  "bpw": 4.5,
+  "rel_err_mean": 0.0761396727628178,
+  "rel_err_max": 0.07614931464195251,
+  "fragments_checked": 9,
+  "seconds": 115.73597979545593
+ },
+ "tensors": {
+  "output.weight": [
+   "Q6_K",
+   0.0184
+  ],
+  "output_hc_down.weight": [
+   "Q8_0",
+   0.0073
+  ],
+  "output_hc_up.weight": [
+   "Q8_0",
+   0.00783
+  ],
+  "token_embd.weight": [
+   "Q4_K",
+   0.0726
+  ],
+  "blk.0.attn_qkv_gate.weight": [
+   "Q4_K",
+   0.08214
+  ],
+  "blk.0.ffn_down_exps.weight": [
+   "IQ3_S",
+   0.14806
+  ],
+  "blk.0.ffn_down_shexp.weight": [
+   "Q5_K",
+   0.04759
+  ],
+  "blk.0.ffn_gate_exps.weight": [
+   "IQ3_S",
+   0.15139
+  ],
+  "blk.0.ffn_gate_shexp.weight": [
+   "Q5_K",
+   0.04177
+  ],
+  "blk.0.ffn_up_exps.weight": [
+   "IQ3_S",
+   0.14986
+  ],
+  "blk.0.ffn_up_shexp.weight": [
+   "Q5_K",
+   0.04331
+  ],
+  "blk.0.hc_attn_down_inject.weight": [
+   "Q8_0",
+   0.00728
+  ],
+  "blk.0.hc_attn_up.weight": [
+   "Q8_0",
+   0.0074
+  ],
+  "blk.0.hc_ffn_down_inject.weight": [
+   "Q8_0",
+   0.00731
+  ],
+  "blk.0.hc_ffn_up.weight": [
+   "Q8_0",
+   0.00743
+  ],
+  "blk.0.ssm_out.weight": [
+   "Q5_K",
+   0.04289
+  ],
+  "blk.1.attn_qkv_gate.weight": [
+   "Q4_K",
+   0.08606
+  ],
+  "blk.1.ffn_down_exps.weight": [
+   "IQ3_S",
+   0.14292
+  ],
+  "blk.1.ffn_down_shexp.weight": [
+   "Q5_K",
+   0.04086
+  ],
+  "blk.1.ffn_gate_exps.weight": [
+   "IQ3_S",
+   0.14852
+  ],
+  "blk.1.ffn_gate_shexp.weight": [
+   "Q5_K",
+   0.04296
+  ],
+  "blk.1.ffn_up_exps.weight": [
+   "IQ3_S",
+   0.14748
+  ],
+  "blk.1.ffn_up_shexp.weight": [
+   "Q5_K",
+   0.04336
+  ],
+  "blk.1.hc_attn_down_inject.weight": [
+   "Q8_0",
+   0.00748
+  ],
+  "blk.1.hc_attn_up.weight": [
+   "Q8_0",
+   0.00692
+  ],
+  "blk.1.hc_ffn_down_inject.weight": [
+   "Q8_0",
+   0.00722
+  ],
+  "blk.1.hc_ffn_up.weight": [
+   "Q8_0",
+   0.00747
+  ],
+  "blk.1.ssm_out.weight": [
+   "Q5_K",
+   0.03899
+  ],
+  "blk.2.attn_qkv_gate.weight": [
+   "Q4_K",
+   0.07912
+  ],
+  "blk.2.ffn_down_exps.weight": [
+   "IQ3_S",
+   0.14303
+  ],
+  "blk.2.ffn_down_shexp.weight": [
+   "Q5_K",
+   0.04253
+  ],
+  "blk.2.ffn_gate_exps.weight": [
+   "IQ3_S",
+   0.14764
+  ],
+  "blk.2.ffn_gate_shexp.weight": [
+   "Q5_K",
+   0.04864
+  ],
+  "blk.2.ffn_up_exps.weight": [
+   "IQ3_S",
+   0.14653
+  ],
+  "blk.2.ffn_up_shexp.weight": [
+   "Q5_K",
+   0.04767
+  ],
+  "blk.2.hc_attn_down_inject.weight": [
+   "Q8_0",
+   0.00641
+  ],
+  "blk.2.hc_attn_up.weight": [
+   "Q8_0",
+   0.00666
+  ],
+  "blk.2.hc_ffn_down_inject.weight": [
+   "Q8_0",
+   0.00661
+  ],
+  "blk.2.hc_ffn_up.weight": [
+   "Q8_0",
+   0.00766
+  ],
+  "blk.2.ssm_out.weight": [
+   "Q5_K",
+   0.03903
+  ],
+  "blk.3.attn_k.weight": [
+   "Q5_K",
+   0.04364
+  ],
+  "blk.3.attn_output.weight": [
+   "Q6_K",
+   0.02051
+  ],
+  "blk.3.attn_q.weight": [
+   "Q5_K",
+   0.03965
+  ],
+  "blk.3.attn_v.weight": [
+   "Q5_K",
+   0.04394
+  ],
+  "blk.3.ffn_down_exps.weight": [
+   "IQ3_S",
+   0.14212
+  ],
+  "blk.3.ffn_down_shexp.weight": [
+   "Q5_K",
+   0.0406
+  ],
+  "blk.3.ffn_gate_exps.weight": [
+   "IQ3_S",
+   0.1451
+  ],
+  "blk.3.ffn_gate_shexp.weight": [
+   "Q5_K",
+   0.04271
+  ],
+  "blk.3.ffn_up_exps.weight": [
+   "IQ3_S",
+   0.14399
+  ],
+  "blk.3.ffn_up_shexp.weight": [
+   "Q5_K",
+   0.04281
+  ],
+  "blk.3.hc_attn_down_inject.weight": [
+   "Q8_0",
+   0.00634
+  ],
+  "blk.3.hc_attn_up.weight": [
+   "Q8_0",
+   0.00691
+  ],
+  "blk.3.hc_ffn_down_inject.weight": [
+   "Q8_0",
+   0.00656
+  ],
+  "blk.3.hc_ffn_up.weight": [
+   "Q8_0",
+   0.00751
+  ],
+  "blk.4.attn_qkv_gate.weight": [
+   "Q4_K",
+   0.08674
+  ],
+  "blk.4.ffn_down_exps.weight": [
+   "IQ3_S",
+   0.14268
+  ],
+  "blk.4.ffn_down_shexp.weight": [
+   "Q5_K",
+   0.04178
+  ],
+  "blk.4.ffn_gate_exps.weight": [
+   "IQ3_S",
+   0.14382
+  ],
+  "blk.4.ffn_gate_shexp.weight": [
+   "Q5_K",
+   0.04087
+  ],
+  "blk.4.ffn_up_exps.weight": [
+   "IQ3_S",
+   0.14308
+  ],
+  "blk.4.ffn_up_shexp.weight": [
+   "Q5_K",
+   0.0415
+  ],
+  "blk.4.hc_attn_down_inject.weight": [
+   "Q8_0",
+   0.00629
+  ],
+  "blk.4.hc_attn_up.weight": [
+   "Q8_0",
+   0.00725
+  ],
+  "blk.4.hc_ffn_down_inject.weight": [
+   "Q8_0",
+   0.00652
+  ],
+  "blk.4.hc_ffn_up.weight": [
+   "Q8_0",
+   0.00704
+  ],
+  "blk.4.ssm_out.weight": [
+   "Q5_K",
+   0.03964
+  ],
+  "blk.5.attn_qkv_gate.weight": [
+   "Q4_K",
+   0.08129
+  ],
+  "blk.5.ffn_down_exps.weight": [
+   "IQ3_S",
+   0.14181
+  ],
+  "blk.5.ffn_down_shexp.weight": [
+   "Q5_K",
+   0.04253
+  ],
+  "blk.5.ffn_gate_exps.weight": [
+   "IQ3_S",
+   0.14298
+  ],
+  "blk.5.ffn_gate_shexp.weight": [
+   "Q5_K",
+   0.04045
+  ],
+  "blk.5.ffn_up_exps.weight": [
+   "IQ3_S",
+   0.14232
+  ],
+  "blk.5.ffn_up_shexp.weight": [
+   "Q5_K",
+   0.0406
+  ],
+  "blk.5.hc_attn_down_inject.weight": [
+   "Q8_0",
+   0.00624
+  ],
+  "blk.5.hc_attn_up.weight": [
+   "Q8_0",
+   0.00679
+  ],
+  "blk.5.hc_ffn_down_inject.weight": [
+   "Q8_0",
+   0.00637
+  ],
+  "blk.5.hc_ffn_up.weight": [
+   "Q8_0",
+   0.00681
+  ],
+  "blk.5.ssm_out.weight": [
+   "Q5_K",
+   0.03973
+  ],
+  "blk.6.attn_qkv_gate.weight": [
+   "Q4_K",
+   0.08312
+  ],
+  "blk.6.ffn_down_exps.weight": [
+   "IQ3_S",
+   0.14067
+  ],
+  "blk.6.ffn_down_shexp.weight": [
+   "Q5_K",
+   0.03979
+  ],
+  "blk.6.ffn_gate_exps.weight": [
+   "IQ3_S",
+   0.14369
+  ],
+  "blk.6.ffn_gate_shexp.weight": [
+   "Q5_K",
+   0.03901
+  ],
+  "blk.6.ffn_up_exps.weight": [
+   "IQ3_S",
+   0.14262
+  ],
+  "blk.6.ffn_up_shexp.weight": [
+   "Q5_K",
+   0.04048
+  ],
+  "blk.6.hc_attn_down_inject.weight": [
+   "Q8_0",
+   0.00641
+  ],
+  "blk.6.hc_attn_up.weight": [
+   "Q8_0",
+   0.00723
+  ],
+  "blk.6.hc_ffn_down_inject.weight": [
+   "Q8_0",
+   0.00648
+  ],
+  "blk.6.hc_ffn_up.weight": [
+   "Q8_0",
+   0.00663
+  ],
+  "blk.6.ssm_out.weight": [
+   "Q5_K",
+   0.03929
+  ],
+  "blk.7.attn_k.weight": [
+   "Q5_K",
+   0.04568
+  ],
+  "blk.7.attn_output.weight": [
+   "Q6_K",
+   0.02112
+  ],
+  "blk.7.attn_q.weight": [
+   "Q5_K",
+   0.0405
+  ],
+  "blk.7.attn_v.weight": [
+   "Q5_K",
+   0.04598
+  ],
+  "blk.7.ffn_down_exps.weight": [
+   "IQ3_S",
+   0.14073
+  ],
+  "blk.7.ffn_down_shexp.weight": [
+   "Q5_K",
+   0.03984
+  ],
+  "blk.7.ffn_gate_exps.weight": [
+   "IQ3_S",
+   0.14279
+  ],
+  "blk.7.ffn_gate_shexp.weight": [
+   "Q5_K",
+   0.03965
+  ],
+  "blk.7.ffn_up_exps.weight": [
+   "IQ3_S",
+   0.1417
+  ],
+  "blk.7.ffn_up_shexp.weight": [
+   "Q5_K",
+   0.03999
+  ],
+  "blk.7.hc_attn_down_inject.weight": [
+   "Q8_0",
+   0.00624
+  ],
+  "blk.7.hc_attn_up.weight": [
+   "Q8_0",
+   0.00681
+  ],
+  "blk.7.hc_ffn_down_inject.weight": [
+   "Q8_0",
+   0.00653
+  ],
+  "blk.7.hc_ffn_up.weight": [
+   "Q8_0",
+   0.00654
+  ],
+  "blk.8.attn_qkv_gate.weight": [
+   "Q4_K",
+   0.08101
+  ],
+  "blk.8.ffn_down_exps.weight": [
+   "IQ3_S",
+   0.14039
+  ],
+  "blk.8.ffn_down_shexp.weight": [
+   "Q5_K",
+   0.03928
+  ],
+  "blk.8.ffn_gate_exps.weight": [
+   "IQ3_S",
+   0.14158
+  ],
+  "blk.8.ffn_gate_shexp.weight": [
+   "Q5_K",
+   0.03959
+  ],
+  "blk.8.ffn_up_exps.weight": [
+   "IQ3_S",
+   0.14097
+  ],
+  "blk.8.ffn_up_shexp.weight": [
+   "Q5_K",
+   0.04049
+  ],
+  "blk.8.hc_attn_down_inject.weight": [
+   "Q8_0",
+   0.00623
+  ],
+  "blk.8.hc_attn_up.weight": [
+   "Q8_0",
+   0.00685
+  ],
+  "blk.8.hc_ffn_down_inject.weight": [
+   "Q8_0",
+   0.0063
+  ],
+  "blk.8.hc_ffn_up.weight": [
+   "Q8_0",
+   0.0063
+  ],
+  "blk.8.ssm_out.weight": [
+   "Q5_K",
+   0.03828
+  ],
+  "blk.9.attn_qkv_gate.weight": [
+   "Q4_K",
+   0.07984
+  ],
+  "blk.9.ffn_down_exps.weight": [
+   "IQ3_S",
+   0.14036
+  ],
+  "blk.9.ffn_down_shexp.weight": [
+   "Q5_K",
+   0.03871
+  ],
+  "blk.9.ffn_gate_exps.weight": [
+   "IQ3_S",
+   0.14194
+  ],
+  "blk.9.ffn_gate_shexp.weight": [
+   "Q5_K",
+   0.03943
+  ],
+  "blk.9.ffn_up_exps.weight": [
+   "IQ3_S",
+   0.14161
+  ],
+  "blk.9.ffn_up_shexp.weight": [
+   "Q5_K",
+   0.03969
+  ],
+  "blk.9.hc_attn_down_inject.weight": [
+   "Q8_0",
+   0.00616
+  ],
+  "blk.9.hc_attn_up.weight": [
+   "Q8_0",
+   0.00663
+  ],
+  "blk.9.hc_ffn_down_inject.weight": [
+   "Q8_0",
+   0.00622
+  ],
+  "blk.9.hc_ffn_up.weight": [
+   "Q8_0",
+   0.00656
+  ],
+  "blk.9.ssm_out.weight": [
+   "Q5_K",
+   0.03794
+  ],
+  "blk.10.attn_qkv_gate.weight": [
+   "Q4_K",
+   0.07995
+  ],
+  "blk.10.ffn_down_exps.weight": [
+   "IQ3_XXS",
+   0.18611
+  ],
+  "blk.10.ffn_down_shexp.weight": [
+   "Q5_K",
+   0.04005
+  ],
+  "blk.10.ffn_gate_exps.weight": [
+   "IQ3_XXS",
+   0.18779
+  ],
+  "blk.10.ffn_gate_shexp.weight": [
+   "Q5_K",
+   0.04024
+  ],
+  "blk.10.ffn_up_exps.weight": [
+   "IQ3_XXS",
+   0.18733
+  ],
+  "blk.10.ffn_up_shexp.weight": [
+   "Q5_K",
+   0.04096
+  ],
+  "blk.10.hc_attn_down_inject.weight": [
+   "Q8_0",
+   0.00617
+  ],
+  "blk.10.hc_attn_up.weight": [
+   "Q8_0",
+   0.00657
+  ],
+  "blk.10.hc_ffn_down_inject.weight": [
+   "Q8_0",
+   0.00635
+  ],
+  "blk.10.hc_ffn_up.weight": [
+   "Q8_0",
+   0.00666
+  ],
+  "blk.10.ssm_out.weight": [
+   "Q5_K",
+   0.03923
+  ],
+  "blk.11.attn_k.weight": [
+   "Q5_K",
+   0.04308
+  ],
+  "blk.11.attn_output.weight": [
+   "Q6_K",
+   0.02007
+  ],
+  "blk.11.attn_q.weight": [
+   "Q5_K",
+   0.03964
+  ],
+  "blk.11.attn_v.weight": [
+   "Q5_K",
+   0.04334
+  ],
+  "blk.11.ffn_down_exps.weight": [
+   "IQ3_XXS",
+   0.18541
+  ],
+  "blk.11.ffn_down_shexp.weight": [
+   "Q5_K",
+   0.03953
+  ],
+  "blk.11.ffn_gate_exps.weight": [
+   "IQ3_XXS",
+   0.18621
+  ],
+  "blk.11.ffn_gate_shexp.weight": [
+   "Q5_K",
+   0.03991
+  ],
+  "blk.11.ffn_up_exps.weight": [
+   "IQ3_XXS",
+   0.18599
+  ],
+  "blk.11.ffn_up_shexp.weight": [
+   "Q5_K",
+   0.04032
+  ],
+  "blk.11.hc_attn_down_inject.weight": [
+   "Q8_0",
+   0.00621
+  ],
+  "blk.11.hc_attn_up.weight": [
+   "Q8_0",
+   0.00673
+  ],
+  "blk.11.hc_ffn_down_inject.weight": [
+   "Q8_0",
+   0.00637
+  ],
+  "blk.11.hc_ffn_up.weight": [
+   "Q8_0",
+   0.00672
+  ],
+  "blk.12.attn_qkv_gate.weight": [
+   "Q4_K",
+   0.07993
+  ],
+  "blk.12.ffn_down_exps.weight": [
+   "IQ3_XXS",
+   0.18567
+  ],
+  "blk.12.ffn_down_shexp.weight": [
+   "Q5_K",
+   0.03903
+  ],
+  "blk.12.ffn_gate_exps.weight": [
+   "IQ3_XXS",
+   0.18666
+  ],
+  "blk.12.ffn_gate_shexp.weight": [
+   "Q5_K",
+   0.04046
+  ],
+  "blk.12.ffn_up_exps.weight": [
+   "IQ3_XXS",
+   0.18638
+  ],
+  "blk.12.ffn_up_shexp.weight": [
+   "Q5_K",
+   0.0401
+  ],
+  "blk.12.hc_attn_down_inject.weight": [
+   "Q8_0",
+   0.0062
+  ],
+  "blk.12.hc_attn_up.weight": [
+   "Q8_0",
+   0.00666
+  ],
+  "blk.12.hc_ffn_down_inject.weight": [
+   "Q8_0",
+   0.00609
+  ],
+  "blk.12.hc_ffn_up.weight": [
+   "Q8_0",
+   0.00643
+  ],
+  "blk.12.ssm_out.weight": [
+   "Q5_K",
+   0.03825
+  ],
+  "blk.13.attn_qkv_gate.weight": [
+   "Q4_K",
+   0.07876
+  ],
+  "blk.13.ffn_down_exps.weight": [
+   "IQ3_XXS",
+   0.18603
+  ],
+  "blk.13.ffn_down_shexp.weight": [
+   "Q5_K",
+   0.03925
+  ],
+  "blk.13.ffn_gate_exps.weight": [
+   "IQ3_XXS",
+   0.18717
+  ],
+  "blk.13.ffn_gate_shexp.weight": [
+   "Q5_K",
+   0.04012
+  ],
+  "blk.13.ffn_up_exps.weight": [
+   "IQ3_XXS",
+   0.18675
+  ],
+  "blk.13.ffn_up_shexp.weight": [
+   "Q5_K",
+   0.03973
+  ],
+  "blk.13.hc_attn_down_inject.weight": [
+   "Q8_0",
+   0.00618
+  ],
+  "blk.13.hc_attn_up.weight": [
+   "Q8_0",
+   0.00697
+  ],
+  "blk.13.hc_ffn_down_inject.weight": [
+   "Q8_0",
+   0.0062
+  ],
+  "blk.13.hc_ffn_up.weight": [
+   "Q8_0",
+   0.00671
+  ],
+  "blk.13.ssm_out.weight": [
+   "Q5_K",
+   0.03817
+  ],
+  "blk.14.attn_qkv_gate.weight": [
+   "Q4_K",
+   0.08172
+  ],
+  "blk.14.ffn_down_exps.weight": [
+   "IQ3_XXS",
+   0.19219
+  ],
+  "blk.14.ffn_down_shexp.weight": [
+   "Q5_K",
+   0.04763
+  ],
+  "blk.14.ffn_gate_exps.weight": [
+   "IQ3_XXS",
+   0.19078
+  ],
+  "blk.14.ffn_gate_shexp.weight": [
+   "Q5_K",
+   0.04677
+  ],
+  "blk.14.ffn_up_exps.weight": [
+   "IQ3_XXS",
+   0.18922
+  ],
+  "blk.14.ffn_up_shexp.weight": [
+   "Q5_K",
+   0.04489
+  ],
+  "blk.14.hc_attn_down_inject.weight": [
+   "Q8_0",
+   0.00621
+  ],
+  "blk.14.hc_attn_up.weight": [
+   "Q8_0",
+   0.00697
+  ],
+  "blk.14.hc_ffn_down_inject.weight": [
+   "Q8_0",
+   0.00648
+  ],
+  "blk.14.hc_ffn_up.weight": [
+   "Q8_0",
+   0.0068
+  ],
+  "blk.14.ssm_out.weight": [
+   "Q5_K",
+   0.04083
+  ],
+  "blk.15.attn_k.weight": [
+   "Q5_K",
+   0.04396
+  ],
+  "blk.15.attn_output.weight": [
+   "Q6_K",
+   0.02164
+  ],
+  "blk.15.attn_q.weight": [
+   "Q5_K",
+   0.04007
+  ],
+  "blk.15.attn_v.weight": [
+   "Q5_K",
+   0.04398
+  ],
+  "blk.15.ffn_down_exps.weight": [
+   "IQ3_XXS",
+   0.18535
+  ],
+  "blk.15.ffn_down_shexp.weight": [
+   "Q5_K",
+   0.03963
+  ],
+  "blk.15.ffn_gate_exps.weight": [
+   "IQ3_XXS",
+   0.18854
+  ],
+  "blk.15.ffn_gate_shexp.weight": [
+   "Q5_K",
+   0.04194
+  ],
+  "blk.15.ffn_up_exps.weight": [
+   "IQ3_XXS",
+   0.18741
+  ],
+  "blk.15.ffn_up_shexp.weight": [
+   "Q5_K",
+   0.04227
+  ],
+  "blk.15.hc_attn_down_inject.weight": [
+   "Q8_0",
+   0.00622
+  ],
+  "blk.15.hc_attn_up.weight": [
+   "Q8_0",
+   0.0072
+  ],
+  "blk.15.hc_ffn_down_inject.weight": [
+   "Q8_0",
+   0.0067
+  ],
+  "blk.15.hc_ffn_up.weight": [
+   "Q8_0",
+   0.00671
+  ],
+  "blk.16.attn_qkv_gate.weight": [
+   "Q4_K",
+   0.08316
+  ],
+  "blk.16.ffn_down_exps.weight": [
+   "IQ3_XXS",
+   0.18485
+  ],
+  "blk.16.ffn_down_shexp.weight": [
+   "Q5_K",
+   0.03818
+  ],
+  "blk.16.ffn_gate_exps.weight": [
+   "IQ3_XXS",
+   0.18648
+  ],
+  "blk.16.ffn_gate_shexp.weight": [
+   "Q5_K",
+   0.04084
+  ],
+  "blk.16.ffn_up_exps.weight": [
+   "IQ3_XXS",
+   0.186
+  ],
+  "blk.16.ffn_up_shexp.weight": [
+   "Q5_K",
+   0.04075
+  ],
+  "blk.16.hc_attn_down_inject.weight": [
+   "Q8_0",
+   0.00641
+  ],
+  "blk.16.hc_attn_up.weight": [
+   "Q8_0",
+   0.0075
+  ],
+  "blk.16.hc_ffn_down_inject.weight": [
+   "Q8_0",
+   0.00651
+  ],
+  "blk.16.hc_ffn_up.weight": [
+   "Q8_0",
+   0.0069
+  ],
+  "blk.16.ssm_out.weight": [
+   "Q5_K",
+   0.0385
+  ],
+  "blk.17.attn_qkv_gate.weight": [
+   "Q4_K",
+   0.08317
+  ],
+  "blk.17.ffn_down_exps.weight": [
+   "IQ3_XXS",
+   0.18666
+  ],
+  "blk.17.ffn_down_shexp.weight": [
+   "Q5_K",
+   0.03898
+  ],
+  "blk.17.ffn_gate_exps.weight": [
+   "IQ3_XXS",
+   0.18665
+  ],
+  "blk.17.ffn_gate_shexp.weight": [
+   "Q5_K",
+   0.04048
+  ],
+  "blk.17.ffn_up_exps.weight": [
+   "IQ3_XXS",
+   0.1862
+  ],
+  "blk.17.ffn_up_shexp.weight": [
+   "Q5_K",
+   0.04022
+  ],
+  "blk.17.hc_attn_down_inject.weight": [
+   "Q8_0",
+   0.00641
+  ],
+  "blk.17.hc_attn_up.weight": [
+   "Q8_0",
+   0.00746
+  ],
+  "blk.17.hc_ffn_down_inject.weight": [
+   "Q8_0",
+   0.00636
+  ],
+  "blk.17.hc_ffn_up.weight": [
+   "Q8_0",
+   0.0068
+  ],
+  "blk.17.ssm_out.weight": [
+   "Q5_K",
+   0.03874
+  ],
+  "blk.18.attn_qkv_gate.weight": [
+   "Q4_K",
+   0.08122
+  ],
+  "blk.18.ffn_down_exps.weight": [
+   "IQ3_XXS",
+   0.18825
+  ],
+  "blk.18.ffn_down_shexp.weight": [
+   "Q5_K",
+   0.04231
+  ],
+  "blk.18.ffn_gate_exps.weight": [
+   "IQ3_XXS",
+   0.19007
+  ],
+  "blk.18.ffn_gate_shexp.weight": [
+   "Q5_K",
+   0.04303
+  ],
+  "blk.18.ffn_up_exps.weight": [
+   "IQ3_XXS",
+   0.18896
+  ],
+  "blk.18.ffn_up_shexp.weight": [
+   "Q5_K",
+   0.0425
+  ],
+  "blk.18.hc_attn_down_inject.weight": [
+   "Q8_0",
+   0.00627
+  ],
+  "blk.18.hc_attn_up.weight": [
+   "Q8_0",
+   0.00685
+  ],
+  "blk.18.hc_ffn_down_inject.weight": [
+   "Q8_0",
+   0.00653
+  ],
+  "blk.18.hc_ffn_up.weight": [
+   "Q8_0",
+   0.00718
+  ],
+  "blk.18.ssm_out.weight": [
+   "Q5_K",
+   0.04156
+  ],
+  "blk.19.attn_k.weight": [
+   "Q5_K",
+   0.04583
+  ],
+  "blk.19.attn_output.weight": [
+   "Q6_K",
+   0.01929
+  ],
+  "blk.19.attn_q.weight": [
+   "Q5_K",
+   0.03974
+  ],
+  "blk.19.attn_v.weight": [
+   "Q5_K",
+   0.04315
+  ],
+  "blk.19.ffn_down_exps.weight": [
+   "IQ3_XXS",
+   0.18586
+  ],
+  "blk.19.ffn_down_shexp.weight": [
+   "Q5_K",
+   0.03871
+  ],
+  "blk.19.ffn_gate_exps.weight": [
+   "IQ3_XXS",
+   0.18576
+  ],
+  "blk.19.ffn_gate_shexp.weight": [
+   "Q5_K",
+   0.04104
+  ],
+  "blk.19.ffn_up_exps.weight": [
+   "IQ3_XXS",
+   0.18548
+  ],
+  "blk.19.ffn_up_shexp.weight": [
+   "Q5_K",
+   0.04118
+  ],
+  "blk.19.hc_attn_down_inject.weight": [
+   "Q8_0",
+   0.00627
+  ],
+  "blk.19.hc_attn_up.weight": [
+   "Q8_0",
+   0.00737
+  ],
+  "blk.19.hc_ffn_down_inject.weight": [
+   "Q8_0",
+   0.00634
+  ],
+  "blk.19.hc_ffn_up.weight": [
+   "Q8_0",
+   0.00721
+  ],
+  "blk.20.attn_qkv_gate.weight": [
+   "Q4_K",
+   0.08275
+  ],
+  "blk.20.ffn_down_exps.weight": [
+   "IQ3_XXS",
+   0.18618
+  ],
+  "blk.20.ffn_down_shexp.weight": [
+   "Q5_K",
+   0.0384
+  ],
+  "blk.20.ffn_gate_exps.weight": [
+   "IQ3_XXS",
+   0.18466
+  ],
+  "blk.20.ffn_gate_shexp.weight": [
+   "Q5_K",
+   0.03995
+  ],
+  "blk.20.ffn_up_exps.weight": [
+   "IQ3_XXS",
+   0.18433
+  ],
+  "blk.20.ffn_up_shexp.weight": [
+   "Q5_K",
+   0.04009
+  ],
+  "blk.20.hc_attn_down_inject.weight": [
+   "Q8_0",
+   0.00635
+  ],
+  "blk.20.hc_attn_up.weight": [
+   "Q8_0",
+   0.00712
+  ],
+  "blk.20.hc_ffn_down_inject.weight": [
+   "Q8_0",
+   0.00615
+  ],
+  "blk.20.hc_ffn_up.weight": [
+   "Q8_0",
+   0.00705
+  ],
+  "blk.20.ssm_out.weight": [
+   "Q5_K",
+   0.03761
+  ],
+  "blk.21.attn_qkv_gate.weight": [
+   "Q4_K",
+   0.0821
+  ],
+  "blk.21.ffn_down_exps.weight": [
+   "IQ3_XXS",
+   0.18581
+  ],
+  "blk.21.ffn_down_shexp.weight": [
+   "Q5_K",
+   0.03854
+  ],
+  "blk.21.ffn_gate_exps.weight": [
+   "IQ3_XXS",
+   0.18593
+  ],
+  "blk.21.ffn_gate_shexp.weight": [
+   "Q5_K",
+   0.0408
+  ],
+  "blk.21.ffn_up_exps.weight": [
+   "IQ3_XXS",
+   0.18552
+  ],
+  "blk.21.ffn_up_shexp.weight": [
+   "Q5_K",
+   0.04132
+  ],
+  "blk.21.hc_attn_down_inject.weight": [
+   "Q8_0",
+   0.00636
+  ],
+  "blk.21.hc_attn_up.weight": [
+   "Q8_0",
+   0.00732
+  ],
+  "blk.21.hc_ffn_down_inject.weight": [
+   "Q8_0",
+   0.0063
+  ],
+  "blk.21.hc_ffn_up.weight": [
+   "Q8_0",
+   0.00665
+  ],
+  "blk.21.ssm_out.weight": [
+   "Q5_K",
+   0.03859
+  ],
+  "blk.22.attn_qkv_gate.weight": [
+   "Q4_K",
+   0.08351
+  ],
+  "blk.22.ffn_down_exps.weight": [
+   "IQ3_XXS",
+   0.18962
+  ],
+  "blk.22.ffn_down_shexp.weight": [
+   "Q5_K",
+   0.04003
+  ],
+  "blk.22.ffn_gate_exps.weight": [
+   "IQ3_XXS",
+   0.1875
+  ],
+  "blk.22.ffn_gate_shexp.weight": [
+   "Q5_K",
+   0.04096
+  ],
+  "blk.22.ffn_up_exps.weight": [
+   "IQ3_XXS",
+   0.18705
+  ],
+  "blk.22.ffn_up_shexp.weight": [
+   "Q5_K",
+   0.04076
+  ],
+  "blk.22.hc_attn_down_inject.weight": [
+   "Q8_0",
+   0.00639
+  ],
+  "blk.22.hc_attn_up.weight": [
+   "Q8_0",
+   0.00721
+  ],
+  "blk.22.hc_ffn_down_inject.weight": [
+   "Q8_0",
+   0.00648
+  ],
+  "blk.22.hc_ffn_up.weight": [
+   "Q8_0",
+   0.00681
+  ],
+  "blk.22.ssm_out.weight": [
+   "Q5_K",
+   0.0393
+  ],
+  "blk.23.attn_k.weight": [
+   "Q5_K",
+   0.04439
+  ],
+  "blk.23.attn_output.weight": [
+   "Q6_K",
+   0.02057
+  ],
+  "blk.23.attn_q.weight": [
+   "Q5_K",
+   0.04075
+  ],
+  "blk.23.attn_v.weight": [
+   "Q5_K",
+   0.04384
+  ],
+  "blk.23.ffn_down_exps.weight": [
+   "IQ3_XXS",
+   0.18887
+  ],
+  "blk.23.ffn_down_shexp.weight": [
+   "Q5_K",
+   0.04027
+  ],
+  "blk.23.ffn_gate_exps.weight": [
+   "IQ3_XXS",
+   0.18674
+  ],
+  "blk.23.ffn_gate_shexp.weight": [
+   "Q5_K",
+   0.03993
+  ],
+  "blk.23.ffn_up_exps.weight": [
+   "IQ3_XXS",
+   0.18626
+  ],
+  "blk.23.ffn_up_shexp.weight": [
+   "Q5_K",
+   0.04029
+  ],
+  "blk.23.hc_attn_down_inject.weight": [
+   "Q8_0",
+   0.00621
+  ],
+  "blk.23.hc_attn_up.weight": [
+   "Q8_0",
+   0.00764
+  ],
+  "blk.23.hc_ffn_down_inject.weight": [
+   "Q8_0",
+   0.0066
+  ],
+  "blk.23.hc_ffn_up.weight": [
+   "Q8_0",
+   0.00696
+  ],
+  "blk.24.attn_qkv_gate.weight": [
+   "Q4_K",
+   0.08639
+  ],
+  "blk.24.ffn_down_exps.weight": [
+   "IQ3_XXS",
+   0.18817
+  ],
+  "blk.24.ffn_down_shexp.weight": [
+   "Q5_K",
+   0.03976
+  ],
+  "blk.24.ffn_gate_exps.weight": [
+   "IQ3_XXS",
+   0.18609
+  ],
+  "blk.24.ffn_gate_shexp.weight": [
+   "Q5_K",
+   0.04044
+  ],
+  "blk.24.ffn_up_exps.weight": [
+   "IQ3_XXS",
+   0.18583
+  ],
+  "blk.24.ffn_up_shexp.weight": [
+   "Q5_K",
+   0.04108
+  ],
+  "blk.24.hc_attn_down_inject.weight": [
+   "Q8_0",
+   0.00639
+  ],
+  "blk.24.hc_attn_up.weight": [
+   "Q8_0",
+   0.0077
+  ],
+  "blk.24.hc_ffn_down_inject.weight": [
+   "Q8_0",
+   0.00625
+  ],
+  "blk.24.hc_ffn_up.weight": [
+   "Q8_0",
+   0.00685
+  ],
+  "blk.24.ssm_out.weight": [
+   "Q5_K",
+   0.03775
+  ],
+  "blk.25.attn_qkv_gate.weight": [
+   "Q4_K",
+   0.08227
+  ],
+  "blk.25.ffn_down_exps.weight": [
+   "IQ3_XXS",
+   0.18651
+  ],
+  "blk.25.ffn_down_shexp.weight": [
+   "Q5_K",
+   0.03989
+  ],
+  "blk.25.ffn_gate_exps.weight": [
+   "IQ3_XXS",
+   0.18591
+  ],
+  "blk.25.ffn_gate_shexp.weight": [
+   "Q5_K",
+   0.04064
+  ],
+  "blk.25.ffn_up_exps.weight": [
+   "IQ3_XXS",
+   0.18552
+  ],
+  "blk.25.ffn_up_shexp.weight": [
+   "Q5_K",
+   0.04196
+  ],
+  "blk.25.hc_attn_down_inject.weight": [
+   "Q8_0",
+   0.00624
+  ],
+  "blk.25.hc_attn_up.weight": [
+   "Q8_0",
+   0.00681
+  ],
+  "blk.25.hc_ffn_down_inject.weight": [
+   "Q8_0",
+   0.00647
+  ],
+  "blk.25.hc_ffn_up.weight": [
+   "Q8_0",
+   0.00668
+  ],
+  "blk.25.ssm_out.weight": [
+   "Q5_K",
+   0.04311
+  ],
+  "blk.26.attn_qkv_gate.weight": [
+   "Q4_K",
+   0.08126
+  ],
+  "blk.26.ffn_down_exps.weight": [
+   "IQ3_XXS",
+   0.19286
+  ],
+  "blk.26.ffn_down_shexp.weight": [
+   "Q5_K",
+   0.041
+  ],
+  "blk.26.ffn_gate_exps.weight": [
+   "IQ3_XXS",
+   0.18809
+  ],
+  "blk.26.ffn_gate_shexp.weight": [
+   "Q5_K",
+   0.04096
+  ],
+  "blk.26.ffn_up_exps.weight": [
+   "IQ3_XXS",
+   0.18755
+  ],
+  "blk.26.ffn_up_shexp.weight": [
+   "Q5_K",
+   0.04085
+  ],
+  "blk.26.hc_attn_down_inject.weight": [
+   "Q8_0",
+   0.00636
+  ],
+  "blk.26.hc_attn_up.weight": [
+   "Q8_0",
+   0.00699
+  ],
+  "blk.26.hc_ffn_down_inject.weight": [
+   "Q8_0",
+   0.00658
+  ],
+  "blk.26.hc_ffn_up.weight": [
+   "Q8_0",
+   0.00688
+  ],
+  "blk.26.ssm_out.weight": [
+   "Q5_K",
+   0.03917
+  ],
+  "blk.27.attn_k.weight": [
+   "Q5_K",
+   0.04854
+  ],
+  "blk.27.attn_output.weight": [
+   "Q6_K",
+   0.02021
+  ],
+  "blk.27.attn_q.weight": [
+   "Q5_K",
+   0.04272
+  ],
+  "blk.27.attn_v.weight": [
+   "Q5_K",
+   0.04866
+  ],
+  "blk.27.ffn_down_exps.weight": [
+   "IQ3_XXS",
+   0.18697
+  ],
+  "blk.27.ffn_down_shexp.weight": [
+   "Q5_K",
+   0.0405
+  ],
+  "blk.27.ffn_gate_exps.weight": [
+   "IQ3_XXS",
+   0.1857
+  ],
+  "blk.27.ffn_gate_shexp.weight": [
+   "Q5_K",
+   0.04019
+  ],
+  "blk.27.ffn_up_exps.weight": [
+   "IQ3_XXS",
+   0.18541
+  ],
+  "blk.27.ffn_up_shexp.weight": [
+   "Q5_K",
+   0.04134
+  ],
+  "blk.27.hc_attn_down_inject.weight": [
+   "Q8_0",
+   0.0064
+  ],
+  "blk.27.hc_attn_up.weight": [
+   "Q8_0",
+   0.00742
+  ],
+  "blk.27.hc_ffn_down_inject.weight": [
+   "Q8_0",
+   0.00625
+  ],
+  "blk.27.hc_ffn_up.weight": [
+   "Q8_0",
+   0.007
+  ],
+  "blk.28.attn_qkv_gate.weight": [
+   "Q4_K",
+   0.08228
+  ],
+  "blk.28.ffn_down_exps.weight": [
+   "IQ3_XXS",
+   0.18643
+  ],
+  "blk.28.ffn_down_shexp.weight": [
+   "Q5_K",
+   0.03931
+  ],
+  "blk.28.ffn_gate_exps.weight": [
+   "IQ3_XXS",
+   0.18599
+  ],
+  "blk.28.ffn_gate_shexp.weight": [
+   "Q5_K",
+   0.04014
+  ],
+  "blk.28.ffn_up_exps.weight": [
+   "IQ3_XXS",
+   0.18574
+  ],
+  "blk.28.ffn_up_shexp.weight": [
+   "Q5_K",
+   0.04061
+  ],
+  "blk.28.hc_attn_down_inject.weight": [
+   "Q8_0",
+   0.00637
+  ],
+  "blk.28.hc_attn_up.weight": [
+   "Q8_0",
+   0.00707
+  ],
+  "blk.28.hc_ffn_down_inject.weight": [
+   "Q8_0",
+   0.00635
+  ],
+  "blk.28.hc_ffn_up.weight": [
+   "Q8_0",
+   0.00671
+  ],
+  "blk.28.ssm_out.weight": [
+   "Q5_K",
+   0.03847
+  ],
+  "blk.29.attn_qkv_gate.weight": [
+   "Q4_K",
+   0.08128
+  ],
+  "blk.29.ffn_down_exps.weight": [
+   "IQ3_XXS",
+   0.18693
+  ],
+  "blk.29.ffn_down_shexp.weight": [
+   "Q5_K",
+   0.04133
+  ],
+  "blk.29.ffn_gate_exps.weight": [
+   "IQ3_XXS",
+   0.18658
+  ],
+  "blk.29.ffn_gate_shexp.weight": [
+   "Q5_K",
+   0.04055
+  ],
+  "blk.29.ffn_up_exps.weight": [
+   "IQ3_XXS",
+   0.18623
+  ],
+  "blk.29.ffn_up_shexp.weight": [
+   "Q5_K",
+   0.04071
+  ],
+  "blk.29.hc_attn_down_inject.weight": [
+   "Q8_0",
+   0.00644
+  ],
+  "blk.29.hc_attn_up.weight": [
+   "Q8_0",
+   0.00691
+  ],
+  "blk.29.hc_ffn_down_inject.weight": [
+   "Q8_0",
+   0.00644
+  ],
+  "blk.29.hc_ffn_up.weight": [
+   "Q8_0",
+   0.00676
+  ],
+  "blk.29.ssm_out.weight": [
+   "Q5_K",
+   0.04102
+  ],
+  "blk.30.attn_qkv_gate.weight": [
+   "Q4_K",
+   0.08527
+  ],
+  "blk.30.ffn_down_exps.weight": [
+   "IQ3_S",
+   0.14067
+  ],
+  "blk.30.ffn_down_shexp.weight": [
+   "Q5_K",
+   0.04214
+  ],
+  "blk.30.ffn_gate_exps.weight": [
+   "IQ3_S",
+   0.14108
+  ],
+  "blk.30.ffn_gate_shexp.weight": [
+   "Q5_K",
+   0.04113
+  ],
+  "blk.30.ffn_up_exps.weight": [
+   "IQ3_S",
+   0.14074
+  ],
+  "blk.30.ffn_up_shexp.weight": [
+   "Q5_K",
+   0.0417
+  ],
+  "blk.30.hc_attn_down_inject.weight": [
+   "Q8_0",
+   0.0064
+  ],
+  "blk.30.hc_attn_up.weight": [
+   "Q8_0",
+   0.00715
+  ],
+  "blk.30.hc_ffn_down_inject.weight": [
+   "Q8_0",
+   0.00635
+  ],
+  "blk.30.hc_ffn_up.weight": [
+   "Q8_0",
+   0.00667
+  ],
+  "blk.30.ssm_out.weight": [
+   "Q5_K",
+   0.03915
+  ],
+  "blk.31.attn_k.weight": [
+   "Q5_K",
+   0.04911
+  ],
+  "blk.31.attn_output.weight": [
+   "Q6_K",
+   0.02065
+  ],
+  "blk.31.attn_q.weight": [
+   "Q5_K",
+   0.04254
+  ],
+  "blk.31.attn_v.weight": [
+   "Q5_K",
+   0.04792
+  ],
+  "blk.31.ffn_down_exps.weight": [
+   "IQ3_S",
+   0.14099
+  ],
+  "blk.31.ffn_down_shexp.weight": [
+   "Q5_K",
+   0.04261
+  ],
+  "blk.31.ffn_gate_exps.weight": [
+   "IQ3_S",
+   0.14025
+  ],
+  "blk.31.ffn_gate_shexp.weight": [
+   "Q5_K",
+   0.04036
+  ],
+  "blk.31.ffn_up_exps.weight": [
+   "IQ3_S",
+   0.13997
+  ],
+  "blk.31.ffn_up_shexp.weight": [
+   "Q5_K",
+   0.04099
+  ],
+  "blk.31.hc_attn_down_inject.weight": [
+   "Q8_0",
+   0.00645
+  ],
+  "blk.31.hc_attn_up.weight": [
+   "Q8_0",
+   0.00741
+  ],
+  "blk.31.hc_ffn_down_inject.weight": [
+   "Q8_0",
+   0.00617
+  ],
+  "blk.31.hc_ffn_up.weight": [
+   "Q8_0",
+   0.00703
+  ],
+  "blk.32.attn_qkv_gate.weight": [
+   "Q4_K",
+   0.08568
+  ],
+  "blk.32.ffn_down_exps.weight": [
+   "IQ3_S",
+   0.14102
+  ],
+  "blk.32.ffn_down_shexp.weight": [
+   "Q5_K",
+   0.04152
+  ],
+  "blk.32.ffn_gate_exps.weight": [
+   "IQ3_S",
+   0.14035
+  ],
+  "blk.32.ffn_gate_shexp.weight": [
+   "Q5_K",
+   0.03974
+  ],
+  "blk.32.ffn_up_exps.weight": [
+   "IQ3_S",
+   0.14012
+  ],
+  "blk.32.ffn_up_shexp.weight": [
+   "Q5_K",
+   0.04124
+  ],
+  "blk.32.hc_attn_down_inject.weight": [
+   "Q8_0",
+   0.00629
+  ],
+  "blk.32.hc_attn_up.weight": [
+   "Q8_0",
+   0.00685
+  ],
+  "blk.32.hc_ffn_down_inject.weight": [
+   "Q8_0",
+   0.00627
+  ],
+  "blk.32.hc_ffn_up.weight": [
+   "Q8_0",
+   0.00705
+  ],
+  "blk.32.ssm_out.weight": [
+   "Q5_K",
+   0.03929
+  ],
+  "blk.33.attn_qkv_gate.weight": [
+   "Q4_K",
+   0.08087
+  ],
+  "blk.33.ffn_down_exps.weight": [
+   "IQ3_S",
+   0.1415
+  ],
+  "blk.33.ffn_down_shexp.weight": [
+   "Q5_K",
+   0.04231
+  ],
+  "blk.33.ffn_gate_exps.weight": [
+   "IQ3_S",
+   0.14055
+  ],
+  "blk.33.ffn_gate_shexp.weight": [
+   "Q5_K",
+   0.03967
+  ],
+  "blk.33.ffn_up_exps.weight": [
+   "IQ3_S",
+   0.14039
+  ],
+  "blk.33.ffn_up_shexp.weight": [
+   "Q5_K",
+   0.04268
+  ],
+  "blk.33.hc_attn_down_inject.weight": [
+   "Q8_0",
+   0.0065
+  ],
+  "blk.33.hc_attn_up.weight": [
+   "Q8_0",
+   0.00715
+  ],
+  "blk.33.hc_ffn_down_inject.weight": [
+   "Q8_0",
+   0.00632
+  ],
+  "blk.33.hc_ffn_up.weight": [
+   "Q8_0",
+   0.00703
+  ],
+  "blk.33.ssm_out.weight": [
+   "Q5_K",
+   0.04205
+  ],
+  "blk.34.attn_qkv_gate.weight": [
+   "Q4_K",
+   0.08645
+  ],
+  "blk.34.ffn_down_exps.weight": [
+   "IQ3_S",
+   0.14251
+  ],
+  "blk.34.ffn_down_shexp.weight": [
+   "Q5_K",
+   0.04301
+  ],
+  "blk.34.ffn_gate_exps.weight": [
+   "IQ3_S",
+   0.14181
+  ],
+  "blk.34.ffn_gate_shexp.weight": [
+   "Q5_K",
+   0.04118
+  ],
+  "blk.34.ffn_up_exps.weight": [
+   "IQ3_S",
+   0.14154
+  ],
+  "blk.34.ffn_up_shexp.weight": [
+   "Q5_K",
+   0.04378
+  ],
+  "blk.34.hc_attn_down_inject.weight": [
+   "Q8_0",
+   0.00638
+  ],
+  "blk.34.hc_attn_up.weight": [
+   "Q8_0",
+   0.00744
+  ],
+  "blk.34.hc_ffn_down_inject.weight": [
+   "Q8_0",
+   0.00643
+  ],
+  "blk.34.hc_ffn_up.weight": [
+   "Q8_0",
+   0.00695
+  ],
+  "blk.34.ssm_out.weight": [
+   "Q5_K",
+   0.03989
+  ],
+  "blk.35.attn_k.weight": [
+   "Q5_K",
+   0.05104
+  ],
+  "blk.35.attn_output.weight": [
+   "Q6_K",
+   0.01827
+  ],
+  "blk.35.attn_q.weight": [
+   "Q5_K",
+   0.04602
+  ],
+  "blk.35.attn_v.weight": [
+   "Q5_K",
+   0.04767
+  ],
+  "blk.35.ffn_down_exps.weight": [
+   "IQ3_S",
+   0.14295
+  ],
+  "blk.35.ffn_down_shexp.weight": [
+   "Q5_K",
+   0.04271
+  ],
+  "blk.35.ffn_gate_exps.weight": [
+   "IQ3_S",
+   0.14382
+  ],
+  "blk.35.ffn_gate_shexp.weight": [
+   "Q5_K",
+   0.04272
+  ],
+  "blk.35.ffn_up_exps.weight": [
+   "IQ3_S",
+   0.14296
+  ],
+  "blk.35.ffn_up_shexp.weight": [
+   "Q5_K",
+   0.04466
+  ],
+  "blk.35.hc_attn_down_inject.weight": [
+   "Q8_0",
+   0.00648
+  ],
+  "blk.35.hc_attn_up.weight": [
+   "Q8_0",
+   0.00774
+  ],
+  "blk.35.hc_ffn_down_inject.weight": [
+   "Q8_0",
+   0.00673
+  ],
+  "blk.35.hc_ffn_up.weight": [
+   "Q8_0",
+   0.00697
+  ],
+  "blk.36.attn_qkv_gate.weight": [
+   "Q4_K",
+   0.08721
+  ],
+  "blk.36.ffn_down_exps.weight": [
+   "IQ3_S",
+   0.14405
+  ],
+  "blk.36.ffn_down_shexp.weight": [
+   "Q5_K",
+   0.04455
+  ],
+  "blk.36.ffn_gate_exps.weight": [
+   "IQ3_S",
+   0.14335
+  ],
+  "blk.36.ffn_gate_shexp.weight": [
+   "Q5_K",
+   0.04145
+  ],
+  "blk.36.ffn_up_exps.weight": [
+   "IQ3_S",
+   0.14278
+  ],
+  "blk.36.ffn_up_shexp.weight": [
+   "Q5_K",
+   0.04276
+  ],
+  "blk.36.hc_attn_down_inject.weight": [
+   "Q8_0",
+   0.00636
+  ],
+  "blk.36.hc_attn_up.weight": [
+   "Q8_0",
+   0.00785
+  ],
+  "blk.36.hc_ffn_down_inject.weight": [
+   "Q8_0",
+   0.00653
+  ],
+  "blk.36.hc_ffn_up.weight": [
+   "Q8_0",
+   0.00696
+  ],
+  "blk.36.ssm_out.weight": [
+   "Q5_K",
+   0.03812
+  ],
+  "blk.37.attn_qkv_gate.weight": [
+   "Q4_K",
+   0.08402
+  ],
+  "blk.37.ffn_down_exps.weight": [
+   "IQ3_S",
+   0.14451
+  ],
+  "blk.37.ffn_down_shexp.weight": [
+   "Q5_K",
+   0.04402
+  ],
+  "blk.37.ffn_gate_exps.weight": [
+   "IQ3_S",
+   0.14402
+  ],
+  "blk.37.ffn_gate_shexp.weight": [
+   "Q5_K",
+   0.04191
+  ],
+  "blk.37.ffn_up_exps.weight": [
+   "IQ3_S",
+   0.14342
+  ],
+  "blk.37.ffn_up_shexp.weight": [
+   "Q5_K",
+   0.04267
+  ],
+  "blk.37.hc_attn_down_inject.weight": [
+   "Q8_0",
+   0.00663
+  ],
+  "blk.37.hc_attn_up.weight": [
+   "Q8_0",
+   0.00731
+  ],
+  "blk.37.hc_ffn_down_inject.weight": [
+   "Q8_0",
+   0.00643
+  ],
+  "blk.37.hc_ffn_up.weight": [
+   "Q8_0",
+   0.00669
+  ],
+  "blk.37.ssm_out.weight": [
+   "Q5_K",
+   0.04223
+  ],
+  "blk.38.attn_qkv_gate.weight": [
+   "Q4_K",
+   0.08881
+  ],
+  "blk.38.ffn_down_exps.weight": [
+   "IQ3_S",
+   0.14415
+  ],
+  "blk.38.ffn_down_shexp.weight": [
+   "Q5_K",
+   0.0437
+  ],
+  "blk.38.ffn_gate_exps.weight": [
+   "IQ3_S",
+   0.14685
+  ],
+  "blk.38.ffn_gate_shexp.weight": [
+   "Q5_K",
+   0.04248
+  ],
+  "blk.38.ffn_up_exps.weight": [
+   "IQ3_S",
+   0.14496
+  ],
+  "blk.38.ffn_up_shexp.weight": [
+   "Q5_K",
+   0.04266
+  ],
+  "blk.38.hc_attn_down_inject.weight": [
+   "Q8_0",
+   0.00649
+  ],
+  "blk.38.hc_attn_up.weight": [
+   "Q8_0",
+   0.00737
+  ],
+  "blk.38.hc_ffn_down_inject.weight": [
+   "Q8_0",
+   0.00636
+  ],
+  "blk.38.hc_ffn_up.weight": [
+   "Q8_0",
+   0.0071
+  ],
+  "blk.38.ssm_out.weight": [
+   "Q5_K",
+   0.03986
+  ],
+  "blk.39.attn_k.weight": [
+   "Q5_K",
+   0.04981
+  ],
+  "blk.39.attn_output.weight": [
+   "Q6_K",
+   0.02213
+  ],
+  "blk.39.attn_q.weight": [
+   "Q5_K",
+   0.04253
+  ],
+  "blk.39.attn_v.weight": [
+   "Q5_K",
+   0.05096
+  ],
+  "blk.39.ffn_down_exps.weight": [
+   "IQ3_S",
+   0.14802
+  ],
+  "blk.39.ffn_down_shexp.weight": [
+   "Q5_K",
+   0.04693
+  ],
+  "blk.39.ffn_gate_exps.weight": [
+   "IQ3_S",
+   0.14909
+  ],
+  "blk.39.ffn_gate_shexp.weight": [
+   "Q5_K",
+   0.04457
+  ],
+  "blk.39.ffn_up_exps.weight": [
+   "IQ3_S",
+   0.14622
+  ],
+  "blk.39.ffn_up_shexp.weight": [
+   "Q5_K",
+   0.04494
+  ],
+  "blk.39.hc_attn_down_inject.weight": [
+   "Q8_0",
+   0.00656
+  ],
+  "blk.39.hc_attn_up.weight": [
+   "Q8_0",
+   0.00732
+  ],
+  "blk.39.hc_ffn_down_inject.weight": [
+   "Q8_0",
+   0.00656
+  ],
+  "blk.39.hc_ffn_up.weight": [
+   "Q8_0",
+   0.00757
+  ]
+ },
+ "seconds": 356.65437865257263
+}

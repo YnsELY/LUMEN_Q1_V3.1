@@ -1,7 +1,13 @@
 {
  "tarif_usd_par_heure": 2.72,
  "credit_initial_usd": 40.0,
- "ajouts_declares_usd": [],
+ "ajouts_declares_usd": [
+  {
+   "usd": 10.0,
+   "utc": "2026-12-05T08:55:44+00:00",
+   "source": "opérateur, réponse à l'alerte des ~5 $ (08:55 UTC)"
+  }
+ ],
  "depart_pod_utc": "2026-12-04T19:52:12+00:00",
  "source_depart": "heure de démarrage du processus 1 du conteneur (ps -o lstart= -p 1) : le téléchargement et l'installation comptent",
  "premiere_action_agent_utc": "2026-12-04T20:08:51+00:00",
@@ -139,6 +145,48 @@
    "heures_ecoulees": 10.336,
    "depense_estimee_usd": 28.11,
    "credit_restant_estime_usd": 11.89
+  },
+  {
+   "utc": "2026-12-05T08:49:00+00:00",
+   "etape": "reprise : l'opérateur choisit un cœur unique de 14 Go ; paquet final + comparaison GGUF demandés",
+   "heures_ecoulees": 12.947,
+   "depense_estimee_usd": 35.22,
+   "credit_restant_estime_usd": 4.78
+  },
+  {
+   "utc": "2026-12-05T08:55:44+00:00",
+   "etape": "crédit +10 $ déclaré par l'opérateur ; lancement du paquet final 14 Go",
+   "heures_ecoulees": 13.059,
+   "depense_estimee_usd": 35.52,
+   "credit_restant_estime_usd": 14.48
+  },
+  {
+   "utc": "2026-12-05T09:14:02+00:00",
+   "etape": "F14 : passe terminée (cœur identique à R14 en octets) ; mesures en cours ; chargeur GGUF prêt, 2 GGUF téléchargés",
+   "heures_ecoulees": 13.364,
+   "depense_estimee_usd": 36.35,
+   "credit_restant_estime_usd": 13.65
+  },
+  {
+   "utc": "2026-12-05T09:51:03+00:00",
+   "etape": "F14 assemblé dans /workspace/export ; GGUF 1 et 2 mesurés et supprimés ; GGUF 3 en cours",
+   "heures_ecoulees": 13.981,
+   "depense_estimee_usd": 38.03,
+   "credit_restant_estime_usd": 11.97
+  },
+  {
+   "utc": "2026-12-05T10:18:50+00:00",
+   "etape": "4 GGUF mesurés et supprimés ; file GPU vide ; lecture de la confirmation et classement (CPU)",
+   "heures_ecoulees": 14.444,
+   "depense_estimee_usd": 39.29,
+   "credit_restant_estime_usd": 10.71
+  },
+  {
+   "utc": "2026-12-05T10:21:16+00:00",
+   "etape": "classement GGUF écrit ; documents et poussée Git",
+   "heures_ecoulees": 14.484,
+   "depense_estimee_usd": 39.4,
+   "credit_restant_estime_usd": 10.6
   }
  ]
 }

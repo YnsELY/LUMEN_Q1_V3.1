@@ -1,0 +1,73 @@
+{
+ "vid": "F14",
+ "utc": "2026-12-05T09:29:27Z",
+ "octets": {
+  "coeur_texte": 13570582878,
+  "mtp": 429417724,
+  "coeur": 14000000602,
+  "table_ple": 10237681820,
+  "vision": 279681901,
+  "total": 24517364323,
+  "coeur_compte_grille": 13999918301
+ },
+ "dossiers": {
+  "coeur": 13575862802,
+  "table_ple_4bits": 10237709250,
+  "mtp": 429554472,
+  "vision": 279765250
+ },
+ "fichiers": {
+  "coeur": 21372,
+  "table_ple_4bits": 129,
+  "mtp": 542,
+  "vision": 334
+ },
+ "verification": {
+  "coeur": {
+   "entrees": 21371,
+   "octets_manifeste": 13570582878,
+   "sha_verifies": 428,
+   "anomalies": 0
+  },
+  "table_ple_4bits": {
+   "entrees": 128,
+   "octets_manifeste": 10237681820,
+   "sha_verifies": 3,
+   "anomalies": 0
+  },
+  "mtp": {
+   "entrees": 541,
+   "octets_manifeste": 429417724,
+   "sha_verifies": 11,
+   "anomalies": 0
+  },
+  "vision": {
+   "entrees": 333,
+   "octets_manifeste": 279681901,
+   "sha_verifies": 7,
+   "anomalies": 0
+  }
+ },
+ "archives": {
+  "coeur": {
+   "file": "coeur.tar",
+   "bytes": 13592995840,
+   "sha256": "b293c77859a2dbe05ac865a1b3bc91165c16c466f239cd71221bb889d5d8af1b",
+   "entries": 21373
+  },
+  "table_ple_4bits": {
+   "file": "table_ple_4bits.tar",
+   "bytes": 10237808640,
+   "sha256": "8869fa901ac0db46b647a6b5cf24f1a6213f8f49962caa66e6464eecbd52b432",
+   "entries": 130
+  },
+  "annexes": {
+   "file": "annexes.tar",
+   "bytes": 739297280,
+   "sha256": "c384c0224fc13d47aef92027f4cb2e89753ebb857f8afa9fcfa7580beed6b6d7",
+   "entries": 920
+  }
+ },
+ "secondes": 73.89341425895691,
+ "note_mtp_vision": "Les blocs MTP et Vision ont été réécrits pour ce paquet (jobs/100) : 429417724 et 279681901 octets, contre 429335423 et 279380734 dans results/fixed_blocks.json (jobs/005, 4 décembre). Écart : +82301 et +301167 octets. Le cœur réellement écrit fait donc 14000000602 octets ; la grille comptait 13999918301."
+}

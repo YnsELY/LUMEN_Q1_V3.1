@@ -271,6 +271,13 @@
    "heures_ecoulees": 18.163,
    "depense_estimee_usd": 49.4,
    "credit_restant_estime_usd": 0.6
+  },
+  {
+   "utc": "2026-12-05T14:17:39+00:00",
+   "etape": "repères publiés ajoutés au rapport",
+   "heures_ecoulees": 18.424,
+   "depense_estimee_usd": 50.11,
+   "credit_restant_estime_usd": -0.11
   }
  ]
 }

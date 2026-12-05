@@ -132,3 +132,20 @@ Réponses dont le bloc de code n'était pas fermé à 512 jetons (comptées tell
 * **Même graphe PyTorch, pas un moteur.** Comme pour la KL : Formic V2 tourne avec ses poids décodés en BF16. Aucun runtime ne lit
   encore le paquet LUMEN.
 * **Un seul tirage par question** (génération gloutonne) : pas de variance d'échantillonnage mesurée.
+
+## 6. Repères publiés (lus le 5 décembre 2026, à titre indicatif)
+
+Scores **publiés** par les classements officiels, relevés dans leurs fichiers de données (`evalplus.github.io/results.json`,
+`gorilla.cs.berkeley.edu/data_overall.csv`). Ils ne sont pas obtenus dans nos conditions : voir la colonne de droite.
+
+| Benchmark | BF16 / Formic V2 (mesuré ici) | Repères publiés | Comparable ? |
+|---|---|---|---|
+| HumanEval+ | 86,6 % / 89,0 % | O1 Preview 89,0 ; GPT-4o (août 2024) 87,2 ; Qwen2.5-Coder-32B 87,2 ; DeepSeek-V3 86,6 ; Claude Sonnet 3.5 81,7 | à peu près : même invite, même décodage glouton ; nos réponses sont plafonnées à 512 jetons au lieu de 768 |
+| MBPP+ | 72,5 % / 71,4 % | O1 Preview 80,2 ; Qwen2.5-Coder-32B 77,0 ; Claude Sonnet 3.5 74,3 ; DeepSeek-V3 73,0 ; GPT-4o 72,2 | idem |
+| BFCL `multiple` | 91,0 % / 91,5 % | Claude Opus 4.5 95,5 ; Qwen3-30B-A3B-Instruct (FC) 94,5 ; o3 89,0 | approximatif (adaptateur maison, réflexion désactivée) |
+| BFCL Non-Live AST | 68,2 % / 71,1 % | Gemini 3 Pro 90,7 ; Claude Opus 4.5 88,6 ; Qwen3-30B-A3B-Instruct (FC) 85,8 ; médiane des 109 lignes 83,0 | **non** : nos scores `parallel` (60 à 66 %) et Java / JavaScript (24 à 44 %) sont bien plus bas que ceux des adaptateurs officiels, pour le BF16 comme pour Formic V2 ; c'est notre outillage, pas la quantification |
+| BFCL Live AST | 71,7 % / 70,3 % | Gemini 3 Pro 83,1 ; Claude Opus 4.5 79,8 ; Qwen3-30B-A3B-Instruct (FC) 77,9 ; médiane 70,8 | approximatif |
+| BFCL questions pièges | 75,0 % / 77,1 % | Claude Opus 4.5 84,7 ; Qwen3-30B-A3B-Instruct (FC) 79,9 ; médiane 80,8 | approximatif |
+
+Le classement EvalPlus n'a pas d'entrée plus récente que fin 2024 ; sur la moyenne HumanEval+ / MBPP+ pondérée par le nombre de
+problèmes, 76,8 % se placerait 7ᵉ sur ses 89 modèles. Qwen4-35B-A3B ne figure dans aucun des deux classements.

@@ -346,6 +346,20 @@
    "heures_ecoulees": 19.944,
    "depense_estimee_usd": 54.25,
    "credit_restant_estime_usd": 5.75
+  },
+  {
+   "utc": "2026-12-05T15:49:28+00:00",
+   "etape": "model card",
+   "heures_ecoulees": 19.955,
+   "depense_estimee_usd": 54.28,
+   "credit_restant_estime_usd": 5.72
+  },
+  {
+   "utc": "2026-12-05T15:54:09+00:00",
+   "etape": "vérification du dépôt distant",
+   "heures_ecoulees": 20.033,
+   "depense_estimee_usd": 54.49,
+   "credit_restant_estime_usd": 5.51
   }
  ],
  "note_ecart_solde": "Le 5 décembre à 10:35 UTC l'opérateur a lu 15 $ sur RunPod quand ce suivi donnait ~9,9 $ : le solde réel est environ 5 $ au-dessus de ce suivi (cause non établie ; le solde RunPod fait foi)."

@@ -228,7 +228,7 @@ entraînement.
 
 ## 7. Budget et état du pod
 
-* Dernière ligne du journal (2026-12-05T10:21:16+00:00) : 14 h 29 de pod, ~39,4 $ dépensés sur 50 $ déclarés (40 $ au départ, 10 $ ajoutés par l'opérateur le 5 décembre à 08:55 UTC), ~10,6 $ restants (estimé : heures × 2,72 $).
+* Dernière ligne du journal (2026-12-05T10:22:21+00:00) : 14 h 30 de pod, ~39,5 $ dépensés sur 50 $ déclarés (40 $ au départ, 10 $ ajoutés par l'opérateur le 5 décembre à 08:55 UTC), ~10,6 $ restants (estimé : heures × 2,72 $).
 * Cette suite a coûté environ 1 h 35 de pod : 30 min pour le paquet (passe, mesures, relecture, table PLE, MTP, Vision), 51 min pour les quatre GGUF (12 à 16 min chacun, appels d'outil compris), le reste en préparation et en rédaction pendant que le GPU travaillait.
 * Les quatre GGUF ont été supprimés du pod après leur mesure (`results/gguf_<nom>.json` garde la provenance et les SHA-256).
 * La file GPU est vide. **Le pod n'est plus utile que pour télécharger le paquet** (`/workspace/export/formic_v2_coeur14go/`, 24,5 Go), qui disparaît à l'arrêt.

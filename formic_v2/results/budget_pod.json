@@ -187,6 +187,13 @@
    "heures_ecoulees": 14.484,
    "depense_estimee_usd": 39.4,
    "credit_restant_estime_usd": 10.6
+  },
+  {
+   "utc": "2026-12-05T10:22:21+00:00",
+   "etape": "clôture de la suite : paquet F14 archivé, classement GGUF poussé (bf45bc2) ; GPU inoccupé, le pod ne sert plus qu'au téléchargement du paquet",
+   "heures_ecoulees": 14.503,
+   "depense_estimee_usd": 39.45,
+   "credit_restant_estime_usd": 10.55
   }
  ]
 }

@@ -1,0 +1,10 @@
+--- /workspace/moteur_formic/formic_core.cpp.orig	2026-12-05 15:05:54.696955395 +0000
++++ /workspace/moteur_formic/formic_runtime_mac_20261129/formic_runtime/native/formic_core.cpp	2026-12-05 15:05:54.704955467 +0000
+@@ -2905,6 +2905,7 @@
+ 
+ // Inkling 2 Mini (inkling2_loop) text graph: separate entry points fm_ink_*, the Qwen3.5 graph above is unchanged
+ #include "ink.inc"
++#include "q4.inc"      // Qwen4-35B-A3B (Formic V2): configuration, layers, package loader (5 Dec 2026)
+ 
+ // Phase B (Mac): Metal backend = the CudaApi table served by Metal (native/metal_backend.mm) + MSL translations of the
+ // kernel sources above (native/metal/msl_gen.inc). Compiled only on macOS with FORMIC_METAL (native/build_mac.sh).

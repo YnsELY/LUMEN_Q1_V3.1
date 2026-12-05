@@ -31,8 +31,14 @@ def main():
     ap.add_argument("--pkg", required=True); ap.add_argument("--config", required=True); ap.add_argument("--ref", required=True)
     ap.add_argument("--n", type=int, default=24); ap.add_argument("--layers", default="0,1,3,38,39"); ap.add_argument("--out", default=None)
     ap.add_argument("--head", action="store_true", help="also decode lm_head and compare the logits (slow: 248 320 rows)")
+    ap.add_argument("--engine", action="store_true", help="E8 linears computed by the native core (formic.q4.native.Q4Engine) instead of NumPy")
+    ap.add_argument("--cache", default=None)
     a = ap.parse_args()
-    R = Q4Ref(Q4Package(a.pkg, config=a.config)); D = np.load(a.ref); keys = set(D.files); n = a.n; res = {}; t0 = time.time()
+    if a.engine:
+        from formic.q4.native import Q4Model, Q4Engine
+        R = Q4Engine(Q4Model(a.pkg, a.cache or os.path.join(os.path.dirname(a.pkg), "cache_q4"), a.config))
+    else: R = Q4Ref(Q4Package(a.pkg, config=a.config))
+    D = np.load(a.ref); keys = set(D.files); n = a.n; res = {}; t0 = time.time()
 
     def get(k):
         for suf in ("|bf16", "|f32", "|i64"):
@@ -77,10 +83,11 @@ def main():
         h = R.gated_residual("hyper_connection_mixer", hin[:n], combine=False); ref = get("lm_head|in")
         if ref is not None: res["mixer_final"] = cmp(h, ref[:n]); print("mélangeur final :", res["mixer_final"], flush=True)
         if a.head:
-            lg = (h.astype(np.float32) @ R.W("lm_head").T); ids = D["logits.top64.ids|i32"][:n]; vals = D["logits.top64.values|f32"][:n]
+            from formic.q4.ref import lin
+            lg = lin(h, R.W("lm_head")); ids = D["logits.top64.ids|i32"][:n]; vals = D["logits.top64.values|f32"][:n]
             mine = np.take_along_axis(lg, ids.astype(np.int64), -1)
             res["logits_top64"] = dict(cmp(mine, vals), argmax_egal=float((lg.argmax(-1) == ids[:, 0]).mean())); print("logits :", res["logits_top64"], flush=True)
-    res["meta"] = dict(n=n, ref=os.path.basename(a.ref), seconds=round(time.time() - t0, 1))
+    res["meta"] = dict(n=n, ref=os.path.basename(a.ref), seconds=round(time.time() - t0, 1), lineaires="coeur natif (fm_matrix_gemv)" if a.engine else "NumPy")
     if a.out: json.dump(res, open(a.out, "w"), indent=1)
 
 

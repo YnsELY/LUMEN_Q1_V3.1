@@ -22,7 +22,13 @@ def bf(a): return (np.asarray(a, np.uint16).astype(np.uint32) << 16).view(np.flo
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument("--pkg", required=True); ap.add_argument("--config", required=True); ap.add_argument("--ref", required=True)
     ap.add_argument("--n", type=int, default=24); ap.add_argument("--out", default=None)
-    a = ap.parse_args(); R = Q4Ref(Q4Package(a.pkg, config=a.config)); D = np.load(a.ref); n = a.n; t0 = time.time()
+    ap.add_argument("--engine", action="store_true", help="E8 linears computed by the native core"); ap.add_argument("--cache", default=None)
+    a = ap.parse_args()
+    if a.engine:
+        from formic.q4.native import Q4Model, Q4Engine
+        R = Q4Engine(Q4Model(a.pkg, a.cache or os.path.join(os.path.dirname(a.pkg), "cache_q4"), a.config))
+    else: R = Q4Ref(Q4Package(a.pkg, config=a.config))
+    D = np.load(a.ref); n = a.n; t0 = time.time()
     toks = D["tokens|i32"][:n]; rows = bf(D["layers.1.ple.ple_embedding.ngram_embedding|out|bf16"])[:n].reshape(n, -1)
     per = {}
 
@@ -36,7 +42,7 @@ def main():
     p = np.exp(lp_ref); kl = (p * (lp_ref - lp_my)).sum(-1); mass = p.sum(-1)
     res = dict(n=n, argmax_egal=float((lg.argmax(-1) == ids[:, 0]).mean()), kl_top64_moyenne=float(kl.mean()), kl_top64_max=float(kl.max()), masse_top64_min=float(mass.min()),
                rel_par_couche={str(k): v for k, v in per.items()}, rel_couche_0=per[0], rel_couche_39=per[R.c["n_layers"] - 1], seconds=round(time.time() - t0, 1),
-               jetons_oracle=[int(x) for x in lg.argmax(-1)], jetons_pytorch=[int(x) for x in ids[:, 0]])
+               lineaires="coeur natif (fm_matrix_gemv)" if a.engine else "NumPy", jetons_oracle=[int(x) for x in lg.argmax(-1)], jetons_pytorch=[int(x) for x in ids[:, 0]])
     print({k: v for k, v in res.items() if k != "rel_par_couche"}); print("erreur relative après les couches 0, 9, 19, 29, 39 :", [round(per[i], 4) for i in (0, 9, 19, 29, 39)])
     if a.out: json.dump(res, open(a.out, "w"), indent=1)
 

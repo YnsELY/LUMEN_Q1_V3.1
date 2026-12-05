@@ -1,0 +1,108 @@
+{
+ "N1": {
+  "matrices": 20894.0,
+  "index_built": 20894.0,
+  "index_loaded": 0.0,
+  "index_bytes": 22329384.0,
+  "index_build_s": 38.86077170702629,
+  "e8_weights": 34974203904.0,
+  "matrix_bytes": 13443762329.0,
+  "load_s": 41.3
+ },
+ "N2": {
+  "layers.0.linear_attn.in_proj_qkv": {
+   "codes": true,
+   "poids_bf16": true,
+   "pas": true
+  },
+  "layers.0.linear_attn.out_proj": {
+   "codes": true,
+   "poids_bf16": true,
+   "pas": true
+  },
+  "layers.3.self_attn.q_proj": {
+   "codes": true,
+   "poids_bf16": true,
+   "pas": true
+  },
+  "layers.3.self_attn.o_proj": {
+   "codes": true,
+   "poids_bf16": true,
+   "pas": true
+  },
+  "layers.0.attn_hyper_connection.input_mix_weight_down": {
+   "codes": true,
+   "poids_bf16": true,
+   "pas": true
+  },
+  "layers.0.attn_hyper_connection.input_mix_weight_up": {
+   "codes": true,
+   "poids_bf16": true,
+   "pas": true
+  },
+  "layers.17.mlp.shared_expert.gate_proj": {
+   "codes": true,
+   "poids_bf16": true,
+   "pas": true
+  },
+  "layers.0.mlp.experts.gate_up_proj.7": {
+   "codes": true,
+   "poids_bf16": true,
+   "pas": true
+  },
+  "layers.39.mlp.experts.down_proj.200": {
+   "codes": true,
+   "poids_bf16": true,
+   "pas": true
+  },
+  "hyper_connection_mixer.input_mix_weight_up": {
+   "codes": true,
+   "poids_bf16": true,
+   "pas": true
+  }
+ },
+ "N3": {
+  "layers.0.linear_attn.in_proj_qkv": {
+   "identiques": 0.999847412109375,
+   "rel": 3.6641708219690226e-05
+  },
+  "layers.0.linear_attn.out_proj": {
+   "identiques": 1.0,
+   "rel": 0.0
+  },
+  "layers.3.self_attn.q_proj": {
+   "identiques": 0.9998779296875,
+   "rel": 4.822876658230863e-06
+  },
+  "layers.3.self_attn.o_proj": {
+   "identiques": 0.999755859375,
+   "rel": 2.0572323094741734e-09
+  },
+  "layers.0.attn_hyper_connection.input_mix_weight_down": {
+   "identiques": 1.0,
+   "rel": 0.0
+  },
+  "layers.0.attn_hyper_connection.input_mix_weight_up": {
+   "identiques": 1.0,
+   "rel": 0.0
+  },
+  "layers.17.mlp.shared_expert.gate_proj": {
+   "identiques": 1.0,
+   "rel": 0.0
+  },
+  "layers.0.mlp.experts.gate_up_proj.7": {
+   "identiques": 1.0,
+   "rel": 0.0
+  },
+  "layers.39.mlp.experts.down_proj.200": {
+   "identiques": 0.999755859375,
+   "rel": 1.8332251682959478e-08
+  },
+  "hyper_connection_mixer.input_mix_weight_up": {
+   "identiques": 0.999969482421875,
+   "rel": 6.616198167500209e-10
+  }
+ },
+ "N2_pass": true,
+ "seconds": 43.3
+}

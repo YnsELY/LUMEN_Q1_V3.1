@@ -41,7 +41,9 @@ def softplus(x):                                   # torch.nn.functional.softplu
 
 
 def lin(x, W):
-    """nn.Linear without bias in bf16: bf16(fp32 sum). x [T, n], W [m, n] -> [T, m]."""
+    """nn.Linear without bias in bf16: bf16(fp32 sum). x [T, n], W [m, n] -> [T, m]. W is a decoded array (oracle) or a handle
+    of an E8 matrix held by the native core (formic/q4/native.py: the product is then computed by the core)."""
+    if not isinstance(W, np.ndarray): return W.model.gemv(W.name, x)
     return r(x.astype(F32) @ W.T)
 
 
@@ -217,8 +219,7 @@ class Q4Ref:
         shared = lin(r(r(silu(lin(x, self.W(p + ".shared_expert.gate_proj")))) * lin(x, self.W(p + ".shared_expert.up_proj"))), self.W(p + ".shared_expert.down_proj"))
         logits, w, idx = self.router(i, x)
         used = sorted(set(int(e) for e in idx.reshape(-1)))
-        with ThreadPoolExecutor(self.threads) as ex:
-            mats = dict(zip(used, ex.map(lambda e: (self.P.expert(i, "gate_up_proj", e), self.P.expert(i, "down_proj", e)), used)))
+        mats = self.moe_expert_mats(i, used)
         out = np.zeros((T, c["hidden"]), F32)
         for e in used:
             tok, pos = np.nonzero(idx == e)
@@ -227,6 +228,11 @@ class Q4Ref:
             out[tok] = r(out[tok] + y)
         sg = r(sigmoid(lin(x, self.raw(p + ".shared_expert_gate.weight"))))
         return r(out + r(sg * shared)), dict(logits=logits, weights=w, indices=idx)
+
+    def moe_expert_mats(self, i, used):
+        """{expert: (gate_up [2 * inter, H], down [H, inter])} for the routed experts of this pass (decoded in parallel)."""
+        with ThreadPoolExecutor(self.threads) as ex:
+            return dict(zip(used, ex.map(lambda e: (self.P.expert(i, "gate_up_proj", e), self.P.expert(i, "down_proj", e)), used)))
 
     # ---------------------------------------------------------------------------------------------- PLE
     def ple_indices(self, ids, context=None, ple_layer_index=0):
@@ -295,6 +301,33 @@ class Q4Ref:
     def embed(self, toks):
         """Canonical bf16 rows of embed_tokens, repeated on the hc_count residual streams: [T, hc * H]."""
         return np.tile(self.W("embed_tokens")[np.asarray(toks, np.int64)], (1, self.c["hc_count"]))
+
+    # ---------------------------------------------------------------------------------------------- sessions (token by token)
+    def start(self):
+        """New decoding session: per-layer states, position, and the n-gram context of the PLE table (EOS at the start)."""
+        raw = self.c["raw"]; eos = raw["eos_token_id"]; eos = eos[0] if isinstance(eos, list) else eos
+        return dict(states=[None] * self.c["n_layers"], pos=0, ctx=[eos] * (raw["ngram_size"] - 1))
+
+    def step(self, sess, toks, ple_table, last_only=True):
+        """Feed `toks` (a prefill block or one token) to the session. ple_table: object with rows(idx) (formic.q4.ple_table).
+        Returns the logits of the last position [1, vocab] (or of every position)."""
+        toks = [int(t) for t in toks]; rows = ple_table.rows(self.ple_indices(toks, context=sess["ctx"]))
+        L = self.c["n_layers"]; hidden = self.embed(toks)
+        for i in range(L):
+            hidden, sess["states"][i] = self.layer(i, hidden, sess["pos"], sess["states"][i], ple_emb=rows if (i + 1) in self.c["ple_layer_ids"] else None)
+            self.drop(f"layers.{i}.")
+        sess["pos"] += len(toks); sess["ctx"] = (sess["ctx"] + toks)[-len(sess["ctx"]):]
+        return self.final(hidden[-1:] if last_only else hidden)[1]
+
+    def generate(self, prompt, max_new, ple_table, stop=(), on_token=None):
+        """Greedy decoding with per-layer states (the token-by-token path of an engine). Returns the generated ids."""
+        sess = self.start(); lg = self.step(sess, prompt, ple_table); out = []
+        for _ in range(max_new):
+            t = int(np.argmax(lg[-1])); out.append(t)
+            if on_token is not None: on_token(t)
+            if t in stop: break
+            lg = self.step(sess, [t], ple_table)
+        return out
 
     def forward(self, toks, ple_rows, states=None, pos0=0, keep_weights=False, on_layer=None):
         """Whole text graph on the tokens `toks` (positions pos0 ..). ple_rows [T, ple_embed_dim]: the n-gram rows of the PLE

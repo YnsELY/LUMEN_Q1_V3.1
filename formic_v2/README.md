@@ -37,6 +37,17 @@ Code : `jobs/100_F14_paquet_final.py` (paquet), `jobs/101_assemble_paquet.py` (a
 Code : `lab/bench_gen.py` (génération par lots), `lab/bench_bfcl.py`, `lab/bench_evalplus.py` (adaptateurs), `lab/q4_load_pkg.py`
 (paquet -> modèle), `jobs/140` à `jobs/144` (génération, notation, rapport), `jobs/130_vitesse_pod.py`.
 
+## Suite du 5 décembre (fin d'après-midi) : début du portage du moteur (Formic Runtime) pour Formic V2
+
+| Document | Contenu |
+|---|---|
+| **`moteur_q4/docs/PLAN_PORTAGE_QWEN4.md`** | état du portage, contrôles mesurés, ce qui reste à écrire (graphe natif CPU, CUDA, Metal), cibles de vitesse, commandes |
+| `moteur_q4/` | fichiers à déposer dans `formic_runtime/` : `native/q4.inc`, `formic/q4/*.py`, `tools/q4_*.py` (voir `moteur_q4/LISEZMOI.md`) |
+| `results/moteur_refs/` | sorties de référence du graphe PyTorch avec les poids du paquet (extrait ; jeu complet de 1,4 Go dans `/workspace/export/formic_v2_references_moteur/` sur le pod) |
+| `results/moteur_q4_*.json` | lecteur, oracle couche par couche, indexeur QSA, chaîne complète, chargement natif, génération, émulation portable, vues FV2 |
+
+Code du pod : `jobs/150_references_moteur.py`, `jobs/151_references_mtp.py`.
+
 ## Dossiers
 
 * `lab/` : chargement du professeur, passe E8-LDLQ couche par couche (`q4_quant.py`), table PLE (`q4_ple.py`), évaluation P-Q

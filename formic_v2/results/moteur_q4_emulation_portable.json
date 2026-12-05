@@ -1,0 +1,33 @@
+{
+ "reference": "avx2",
+ "cette_bibliotheque": "emul8-scalar",
+ "tableaux": {
+  "final_h": true,
+  "gemv1.layers.0.attn_hyper_connection.input_mix_weight_down": true,
+  "gemv1.layers.0.attn_hyper_connection.input_mix_weight_up": true,
+  "gemv1.layers.0.linear_attn.in_proj_qkv": true,
+  "gemv1.layers.0.linear_attn.in_proj_z": true,
+  "gemv1.layers.0.linear_attn.out_proj": true,
+  "gemv1.layers.0.mlp.experts.gate_up_proj.7": true,
+  "gemv1.layers.17.mlp.shared_expert.gate_proj": true,
+  "gemv1.layers.3.self_attn.o_proj": true,
+  "gemv1.layers.3.self_attn.q_proj": true,
+  "gemv1.layers.39.mlp.experts.down_proj.200": true,
+  "gemv8.layers.0.attn_hyper_connection.input_mix_weight_down": true,
+  "gemv8.layers.0.attn_hyper_connection.input_mix_weight_up": true,
+  "gemv8.layers.0.linear_attn.in_proj_qkv": true,
+  "gemv8.layers.0.linear_attn.in_proj_z": true,
+  "gemv8.layers.0.linear_attn.out_proj": true,
+  "gemv8.layers.0.mlp.experts.gate_up_proj.7": true,
+  "gemv8.layers.17.mlp.shared_expert.gate_proj": true,
+  "gemv8.layers.3.self_attn.o_proj": true,
+  "gemv8.layers.3.self_attn.q_proj": true,
+  "gemv8.layers.39.mlp.experts.down_proj.200": true,
+  "layer0": true,
+  "layer3": true,
+  "logits": true
+ },
+ "identiques": 24,
+ "total": 24,
+ "passe": true
+}

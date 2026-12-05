@@ -107,5 +107,67 @@
   "mtp_code96.npz": "b30384852a686024e3f4330ac719b750efd4579a23d1ce3877e35471d9445787",
   "mtp_prose96.npz": "f47518fdefa3a07f07d38639012ec8c651e3ac0b69861895c545561ea334dc57",
   "prose96.npz": "c06e572b9a672ec0e4da246e6a3591bda4e61f8c08c347062f0d40914ca57b96"
+ },
+ "mtp": {
+  "sequences": [
+   {
+    "name": "prose96",
+    "tokens": 96,
+    "new_tokens": 48,
+    "main_passes_after_prefill": 32,
+    "mtp_calls": 32,
+    "tokens_per_pass": 1.5,
+    "text": " carry away its arches.\n\nThe boy walked slowly, thinking of the letter in his pocket. It was from his uncle in the city, who had offered him a place in a counting-house if he would come and live there. He",
+    "mtp": {
+     "quant": true,
+     "multiplier": 0.25822001070126055,
+     "params_quantized": 857997312,
+     "ideal_bpw": 3.999117472200965,
+     "params": 1875743488
+    }
+   },
+   {
+    "name": "code96",
+    "tokens": 96,
+    "new_tokens": 48,
+    "main_passes_after_prefill": 24,
+    "mtp_calls": 24,
+    "tokens_per_pass": 2.0,
+    "text": " v, w in graph.get(u, []):\n            nd = d + w\n            if nd < dist.get(v, float(\"inf\")):\n                dist[v] = nd\n                heapq.heappush(heap, (nd",
+    "mtp": {
+     "quant": true,
+     "multiplier": 0.25822001070126055,
+     "params_quantized": 857997312,
+     "ideal_bpw": 3.999117472200965,
+     "params": 1875743488
+    }
+   },
+   {
+    "name": "agent_outils",
+    "tokens": 595,
+    "new_tokens": 54,
+    "main_passes_after_prefill": 27,
+    "mtp_calls": 27,
+    "tokens_per_pass": 2.0,
+    "text": "<tool_call>\n<function=search_code>\n<parameter=pattern>\ntest_empty_input\n</parameter>\n</function>\n</tool_call><tool_call>\n<function=search_code>\n<parameter=pattern>\nIndexError\n</parameter>\n</function>\n</tool_call><|im_end|>",
+    "mtp": {
+     "quant": true,
+     "multiplier": 0.25822001070126055,
+     "params_quantized": 857997312,
+     "ideal_bpw": 3.999117472200965,
+     "params": 1875743488
+    }
+   }
+  ],
+  "note": "bloc MTP quantifié E8 au plus proche (4 bpw visés), generate(use_mtp=True) ; un appel = une proposition (jobs/151_references_mtp.py)"
+ },
+ "tailles": {
+  "agent_outils.npz": 179806742,
+  "code96.npz": 364236510,
+  "long2600.npz": 236994330,
+  "mtp_agent_outils.npz": 201272738,
+  "mtp_code96.npz": 34353323,
+  "mtp_prose96.npz": 34009608,
+  "prose96.npz": 364236510
  }
 }

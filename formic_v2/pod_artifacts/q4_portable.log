@@ -1,0 +1,8 @@
+In file included from /workspace/moteur_formic/formic_runtime_mac_20261129/formic_runtime/native/formic_core.cpp:42:
+/workspace/moteur_formic/formic_runtime_mac_20261129/formic_runtime/native/simd8.h: In function ‘fm_m256i fm256_and_si256(fm_m256i, fm_m256i)’:
+/workspace/moteur_formic/formic_runtime_mac_20261129/formic_runtime/native/simd8.h:126:24: note: the ABI for passing parameters with 32-byte alignment has changed in GCC 4.6
+  126 | static inline fm_m256i fm256_and_si256(fm_m256i a, fm_m256i b) { fm_m256i r; FM_L8 r.i[l_] = a.i[l_] & b.i[l_]; return r; }
+      |                        ^~~~~~~~~~~~~~~
+core: /workspace/moteur_build_q4_scalar/libformic_core.so
+24 tableaux écrits (bibliothèque avx2)
+bibliothèque de référence : avx2 ; cette bibliothèque : emul8-scalar ; 24 / 24 tableaux identiques ; PASS
